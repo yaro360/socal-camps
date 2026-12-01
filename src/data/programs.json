@@ -1,0 +1,1880 @@
+{
+  "title": "Pasadena, Altadena & Los Angeles Youth Camps & Sports Guide – Phase 1 dataset",
+  "generated": "2026-12-01 (America/Los_Angeles)",
+  "program_count": 50,
+  "by_city": {
+    "Pasadena": 33,
+    "Altadena": 7,
+    "Los Angeles": 10
+  },
+  "by_category": {
+    "Day Camp": 19,
+    "Multi-Sport": 16,
+    "Arts": 12,
+    "Soccer": 10,
+    "Basketball": 8,
+    "STEM": 8,
+    "Aquatics": 6,
+    "Nature": 5,
+    "Youth Development": 5,
+    "Baseball": 5,
+    "Flag Football": 2,
+    "Martial Arts": 2,
+    "Music": 2,
+    "Dance": 2,
+    "Volleyball": 1,
+    "Tennis": 1,
+    "Gymnastics": 1
+  },
+  "by_budget_tier": {
+    "Free / Low-Cost (<$100)": 15,
+    "Varies": 12,
+    "Mid-Range ($100–$350/wk)": 16,
+    "Premium ($350+/wk)": 7
+  },
+  "by_season": {
+    "Summer": 22,
+    "Winter": 21,
+    "Spring Break": 6,
+    "Fall/Spring League": 14,
+    "Year-Round": 17
+  },
+  "by_skill_level": {
+    "All Levels": 37,
+    "Beginner / Rec": 9,
+    "Intermediate": 3,
+    "Competitive / Club": 1
+  },
+  "zip_codes_covered": [
+    "90004",
+    "90018",
+    "90020",
+    "90025",
+    "90027",
+    "90029",
+    "90037",
+    "90041",
+    "90044",
+    "90065",
+    "91001",
+    "91101",
+    "91103",
+    "91104",
+    "91105",
+    "91106",
+    "91107",
+    "91125"
+  ],
+  "notes": [
+    "Prices are the latest published; many 2027 camp rates are not yet posted and 2026 rates are shown and labeled.",
+    "'Contact / varies' means no public price was found.",
+    "Budget tiers use cost per enrollment unit: per week for camps; per season/session for leagues & classes; per month for ongoing programs.",
+    "age_max is capped at 17 for open-ended ages; age_label keeps the provider's wording.",
+    "data_basis flags items whose winter prices come from a secondary aggregator (Summerground) rather than the provider."
+  ],
+  "programs": [
+    {
+      "id": "pas-prcs-summer-camps",
+      "name": "PRCS Summer Day Camps (Victory Park, Villa Parke, Robinson Park)",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107",
+        "91101",
+        "91103"
+      ],
+      "neighborhood_or_address": "Victory Park, 2575 Paloma St; Villa Parke, 363 E Villa St (91101); Robinson Park, 1081 N Fair Oaks Ave (91103)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 rates: $75 (Jun 15–Jul 2) and $100 (Jul 6–31) per session for Pasadena residents/PUSD students; $600 and $800 for non-residents.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "8:00 AM–5:00 PM, Mon–Fri (closed Jul 3); free PUSD breakfast & lunch",
+      "activities_summary": "Full-day indoor/outdoor camp: arts & crafts, sports, recreational swim, games and group projects.",
+      "registration_notes": "Summer 2026 resident/PUSD registration opened in March (non-residents Mar 30). 2027 guide not yet posted—expect spring 2027 at CityOfPasadena.net/Reserve. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Spring/Summer 2026 (PDF)",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-arroyo-camp",
+      "name": "Arroyo Seco Adventure Camp",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "Brookside Park, Pasadena",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Nature",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 8,
+      "age_max": 12,
+      "age_label": "Ages 8–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $225 per 3-week session for residents/PUSD students; $720 non-residents (Jun 23–Jul 11 and Jul 14–Aug 1).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "8:00 AM–5:00 PM, Mon–Fri",
+      "activities_summary": "Guided 1–5 mile hikes through the lower, middle and upper Arroyo, local ecology, archery, outdoor survival skills and nature crafts.",
+      "registration_notes": "2027 dates/rates not yet posted. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Spring/Summer 2026 (PDF)",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-park-camps",
+      "name": "La Pintoresca Park & Washington Park Summer Camps",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103",
+        "91104"
+      ],
+      "neighborhood_or_address": "La Pintoresca Park, 45 E Washington Blvd (91103); Washington Park, 700 E Washington Blvd (91104)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 12,
+      "age_label": "Ages 6–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $10 for Pasadena residents/PUSD students ($100 non-residents) for the Jun 22–Jul 31 camp.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "8:00 AM–5:00 PM, Mon–Fri; free PUSD breakfast & lunch",
+      "activities_summary": "Arts & crafts, sports and fitness, field trips and recreational swim; Washington Park has basketball, tennis and handball courts.",
+      "registration_notes": "2027 dates/rates not yet posted. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Spring/Summer 2026 (PDF)",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-break-camps",
+      "name": "PRCS School-Break Adventure Camps (Fall, Winter & Spring)",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103",
+        "91107"
+      ],
+      "neighborhood_or_address": "Robinson Park Rec Center, 1081 N Fair Oaks Ave; Victory Park Rec Center, 2575 Paloma St (91107)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "2025–26 winter rates: $75/week for residents & PUSD students, $150/week non-residents; fall break $50/$100. 2026–27 break dates & rates not yet confirmed.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "7:30 AM–5:00 PM (2025–26 schedule); meals not provided",
+      "activities_summary": "Games, fitness, sports, seasonal crafts and enrichment run by City staff during PUSD vacations.",
+      "registration_notes": "In 2025–26 registration opened in early October for residents. Spring-break programming sold out in 2026 per the June 2026 Commission update—register the day it opens at CityOfPasadena.net/Reserve. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2025-26; FY2027 adopted budget; Rec & Parks Commission agenda (Jun 9, 2026)",
+      "data_basis": "2025–26 published rates (2026–27 TBA)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-winter-basketball",
+      "name": "Winter Youth Basketball League (Grades 3–8)",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107",
+        "91101"
+      ],
+      "neighborhood_or_address": "Games at Victory Park, 2575 Paloma St, and McKinley School Gym (91101)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Winter",
+        "Fall/Spring League"
+      ],
+      "age_min": 8,
+      "age_max": 14,
+      "age_label": "Grades 3–8 (about ages 8–14)",
+      "skill_level": "All Levels",
+      "cost_summary": "$10 for Pasadena residents/PUSD students; $95 non-residents.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Weekday practice + weekday/Saturday games; league Jan 23–Mar 6, 2027 (practices start week of Dec 14)",
+      "activities_summary": "Coed league with separate beginner and advanced (intermediate/advanced) divisions by grade; top teams reach playoffs and some athletes can represent Pasadena in SGV/SCMAF tournaments.",
+      "registration_notes": "Resident/PUSD registration Oct 27–Jan 24; general registration Nov 10–Jan 24. Space is limited. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/athletics/youth-athletics/youth-basketball/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2026-27 (AnyFlip)",
+      "data_basis": "2026–27 published",
+      "url_status": "Reachable – bot-protected site (curl HTTP 000); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-mighty-mites",
+      "name": "Mighty Mites Winter Basketball (Ages 5–8)",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91101",
+      "zip_codes": [
+        "91101",
+        "91103",
+        "91107"
+      ],
+      "neighborhood_or_address": "McKinley MS Gym, 325 S Oak Knoll Ave; Robinson Park Rec Center (91103); Victory Park Rec Center (91107)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Winter",
+        "Fall/Spring League"
+      ],
+      "age_min": 5,
+      "age_max": 8,
+      "age_label": "Ages 5–8",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$10 for Pasadena residents/PUSD students; $95 non-residents.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Saturdays, Jan 30–Mar 6, 2027",
+      "activities_summary": "Intro to shooting, dribbling, passing, defense and hand-eye coordination, then short practice games.",
+      "registration_notes": "Resident/PUSD registration Oct 27–Jan 24; general Nov 10–Jan 24. Space is limited (Mighty Mites programs fill quickly). Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/athletics/youth-athletics/youth-basketball/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2026-27 (AnyFlip)",
+      "data_basis": "2026–27 published",
+      "url_status": "Reachable – bot-protected site (curl HTTP 000); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-fall-leagues",
+      "name": "PRCS Fall Youth Leagues: Flag Football, Volleyball & 7v7 Soccer",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107",
+        "91101",
+        "91103"
+      ],
+      "neighborhood_or_address": "Citywide sites incl. Villa Parke Turf Field, McKinley, Octavia Butler, Robinson Park, Victory Park",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Flag Football",
+        "Volleyball",
+        "Soccer"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 7,
+      "age_max": 16,
+      "age_label": "Grades 2–8 (soccer by birth year 2010–2019)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$10 for Pasadena residents/PUSD students; $95 non-residents (Fall 2026 rates).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Practice + weekday/Saturday games; Fall 2026 seasons ran Sep 8–Nov 7",
+      "activities_summary": "Rec leagues with grade divisions (AA/A/B/C), playoffs, and SCMAF tournament opportunities; Mighty Mites flag football for ages 6–7.",
+      "registration_notes": "Fall 2026 resident registration opened Jul 28 (general Aug 11)—expect a similar late-July opening for Fall 2027. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/athletics/youth-athletics/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2026-27 (AnyFlip)",
+      "data_basis": "Fall 2026 published (next season TBA)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-swim-team",
+      "name": "Kennedy Pool Swim Team & Water Polo (Free)",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "Honorable John J. Kennedy Pool, 1081 N Fair Oaks Ave",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Aquatics"
+      ],
+      "seasons": [
+        "Fall/Spring League",
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Ages 5–17",
+      "skill_level": "Intermediate",
+      "cost_summary": "FREE (fall and winter teams).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Tue–Fri 5:00–6:00 PM; Saturday competitions on scheduled dates",
+      "activities_summary": "City swim team and water polo team; participants must be able to swim 25 yards and meet/game attendance is mandatory.",
+      "registration_notes": "Fall and winter seasons; call Aquatics Office (626) 744-7590.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/aquatics/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2026-27 (AnyFlip)",
+      "data_basis": "2026–27 published",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-swim-lessons",
+      "name": "PRCS Youth Group Swim Lessons (Levels TT–5) at Kennedy Pool",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "Honorable John J. Kennedy Pool, 1081 N Fair Oaks Ave",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Aquatics"
+      ],
+      "seasons": [
+        "Winter",
+        "Year-Round"
+      ],
+      "age_min": 3,
+      "age_max": 17,
+      "age_label": "Ages 3+ (Levels TT–5; Parent & Me from 6 mo.)",
+      "skill_level": "All Levels",
+      "cost_summary": "Group-lesson fee varies by session (see CityOfPasadena.net/Reserve); private lessons $35/$50 per 30-min class (resident/non-resident).",
+      "budget_tier": "Varies",
+      "hours": "50-minute lessons, Tue–Fri, 3:00–7:00 PM slots",
+      "activities_summary": "Red Cross-based Learn-to-Swim levels from Tiny Tots water adjustment to stroke refinement; free Saturday rec swim 1–4 PM.",
+      "registration_notes": "Winter registration: residents Dec 15, 2026; non-residents Dec 22, 2026. Classes with fewer than 3 students may be combined/canceled. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/aquatics/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2026-27 (AnyFlip)",
+      "data_basis": "2026–27 published (group fee not captured)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-boxing",
+      "name": "Villa Parke Boxing Membership",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91101",
+      "zip_codes": [
+        "91101"
+      ],
+      "neighborhood_or_address": "Villa Parke Community Center, 363 E Villa St",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Martial Arts"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 8,
+      "age_max": 17,
+      "age_label": "Ages 8–17",
+      "skill_level": "All Levels",
+      "cost_summary": "$25 per 6 months for Pasadena residents; $50 non-residents.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Year-round, Mon–Fri 3:00–7:00 PM",
+      "activities_summary": "Olympic-style boxing technique, fitness, discipline and sportsmanship.",
+      "registration_notes": "Memberships are non-refundable. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2026-27 (AnyFlip)",
+      "data_basis": "2026–27 published",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-arts-classes",
+      "name": "PRCS Youth Classes: Ballet Folklórico, Piano, Ceramics & Aztec Dance",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91101",
+      "zip_codes": [
+        "91101",
+        "91103"
+      ],
+      "neighborhood_or_address": "Villa Parke Community Center, 363 E Villa St; Robinson Park Recreation Center (91103)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Arts",
+        "Music",
+        "Dance"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 4,
+      "age_max": 17,
+      "age_label": "Ages 4–17 (varies by class)",
+      "skill_level": "All Levels",
+      "cost_summary": "Fall 2026 per-session rates (resident/non-resident): Folklórico $34–$39/$68; Piano $28–$45/$56–$90; Ceramics (taught by the Armory) $67–$75/$134–$150; Aztec Dance free.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Weekday evenings and Saturdays; winter session Jan 4–Feb 25, 2027",
+      "activities_summary": "Mexican folk dance, beginner/intermediate piano (SAPPA Music Program), ceramics and traditional Aztec dance with live drumming.",
+      "registration_notes": "Winter registration: residents Dec 15, 2026; non-residents Dec 22. Passport to Fun scholarships for Pasadena residents/PUSD students 18 & under: (626) 744-6500.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/recreation-guide/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2026-27 (AnyFlip)",
+      "data_basis": "2026–27 published",
+      "url_status": "Reachable – bot-protected site (curl HTTP 000); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-prcs-teen-center",
+      "name": "La Pintoresca Teen Education Center",
+      "provider": "City of Pasadena Parks, Recreation & Community Services (PRCS)",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "La Pintoresca Park, 45 E Washington Blvd (teen center phone (626) 345-0706)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Youth Development",
+        "Arts"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 12,
+      "age_max": 17,
+      "age_label": "Ages 12–17",
+      "skill_level": "All Levels",
+      "cost_summary": "FREE.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Mon 12–7 PM; Tue–Fri 2–7 PM",
+      "activities_summary": "Drop-in teen space with tutoring, art studio, DIY projects, photography, job-readiness and free leadership classes.",
+      "registration_notes": "Drop-in; call (626) 345-0706.",
+      "website_url": "https://www.cityofpasadena.net/parks-and-rec/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Pasadena Recreation Guide Fall/Winter 2026-27 (AnyFlip)",
+      "data_basis": "2026–27 published",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "lacounty-loma-alta",
+      "name": "LA County Parks – Loma Alta Park Programs (Altadena)",
+      "provider": "LA County Department of Parks & Recreation",
+      "city": "Altadena",
+      "zip_code": "91001",
+      "zip_codes": [
+        "91001"
+      ],
+      "neighborhood_or_address": "3330 N Lincoln Ave, Altadena",
+      "serves_cities": [
+        "Altadena"
+      ],
+      "categories": [
+        "Youth Development",
+        "Day Camp",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer",
+        "Year-Round"
+      ],
+      "age_min": 3,
+      "age_max": 13,
+      "age_label": "Ages 3–13 (varies by program)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Tiny Tots $70 per 2-week session (Summer 2026); after-school listed at $20/week (County parks locator). Confirm current fees with the park.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Tiny Tots Mon–Thu 9:00 AM–12:00 PM (summer 2026); park staff hours Mon–Thu 10:30 AM–9 PM",
+      "activities_summary": "County park reopened May 17, 2025 (first Altadena park to reopen after the Eaton Fire): Tiny Tots (ages 3–5), after-school (ages 6–13), summer ESTEAM camp (ages 6–11) and community sports.",
+      "registration_notes": "Park office (626) 398-5451. Charles White Park broke ground Oct 3, 2026; Farnsworth Park broke ground Nov 5, 2026 (no youth sports there yet).",
+      "website_url": "https://parks.lacounty.gov/loma-alta-park/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "LA County Parks Summer 2026 Programming Guide; LA County Parks locator; Hey SoCal (Nov 2, 2026); LA County Parks Altadena Recovery Update (Jul 21, 2026)",
+      "data_basis": "2026 published; locator fees may be older",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bgcp-mackenzie-scott",
+      "name": "Boys & Girls Club of Pasadena – Mackenzie-Scott Branch",
+      "provider": "Boys & Girls Club of Pasadena",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "2020 N Fair Oaks Ave",
+      "serves_cities": [
+        "Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Youth Development",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 7,
+      "age_max": 13,
+      "age_label": "Grades 2–8 (teens 13+ attend free)",
+      "skill_level": "All Levels",
+      "cost_summary": "2026–27: $60 enrollment fee + $220/month program fee; $0 transportation; members 13+ free; 25% sibling discount.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Mon–Fri, school dismissal–6:00 PM",
+      "activities_summary": "After-school care with homework help/tutoring, soccer, volleyball, dance and choir, plus school pick-up from nine nearby schools (space limited).",
+      "registration_notes": "Rolling registration. Financial aid always available—contact Membership Manager (stephanie.bernal@bgcpasadena.org); no child turned away for cost.",
+      "website_url": "https://www.bgcpasadena.org/register",
+      "source_verified_date": "2026-12-01",
+      "data_source": "bgcpasadena.org/register (updated Jun 23, 2026) and /for-parents",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bgcp-slavik",
+      "name": "Boys & Girls Club of Pasadena – Slavik Branch",
+      "provider": "Boys & Girls Club of Pasadena",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107"
+      ],
+      "neighborhood_or_address": "3230 E Del Mar Blvd",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Youth Development",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 5,
+      "age_max": 13,
+      "age_label": "TK–8th grade (teens 13+ attend free)",
+      "skill_level": "All Levels",
+      "cost_summary": "2026–27: $60 enrollment + $220/month (K–8) or $300/month (TK); $0 transportation; 25% sibling discount.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Mon–Fri, school dismissal–6:00 PM",
+      "activities_summary": "After-school program with soccer, volleyball, swim lessons and enrichment; transportation from 11 Pasadena/Sierra Madre schools.",
+      "registration_notes": "Rolling registration; financial aid available—no child turned away for cost.",
+      "website_url": "https://www.bgcpasadena.org/register",
+      "source_verified_date": "2026-12-01",
+      "data_source": "bgcpasadena.org/register (updated Jun 23, 2026) and /for-parents",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bgcmla-challengers",
+      "name": "Boys & Girls Clubs of Metro Los Angeles (Challengers Club & other LA Clubs)",
+      "provider": "Boys & Girls Clubs of Metro Los Angeles",
+      "city": "Los Angeles",
+      "zip_code": "90037",
+      "zip_codes": [
+        "90037"
+      ],
+      "neighborhood_or_address": "5029 S Vermont Ave (main office inside Challengers Club)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Youth Development",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 6,
+      "age_max": 18,
+      "age_label": "Ages 6–18",
+      "skill_level": "All Levels",
+      "cost_summary": "Membership about $25–$75 for the whole school year (varies by Club).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "After school Mon–Fri (hours vary by Club)",
+      "activities_summary": "Afterschool programs focused on academic success, character & leadership and healthy lifestyles at Challengers Club (South LA, ages 6–18) and Watts/Willowbrook Club (ages 6–18); Bell Gardens Club (ages 6–13) is outside the City of LA. No online registration—apply at the Club; 95%+ of households qualify for financial aid.",
+      "registration_notes": "Complete an application on-site at your preferred Club (no online registration): (213) 628-3673 or info@bgcmla.org. Main office open Mon–Fri 10 AM–5 PM.",
+      "website_url": "https://www.bgcmla.org/becomeamember",
+      "source_verified_date": "2026-12-01",
+      "data_source": "bgcmla.org/becomeamember",
+      "data_basis": "2026 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "ymca-anderson-munger-camp",
+      "name": "YMCA Anderson Munger (Koreatown/Larchmont) Summer Day Camp",
+      "provider": "YMCA of Metropolitan Los Angeles",
+      "city": "Los Angeles",
+      "zip_code": "90004",
+      "zip_codes": [
+        "90004"
+      ],
+      "neighborhood_or_address": "Page Academy, 565 N Larchmont Blvd",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5; must be 4 yrs 9 mo.)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $209/week YMCA family members, $249/week community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM, Mon–Fri",
+      "activities_summary": "Weekly-theme camp with sports, STEM, arts, aquatic visits and 'Field Trips That Come to the Y' (younger) or bus field trips (ages 7–11).",
+      "registration_notes": "Summer 2027 details not yet posted. Financial assistance for qualifying families; accepts CCRC, Connections for Children, MAOF, Crystal Stairs and other third-party funding; no Y membership needed.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "ymcala.org day camp and winter day camp pages",
+      "data_basis": "Summer 2026 published (2027 TBA)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 403); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "ymca-sports-specialty",
+      "name": "YMCA Basketball & More Sports/Specialty Camp (Collins & Katz & Ketchum-Downtown)",
+      "provider": "YMCA of Metropolitan Los Angeles",
+      "city": "Los Angeles",
+      "zip_code": "90025",
+      "zip_codes": [
+        "90025",
+        "90020"
+      ],
+      "neighborhood_or_address": "Collins & Katz Family YMCA, 1466 S Westgate Ave (Ketchum-Downtown camp relocated to Anderson Munger Y, 90020, in summer 2026)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Basketball",
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 11,
+      "age_label": "Ages 6–11 (grades 1–5)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $209/week members, $249/week community (extended care 8–9 AM and 4–5 PM included).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Main program 9:00 AM–4:00 PM; 8:00 AM–5:00 PM with included extended care",
+      "activities_summary": "Basketball-focused sports and specialty day camp with classic Y camp activities.",
+      "registration_notes": "Summer 2027 details not yet posted. Financial assistance available; email DayCamp@ymcaLA.org.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "ymcala.org day camp page",
+      "data_basis": "Summer 2026 published (2027 TBA)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 403); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "ayso-r13-fall",
+      "name": "AYSO Region 13 – Fall Soccer (6U–14U) + Preschool & Upper Division",
+      "provider": "AYSO Region 13",
+      "city": "Altadena",
+      "zip_code": "91001",
+      "zip_codes": [
+        "91001"
+      ],
+      "neighborhood_or_address": "Region office: 711 W Woodbury Rd, Unit E, Altadena; fields across Pasadena and La Cañada Flintridge",
+      "serves_cities": [
+        "Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 18,
+      "age_label": "Ages 4–18 (core league ages 5–13)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fall 2026: $220 through Jun 7, $235 through Jun 30, $250 after; $20 sibling discount (early); EPIC adaptive soccer $60. Pay-what-you-can available.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "One weeknight practice (typically 5–8:30 PM by age) + Saturday games, Sept–mid-Nov (8–10 games)",
+      "activities_summary": "Volunteer-run recreational soccer: no tryouts, every child plays at least ¾ of every game; fee includes uniform, AYSO membership and insurance; coaches and referees trained.",
+      "registration_notes": "Registration normally opens May 1 (Fall 2027 opens in spring). Scholarships: contact registrar@ayso13.org—confidential, no child turned away. Age divisions now use an Aug 1 cutoff.",
+      "website_url": "https://www.ayso13.org/programs/fall-soccer/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "ayso13.org (last updated Nov 6, 2026)",
+      "data_basis": "Fall 2026 published (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "ayso-r13-winter",
+      "name": "AYSO Region 13 – Winter Stars & Grad Series (Winter 2027)",
+      "provider": "AYSO Region 13",
+      "city": "Altadena",
+      "zip_code": "91001",
+      "zip_codes": [
+        "91001"
+      ],
+      "neighborhood_or_address": "Region office: 711 W Woodbury Rd, Unit E, Altadena; fields in Pasadena/La Cañada",
+      "serves_cities": [
+        "Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 13,
+      "age_label": "Returning AYSO players (about ages 5–13, by fall division)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Winter 2027: Winter Stars $135; Grad Series $150 (pay-what-you-can available).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Winter-season practices and games (dates on InLeague)",
+      "activities_summary": "Winter Stars is for returning players; Grad Series helps 8U graduates transition to 10U.",
+      "registration_notes": "Winter 2027 registration is open. Refunds: 80% through Dec 31, 2026; 60% through Jan 8, 2027; none after. Scholarships via registrar@ayso13.org.",
+      "website_url": "https://www.ayso13.org/register/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "ayso13.org/register (last updated Nov 6, 2026)",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "ayso-r13-allstars",
+      "name": "AYSO Region 13 – All-Stars (Winter) & EXTRA (Advanced/Select)",
+      "provider": "AYSO Region 13",
+      "city": "Altadena",
+      "zip_code": "91001",
+      "zip_codes": [
+        "91001"
+      ],
+      "neighborhood_or_address": "Region office: 711 W Woodbury Rd, Unit E, Altadena; tryouts at Blair High School (Pasadena)",
+      "serves_cities": [
+        "Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Winter",
+        "Fall/Spring League"
+      ],
+      "age_min": 9,
+      "age_max": 13,
+      "age_label": "All-Stars 10U–14U; EXTRA 10U (born Aug 1, 2016–Jul 31, 2017)",
+      "skill_level": "Competitive / Club",
+      "cost_summary": "All-Stars (winter 2027): $175, players selected at tryouts. EXTRA fees not posted—contact region.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Advanced weekday training plus weekend games; EXTRA runs Fall through Spring against other Section 1 West EXTRA teams",
+      "activities_summary": "Higher-commitment AYSO programs for advanced players: All-Stars (10U–14U) and the new EXTRA program (10U launched Fall 2026).",
+      "registration_notes": "Tryouts required (EXTRA 10U tryouts were held May–June 2026 at Blair High). Contact info@ayso13.org or 626-316-6900.",
+      "website_url": "https://www.ayso13.org/register/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "ayso13.org/register and May 6, 2026 newsletter",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "ayso-1567-los-feliz",
+      "name": "Los Feliz AYSO Region 1567 – Spring 2027 Soccer",
+      "provider": "Los Feliz AYSO Region 1567",
+      "city": "Los Angeles",
+      "zip_code": "90029",
+      "zip_codes": [
+        "90029"
+      ],
+      "neighborhood_or_address": "Thomas Starr King Middle School, 4201 Fountain Ave; Ferraro Field and Griffith Park fields",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 3,
+      "age_max": 13,
+      "age_label": "Ages 3–13 (U4–14U; older divisions waitlist)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Spring 2027 Core: $300 until Jan 5, 2027, then $350; EPIC adaptive $50/season.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Weekly practice + weekend games Mar 6–May 9, 2027 (tentative); U4/U5 Saturday sessions 8:30–11:00 AM",
+      "activities_summary": "Volunteer-run rec soccer (everyone plays, balanced teams) plus tryout-based EXTRA/Select/Alliance options and Playground (3–4)/Schoolyard (4–5) intro sessions.",
+      "registration_notes": "Spring 2027 registration open in inLeague; target close Jan 30; kickoff weekend Feb 27–28.",
+      "website_url": "https://www.ayso1567.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "ayso1567.org (Spring 2027 page)",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "pll-pasadena",
+      "name": "Pasadena Little League – Spring 2027 Baseball & T-Ball",
+      "provider": "Pasadena Little League",
+      "city": "Pasadena",
+      "zip_code": "Various",
+      "zip_codes": [],
+      "neighborhood_or_address": "Pasadena fields (see league locations page)",
+      "serves_cities": [
+        "Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 16,
+      "age_label": "Ages 4–16 (T-Ball, Coach Pitch, Minors, Majors, Juniors, Seniors)",
+      "skill_level": "All Levels",
+      "cost_summary": "Spring 2027: $100 early registration (Nov 16–Jan 3); $150 Jan 4–Feb 20 ($75 deposit payment plan); $10 sibling discount.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Weekly practices + weekend games (spring season)",
+      "activities_summary": "Little League baseball for boys and girls; registration includes jersey, hat, socks and belt.",
+      "registration_notes": "Registration opened Nov 16, 2026; early rate must be paid in full by Jan 3. Fall season also offered (Fall 2026 opened in May).",
+      "website_url": "https://leagues.bluesombrero.com/Default.aspx?tabid=1817763",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Pasadena Little League news posts (Nov 16, 2026)",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "wpll-west-pasadena",
+      "name": "West Pasadena Little League – Spring 2027",
+      "provider": "West Pasadena Little League",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "1081 N Fair Oaks Ave (league address)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "T-Ball to Juniors (Little League divisions; see site for age cutoffs)",
+      "skill_level": "All Levels",
+      "cost_summary": "Spring 2027: T-Ball/Farm $175; Minor AA/AAA $250; Major/Intermediate/Juniors $300.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Practices begin shortly after Jan tryouts; spring season",
+      "activities_summary": "Little League baseball with evaluations for upper divisions.",
+      "registration_notes": "Registration open now, closes Jan 16, 2027; tryouts Jan 9 and Jan 16.",
+      "website_url": "https://leagues.bluesombrero.com/Default.aspx?tabid=2186439",
+      "source_verified_date": "2026-12-01",
+      "data_source": "West Pasadena Little League news (Nov 6, 2026)",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "eall-east-altadena",
+      "name": "East Altadena Little League – Spring 2027 Baseball & Tee Ball",
+      "provider": "East Altadena Little League",
+      "city": "Altadena",
+      "zip_code": "91001",
+      "zip_codes": [
+        "91001"
+      ],
+      "neighborhood_or_address": "Fields on the Longfellow Elementary campus (Donley fields), Altadena",
+      "serves_cities": [
+        "Altadena",
+        "Pasadena"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Tee ball & baseball (Little League divisions)",
+      "skill_level": "All Levels",
+      "cost_summary": "Contact / varies (fees listed on league registration page).",
+      "budget_tier": "Varies",
+      "hours": "Spring season; league also runs a fall league and summer clinics",
+      "activities_summary": "All-volunteer league since 1953 serving Altadena/Pasadena; spring Little League plus fall ball and occasional clinics.",
+      "registration_notes": "Spring 2027 signups opened Oct 10, 2026. Farnsworth Park fields remain closed (Dodgers Dreamfields groundbreaking Nov 5, 2026).",
+      "website_url": "https://www.eall.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "eall.org",
+      "data_basis": "2026–27 sign-up open (fees not captured)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lacity-playla",
+      "name": "PlayLA Youth Sports (all LA Recreation & Parks rec centers & pools)",
+      "provider": "City of Los Angeles Department of Recreation and Parks",
+      "city": "Los Angeles",
+      "zip_code": "Citywide",
+      "zip_codes": [],
+      "neighborhood_or_address": "88 prequalified recreation centers and 36 pools citywide; PlayLA office 3916 S Western Ave (90062)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Basketball",
+        "Soccer",
+        "Baseball",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Fall/Spring League",
+        "Winter",
+        "Summer",
+        "Year-Round"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Ages 5–17 ($10 program; clinics ages 3–17)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$10 per registration (PlayLA); waivers for qualifying families (income limit $91,000).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Leagues: weekly practice + Saturday games; classes ~8 weeks (hours vary by center)",
+      "activities_summary": "40+ sports (soccer, basketball, flag football, baseball, volleyball, swim, judo, skateboarding, tennis) plus adaptive youth sports and GPLA girls leagues.",
+      "registration_notes": "Leagues typically open registration ~Aug 3 (fall), ~Nov 2–3 (winter); classes ~Dec 8. Registration is by center; call the PlayLA office (213) 847-0878.",
+      "website_url": "https://recreation.parks.lacity.gov/play-la",
+      "source_verified_date": "2026-12-01",
+      "data_source": "recreation.parks.lacity.gov/play-la; winter/fall center flyers",
+      "data_basis": "2026 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lacity-mtcarmel-basketball",
+      "name": "PlayLA Winter 2027 Basketball – Mount Carmel Recreation Center",
+      "provider": "City of Los Angeles Department of Recreation and Parks",
+      "city": "Los Angeles",
+      "zip_code": "90044",
+      "zip_codes": [
+        "90044"
+      ],
+      "neighborhood_or_address": "830 W 70th St, Los Angeles",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Winter",
+        "Fall/Spring League"
+      ],
+      "age_min": 5,
+      "age_max": 15,
+      "age_label": "Ages 5–15 (Rookies 5–6 to Juniors 13–15; girls-only 9–15)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$10 registration fee.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "League Jan 16–Mar 6, 2027; evaluations Dec 16 for ages 9–15 (5:30–8:30 PM)",
+      "activities_summary": "Co-rec and Girls (GPLA) basketball divisions; volunteer coaches; space limited.",
+      "registration_notes": "League registration opened Nov 2, 2026. PlayLA fees are not refundable except transfers between PlayLA activities; waivers available. Phone (323) 789-2756.",
+      "website_url": "https://recreation.parks.lacity.gov/play-la",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Mount Carmel Winter 2027 Basketball flyer",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lacity-rio-winter",
+      "name": "Rio de Los Angeles State Park Winter Day Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks",
+      "city": "Los Angeles",
+      "zip_code": "90065",
+      "zip_codes": [
+        "90065"
+      ],
+      "neighborhood_or_address": "1900 N San Fernando Rd (Cypress Park/Glassell Park)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12 (CIT ages 13–15)",
+      "skill_level": "All Levels",
+      "cost_summary": "$150/week (Mon–Thu); Jan 4–8 week with field trip $260 (flyer/third-party). CIT program $150/week.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Dec 21–24, Dec 28–31, Jan 4–8; flyer lists 8:00 AM–5:00 PM (a third-party listing says 9–4—confirm); no camp Dec 25 & Jan 1",
+      "activities_summary": "Themed weeks (Polar Animal Adventure, Winter Game Show Mania, Disney on Ice trip) with winter games and activities.",
+      "registration_notes": "Register online or in person; no refunds unless camp is canceled (15% admin fee). Call (323) 276-3015.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/rio-de-los-angeles-state",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of LA Rio de LA winter camp flyer (Aug 21, 2026); Summerground",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lacity-loren-miller-winter",
+      "name": "Loren Miller Recreation Center – Frosty's Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks",
+      "city": "Los Angeles",
+      "zip_code": "90018",
+      "zip_codes": [
+        "90018"
+      ],
+      "neighborhood_or_address": "2717 Halldale Ave (Jefferson Park)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 3,
+      "age_max": 12,
+      "age_label": "Ages 5–12 (Frosty Friends preschool ages 3–4)",
+      "skill_level": "All Levels",
+      "cost_summary": "$120/week (weeks 1–2), $140 (Jan 4–8); Frosty Friends ages 3–4: $80/week + $20 registration.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Dec 21–24, Dec 28–31, Jan 4–8; Frosty Friends 9 AM–12 PM; school-age hours/extended care: call center",
+      "activities_summary": "Sports, arts & crafts and games; snack provided, bring lunch; no field trips.",
+      "registration_notes": "Refunds only if the city cancels the program. Call (323) 734-4386.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/loren-miller",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of LA Loren Miller winter flyers; Summerground",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "i9-pasadena",
+      "name": "i9 Sports – Pasadena / Altadena Youth Leagues & Clinics (Basketball, Soccer, Flag Football, T-Ball)",
+      "provider": "i9 Sports (LA/Glendale franchise)",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107",
+        "91104",
+        "91001"
+      ],
+      "neighborhood_or_address": "Service area incl. Pasadena 91104/91107 and Altadena 91001; e.g., Boys & Girls Club Pasadena (Del Mar) site",
+      "serves_cities": [
+        "Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Basketball",
+        "Soccer",
+        "Flag Football",
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League",
+        "Winter",
+        "Summer"
+      ],
+      "age_min": 3,
+      "age_max": 15,
+      "age_label": "Ages 3–15 (basketball grades K–8)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Contact / varies (fees set per season/location on i9sports.com).",
+      "budget_tier": "Varies",
+      "hours": "One day per week: practice before the game",
+      "activities_summary": "Non-competitive leagues—no tryouts, background-checked certified coaches, sportsmanship values; clinics and camps by season.",
+      "registration_notes": "Search your zip on i9sports.com for current Pasadena/Altadena seasons; phone (626) 275-8413.",
+      "website_url": "https://www.i9sports.com/los-angeles-youth-sports-leagues",
+      "source_verified_date": "2026-12-01",
+      "data_source": "i9sports.com; 411.info listing (service area)",
+      "data_basis": "Provider site; fees not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "itennis-pasadena",
+      "name": "iTennis Pasadena – Junior Tennis Group Classes",
+      "provider": "iTennis (City of Pasadena's official tennis provider)",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103",
+        "91106",
+        "91101"
+      ],
+      "neighborhood_or_address": "Rose Bowl Tennis Center, 360 N Arroyo Blvd; Grant Park (91106); Marengo Court (91101)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Tennis"
+      ],
+      "seasons": [
+        "Year-Round",
+        "Fall/Spring League"
+      ],
+      "age_min": 5,
+      "age_max": 16,
+      "age_label": "Ages 5–16 (Tiny Tots 5–6 → Junior Development 11–16)",
+      "skill_level": "All Levels",
+      "cost_summary": "Contact / varies (price per class shown at registration); 10% early-bird and 15% off additional classes.",
+      "budget_tier": "Varies",
+      "hours": "6–8 week sessions (Fall 2 ran Oct 26–Dec 20); 5–7 students per pro",
+      "activities_summary": "Clinics grouped by age and level, with an Academy track for high-school/tournament players; sister nonprofit Let's Teach offers free/low-cost tennis for kids.",
+      "registration_notes": "Next session dates 'coming soon'; join anytime with a prorated fee.",
+      "website_url": "https://pasadena.i-tennis.com/group-classes/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "pasadena.i-tennis.com",
+      "data_basis": "2026 published (prices not captured)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 202); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "cpg-gymnastics",
+      "name": "Coach Patty's Gymnastics (CPG Pasadena)",
+      "provider": "CPG Pasadena",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "1222 N Fair Oaks Ave #150",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Gymnastics"
+      ],
+      "seasons": [
+        "Year-Round",
+        "Winter",
+        "Spring Break",
+        "Summer"
+      ],
+      "age_min": 2,
+      "age_max": 17,
+      "age_label": "Preschool through school-age (exact age ranges not published—call)",
+      "skill_level": "All Levels",
+      "cost_summary": "Contact / varies — 'call for price details' (626) 380-0500.",
+      "budget_tier": "Varies",
+      "hours": "Mon–Fri 8 AM–7 PM; Sat 8 AM–2 PM",
+      "activities_summary": "Preschool (Star Academy), boys/girls gymnastics for beginner-to-intermediate gymnasts by school grade, tumbling, Ninja Zone and a competitive team, plus school-break camps.",
+      "registration_notes": "Camps run during spring, summer and winter breaks.",
+      "website_url": "https://www.cpgpasadena.com/classes",
+      "source_verified_date": "2026-12-01",
+      "data_source": "cpgpasadena.com",
+      "data_basis": "2026 provider site (fees not published)",
+      "url_status": "Reachable – bot-protected site (curl HTTP 000); page content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "fight-academy-kids",
+      "name": "Fight Academy Pasadena – Kids Program",
+      "provider": "Fight Academy Pasadena",
+      "city": "Pasadena",
+      "zip_code": "91105",
+      "zip_codes": [
+        "91105"
+      ],
+      "neighborhood_or_address": "36 W Colorado Blvd B1 (Mills Place, Old Pasadena)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Martial Arts"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 5,
+      "age_max": 13,
+      "age_label": "Ages 5–13 (age 5 with instructor approval)",
+      "skill_level": "All Levels",
+      "cost_summary": "Kids membership $225/month ($25 off with a 6-month agreement); the FAQ page lists $150/month—confirm.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "3 classes per week (beginning & advanced programs)",
+      "activities_summary": "No-gi grappling, kickboxing, boxing and MMA fundamentals with two coaches per class.",
+      "registration_notes": "Evaluation required; no drop-in rate for kids; program is often near capacity. 626-737-0442.",
+      "website_url": "https://fightacademypasadena.com/?page_id=7894",
+      "source_verified_date": "2026-12-01",
+      "data_source": "fightacademypasadena.com kids program & FAQ",
+      "data_basis": "2026 provider site",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "mindtap-winter-soccer",
+      "name": "MindTap Athletics Winter Soccer Camp (Eaton Blanche Park)",
+      "provider": "MindTap Athletics",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107"
+      ],
+      "neighborhood_or_address": "Eaton Blanche Park, 3100 E Del Mar Blvd",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 7,
+      "age_max": 15,
+      "age_label": "Ages 7–15",
+      "skill_level": "Intermediate",
+      "cost_summary": "$120 week one (Dec 21–23); $200 week two (Dec 28–Jan 1); $250 both weeks; $80 single day.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–1:00 PM",
+      "activities_summary": "Intermediate–advanced skill camp: ball mastery, technical skills, strength/conditioning and game IQ with a sports-psychology approach; also offers a free community soccer day on the third Sunday monthly.",
+      "registration_notes": "Register & sign waiver online.",
+      "website_url": "https://mindtapathletics.com/programs/camps-clinics",
+      "source_verified_date": "2026-12-01",
+      "data_source": "mindtapathletics.com",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "ybbc-winter-hoops",
+      "name": "Young Brother Big City Winter Basketball Training Camp",
+      "provider": "Young Brother Big City",
+      "city": "Pasadena",
+      "zip_code": "91101",
+      "zip_codes": [
+        "91101"
+      ],
+      "neighborhood_or_address": "Villa Parke Gym, 363 E Villa St",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 8,
+      "age_max": 17,
+      "age_label": "Ages 8 and up",
+      "skill_level": "Intermediate",
+      "cost_summary": "Early-bird price $125 ended Nov 28, 2026; current price on registration page.",
+      "budget_tier": "Varies",
+      "hours": "9:00–11:30 AM, Dec 21–24 & Dec 28–31",
+      "activities_summary": "High-level skills training and small-group competition for players ready to sharpen fundamentals.",
+      "registration_notes": "Register on youngbrotherbigcity.com.",
+      "website_url": "https://www.youngbrotherbigcity.com/winter2026basketballtrainingcamp",
+      "source_verified_date": "2026-12-01",
+      "data_source": "youngbrotherbigcity.com",
+      "data_basis": "2026–27 published (post-early-bird price not captured)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "launch-winter-camps",
+      "name": "Launch Sports Winter Camps (Soccer or Multi-Sport) at the Surf Center",
+      "provider": "Launch Sports",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107"
+      ],
+      "neighborhood_or_address": "Surf Center, 325 N Altadena Dr",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Soccer",
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Mainly ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Per Summerground (Oct 2026): full day $250 (4 days) or $205 (3 days); half day $200/$175; $10 off a second week.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Dec 21–24 & Dec 28–31; full day 9 AM–3 PM, half day 9 AM–noon; no extended care posted",
+      "activities_summary": "Indoor soccer camp (ball mastery, small-sided games) or multi-sport camp; capped at 20 campers per week.",
+      "registration_notes": "No refunds; changes/credits >72 hours before camp. Verify price at launchsports.org.",
+      "website_url": "https://launchsports.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "launchsports.org (winter camps announced); Summerground price listing",
+      "data_basis": "2026–27 (price from secondary source)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "kidspace-camps",
+      "name": "Kidspace Children's Museum Spring & Summer Camps",
+      "provider": "Kidspace Children's Museum",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "480 N Arroyo Blvd",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "STEM"
+      ],
+      "seasons": [
+        "Spring Break",
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 8,
+      "age_label": "Ages 5–8",
+      "skill_level": "All Levels",
+      "cost_summary": "Contact / varies — 2027 camp details and pricing post January 2027.",
+      "budget_tier": "Varies",
+      "hours": "8:45 AM–3:00 PM, Mon–Fri; extended care 3–5 PM (extra fee)",
+      "activities_summary": "Indoor/outdoor weekly camps on a 3.5-acre campus; 2026 summer theme was National Parks; Spring 2027 theme 'Down on the Farm'. Kids must be toilet independent.",
+      "registration_notes": "Summer 2026 sold out (waitlist). Check back January 2027 for dates and registration.",
+      "website_url": "https://kidspacemuseum.org/visit/programs-and-classes/camps/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "kidspacemuseum.org camps page",
+      "data_basis": "2026–27 published (pricing TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "armory-youth",
+      "name": "Armory Center for the Arts – Youth Art Classes & artWORKS",
+      "provider": "Armory Center for the Arts",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "145 N Raymond Ave",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Arts"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break",
+        "Summer",
+        "Year-Round"
+      ],
+      "age_min": 2,
+      "age_max": 17,
+      "age_label": "Kids & teens (classes from age 2)",
+      "skill_level": "All Levels",
+      "cost_summary": "Contact / varies — class fees by class at register.armoryarts.org; artWORKS after-school classes with Learning Works Charter School are free.",
+      "budget_tier": "Varies",
+      "hours": "Winter Studio Jan 11–Mar 6, 2027 (8 meetings); classes every day of the week",
+      "activities_summary": "Studio art for kids, teens and adults—ceramics, drawing, painting, photography and more; Spring Studio runs Apr 13–Jun 8 in 2026.",
+      "registration_notes": "Winter enrollment opened Nov 11 (members Nov 4). Full financial aid for students impacted by the Eaton Fire; needs-based aid for San Gabriel residents.",
+      "website_url": "https://www.armoryarts.org/classes/winter-2027",
+      "source_verified_date": "2026-12-01",
+      "data_source": "armoryarts.org Winter 2027",
+      "data_basis": "2026–27 published (fees not captured)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "pasadena-conservatory",
+      "name": "Pasadena Conservatory of Music – Youth Camps, Workshops & Young Musicians",
+      "provider": "Pasadena Conservatory of Music",
+      "city": "Pasadena",
+      "zip_code": "91106",
+      "zip_codes": [
+        "91106"
+      ],
+      "neighborhood_or_address": "100 N Hill Ave",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Music"
+      ],
+      "seasons": [
+        "Summer",
+        "Year-Round"
+      ],
+      "age_min": 8,
+      "age_max": 18,
+      "age_label": "Ages vary (Chamber Foundations 8–13; most camps 12+; Chamber Intensive 11–18)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 tuition: Young Musicians $210; Chamber Foundations $270; Clarinet/Flute Camp $395; Intro to DAW $585; Chamber Music Intensive $875; Jazz Workshop $985.",
+      "budget_tier": "Varies",
+      "hours": "Camps 1 week–2 weeks; mostly morning/afternoon blocks (e.g., 10 AM–1 PM)",
+      "activities_summary": "Music camps (brass, clarinet, flute, jazz, chamber, composition, digital audio) plus year-round lessons and ensembles.",
+      "registration_notes": "Chamber Intensive scholarships prioritized for applications before Jan 15. Contact 626.683.3355.",
+      "website_url": "https://pasadenaconservatory.org/summer-at-the-conservatory-2026/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "pasadenaconservatory.org Summer 2026",
+      "data_basis": "Summer 2026 published (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "tom-sawyer-altadena",
+      "name": "Tom Sawyer Camps – Holiday Camps, Saturday Camp & Rock Climbing Club",
+      "provider": "Tom Sawyer Camps",
+      "city": "Altadena",
+      "zip_code": "91001",
+      "zip_codes": [
+        "91001"
+      ],
+      "neighborhood_or_address": "Camp office: 707 W Woodbury Rd, Suite F, Altadena",
+      "serves_cities": [
+        "Altadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break",
+        "Year-Round"
+      ],
+      "age_min": 3,
+      "age_max": 14,
+      "age_label": "Holiday camps ages 3–6th grade; Climbing Club ages 10–14",
+      "skill_level": "All Levels",
+      "cost_summary": "Holiday camps $100/day (Dec 31 half-day $60); Saturday Camp $190 per two Saturdays; Rock Climbing Club $270 per 6 weeks; horseback lessons $65.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Holiday camps 9:00 AM–3:00 PM (Dec 21–23, 28–31, Jan 4–8); Saturday Camp 9 AM–2 PM; Climbing Club Wed 4:00–5:30 PM",
+      "activities_summary": "Outdoor day camp: climbing wall, horses, archery, hiking and games; also MLK/Presidents' Day camps.",
+      "registration_notes": "Winter camp registration opened Nov 6, 2026. Summer 2026 registration is closed. 626-794-1156.",
+      "website_url": "https://tomsawyercamps.com/dates-and-rates/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "tomsawyercamps.com/dates-and-rates",
+      "data_basis": "2026–27 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "galileo-pasadena",
+      "name": "Camp Galileo Pasadena (New Horizon School)",
+      "provider": "Galileo Camps",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "651 Orange Grove Blvd",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "STEM",
+        "Day Camp",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 14,
+      "age_label": "Grades K–8 (site lists pre-K–10 across programs)",
+      "skill_level": "All Levels",
+      "cost_summary": "Contact / varies — 2027 weekly pricing not yet verified.",
+      "budget_tier": "Varies",
+      "hours": "9:00 AM–3:00 PM; extended care 8–9 AM and 3–6 PM",
+      "activities_summary": "STEAM project camp: opening ceremony, Innovator's Studio builds, Idea Lab challenges, outdoor adventure and closing ceremony.",
+      "registration_notes": "Weekly sessions; scholarships page available at galileo-camps.com.",
+      "website_url": "https://galileo-camps.com/our-camps/locations/new-horizon-school-pasadena/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "galileo-camps.com Pasadena page",
+      "data_basis": "2026 provider page (price not captured)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "steve-kates-pasadena",
+      "name": "Steve & Kate's Camp Pasadena (Walden School)",
+      "provider": "Steve & Kate's Camp",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107"
+      ],
+      "neighborhood_or_address": "Walden School, 74 S San Gabriel Blvd",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Arts",
+        "STEM"
+      ],
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 12,
+      "age_label": "Ages 4–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Winter break: $129/day (Dec 21–31, closed Dec 25) per Summerground; Summer 2027 fees coming soon. Day-pass model; unused days refunded.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "8:00 AM–6:00 PM (lunch & snacks included)",
+      "activities_summary": "Campers choose their own activities (coding, sewing, making, sports); buy any number of day passes.",
+      "registration_notes": "Interest list for Summer 2027 open; Bright Horizons Back-Up Care accepted. 323-244-2531.",
+      "website_url": "https://steveandkatescamp.com/pasadena-winter-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "steveandkatescamp.com; Summerground winter guide",
+      "data_basis": "Winter 2026 (price from secondary source)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "idtech-caltech",
+      "name": "iD Tech Camps at Caltech",
+      "provider": "iD Tech",
+      "city": "Pasadena",
+      "zip_code": "91125",
+      "zip_codes": [
+        "91125"
+      ],
+      "neighborhood_or_address": "1200 E California Blvd (Caltech)",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 7,
+      "age_max": 17,
+      "age_label": "Ages 7–17",
+      "skill_level": "All Levels",
+      "cost_summary": "Starting at $1,279 per week (2026 listing).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Day camp ~9:00 AM–4:30 PM (check-in 8:30)",
+      "activities_summary": "Coding, game development, robotics and 3D printing on Caltech's campus.",
+      "registration_notes": "Registration for Summer 2027 is open on idtech.com but not at the Caltech location (as of Dec 1, 2026).",
+      "website_url": "https://www.idtech.com/locations/california-summer-camps/caltech",
+      "source_verified_date": "2026-12-01",
+      "data_source": "idtech.com Caltech page",
+      "data_basis": "2026 published (2027 not open here)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "planetbravo-eagle-rock",
+      "name": "PlanetBravo Eagle Rock/Pasadena Summer Camps (Basecamp, Junior STEM, Techno-tainment)",
+      "provider": "PlanetBravo",
+      "city": "Los Angeles",
+      "zip_code": "90041",
+      "zip_codes": [
+        "90041"
+      ],
+      "neighborhood_or_address": "St. Dominic School, 2005 Merton Ave, Eagle Rock",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "STEM",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 14,
+      "age_label": "Grades K–9",
+      "skill_level": "All Levels",
+      "cost_summary": "Regular base tuition $499–$599 per week (additional fees may apply); early-bird deals start at $399/week.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "9:00 AM–3:00 PM, Mon–Fri, 1-week sessions Jun 21–Jul 30, 2027; extended care until 5:30 PM",
+      "activities_summary": "Basecamp games & crafts, hands-on Junior STEM, and week-long technology courses.",
+      "registration_notes": "Summer 2027 is open now. Pay Over Time: 25% down for eligible Dec–Feb signups, no plan fee, monthly payments through May 15, 2027.",
+      "website_url": "https://www.planetbravo.com/camps/pasadena.php",
+      "source_verified_date": "2026-12-01",
+      "data_source": "planetbravo.com rates & Eagle Rock page",
+      "data_basis": "Summer 2027 published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "rbac-adventure-camp",
+      "name": "Anderson Adventure Camp H2O at Rose Bowl Aquatics Center",
+      "provider": "Rose Bowl Aquatics Center (RBAC)",
+      "city": "Pasadena",
+      "zip_code": "91103",
+      "zip_codes": [
+        "91103"
+      ],
+      "neighborhood_or_address": "360 N Arroyo Blvd",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Aquatics",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 12,
+      "age_label": "Grades 1–6",
+      "skill_level": "All Levels",
+      "cost_summary": "2026: $500/week ($400 for the Jun 29–Jul 2 week); after care $25/day or $100/week.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Camp 9:00 AM–3:00 PM (drop-off 8–9); after care 3–6 PM",
+      "activities_summary": "Weekly camp with an Olympic pool, optional daily swim lesson, arts & crafts, sports, special events and field trips included in tuition.",
+      "registration_notes": "2026 camp sold out by mid-July; $125 deposit/week; no refunds (credits possible). 2027 details TBA. Camp@rosebowlaquatics.org.",
+      "website_url": "https://rosebowlaquatics.org/camp",
+      "source_verified_date": "2026-12-01",
+      "data_source": "rosebowlaquatics.org/camp",
+      "data_basis": "Summer 2026 published (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "polysummer",
+      "name": "PolySummer & Sports Camps (Polytechnic School)",
+      "provider": "Polytechnic School",
+      "city": "Pasadena",
+      "zip_code": "91106",
+      "zip_codes": [
+        "91106"
+      ],
+      "neighborhood_or_address": "1030 E California Blvd",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Basketball",
+        "Soccer"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 14,
+      "age_label": "Grades 1–8",
+      "skill_level": "All Levels",
+      "cost_summary": "2026 sports camps: $375 per camp (5 days, 3 hours). Summer 2027 rates TBA.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Sports camps 9 AM–12 PM or 1–4 PM; Summer 2027: sports camps Jun 14–17; Sessions Jun 21–Jul 9 and Jul 12–30",
+      "activities_summary": "Specialty sports (basketball, soccer, water polo, baseball/softball, cheer, football, pickleball) plus flexible two three-week enrichment sessions.",
+      "registration_notes": "Open to families beyond Poly. PolySummer@polytechnic.org, 626-396-6307.",
+      "website_url": "https://polysummerpasadena.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "polysummerpasadena.org",
+      "data_basis": "Summer 2026 rates; 2027 dates published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "stratford-altadena",
+      "name": "Summer@Stratford – Stratford School Altadena",
+      "provider": "Stratford School Altadena",
+      "city": "Altadena",
+      "zip_code": "91001",
+      "zip_codes": [
+        "91001"
+      ],
+      "neighborhood_or_address": "2046 Allen Ave",
+      "serves_cities": [
+        "Altadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Arts",
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 3,
+      "age_max": 11,
+      "age_label": "Preschool–5th grade",
+      "skill_level": "All Levels",
+      "cost_summary": "Contact / varies — price varies by camp.",
+      "budget_tier": "Varies",
+      "hours": "8:30 AM–3:30 PM (2026 season Jun 2–Aug 7)",
+      "activities_summary": "Roar and Explore day camps plus themed camps for preschool through grade 5.",
+      "registration_notes": "Camp portal at stratfordschools.com/summer; (626) 794-1000.",
+      "website_url": "https://www.stratfordschools.com/schools/southern-california/los-angeles/altadena-allen/after-school/summer-camps/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Stratford Schools; PasadenaNow (Jun 4, 2026)",
+      "data_basis": "Summer 2026 published (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "coderschool-pasadena",
+      "name": "theCoderSchool Pasadena – Coding & Robotics Classes and Winter RoboCode Camp",
+      "provider": "theCoderSchool",
+      "city": "Pasadena",
+      "zip_code": "91105",
+      "zip_codes": [
+        "91105"
+      ],
+      "neighborhood_or_address": "319 S Arroyo Pkwy, Suite 5",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "STEM"
+      ],
+      "seasons": [
+        "Winter",
+        "Summer",
+        "Year-Round"
+      ],
+      "age_min": 7,
+      "age_max": 18,
+      "age_label": "Ages 7–18",
+      "skill_level": "All Levels",
+      "cost_summary": "Winter RoboCode camp $560 for 4 days (Dec 21–24) per Summerground; after care $30/day.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Camps 9:30 AM–3:30 PM; after care to 6 PM",
+      "activities_summary": "Scratch/Python coding, AI and robotics (VEX IQ, LEGO SPIKE) with small groups; free trial class offered.",
+      "registration_notes": "Camp full refund if canceled 21+ days ahead (50% 7+ days). (626) 345-5875.",
+      "website_url": "https://www.thecoderschool.com/locations/pasadena/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "thecoderschool.com/locations/pasadena; Summerground",
+      "data_basis": "2026–27 (price from secondary source)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "theatre-360",
+      "name": "Theatre 360 – Youth Theatre Classes & Seasonal Camps",
+      "provider": "Theatre 360",
+      "city": "Pasadena",
+      "zip_code": "91107",
+      "zip_codes": [
+        "91107"
+      ],
+      "neighborhood_or_address": "2623 E Foothill Blvd, Ste 104",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Arts",
+        "Dance"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break",
+        "Summer",
+        "Year-Round"
+      ],
+      "age_min": 3,
+      "age_max": 19,
+      "age_label": "Ages 3–19",
+      "skill_level": "All Levels",
+      "cost_summary": "Contact / varies (2025 winter camp was $425 per Summerground).",
+      "budget_tier": "Varies",
+      "hours": "Camps 9 AM–3 PM (2025 winter)",
+      "activities_summary": "Acting, musical theatre, voice and dance classes with showcase camps; Academy for ages 13–19.",
+      "registration_notes": "2026 winter camp dates not yet posted. (626) 577-5922.",
+      "website_url": "https://www.theatre360.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "theatre360.org; Summerground",
+      "data_basis": "Provider site; camp pricing not current",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-zoo-camp",
+      "name": "L.A. Zoo Camp & Zoo Camp Academy",
+      "provider": "Los Angeles Zoo and Botanical Gardens",
+      "city": "Los Angeles",
+      "zip_code": "90027",
+      "zip_codes": [
+        "90027"
+      ],
+      "neighborhood_or_address": "5333 Zoo Dr (Griffith Park)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Nature",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Pre-K (age 4)–4th grade; Academy 5th–8th",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $450/week ($50 off members); Academy $550 for the Aug 3–7 week.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "9:00 AM–3:00 PM; extended care 7:30 AM–5:00 PM",
+      "activities_summary": "Outdoor animal & conservation camp; Academy week includes an overnight.",
+      "registration_notes": "Summer 2026 sold out; registration uses an online waiting room/virtual queue. 2027 dates TBA.",
+      "website_url": "https://lazoo.org/plan-your-visit/camps-and-classes/zoo-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "lazoo.org Zoo Camp page",
+      "data_basis": "Summer 2026 published (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    }
+  ]
+}
