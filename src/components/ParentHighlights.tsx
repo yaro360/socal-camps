@@ -4,46 +4,45 @@ export function ParentHighlights() {
       <div className="max-w-7xl mx-auto">
         <h2 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
           <span className="text-2xl">💡</span>
-          Parent Tips & Upcoming Deadlines
+          Parent Tips & Upcoming Registration Windows
         </h2>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {/* Low-cost spotlight */}
           <HighlightCard
             icon="💚"
-            title="Low-Cost & Scholarship Options"
+            title="Free & Low-Cost Options Across LA"
             items={[
               <><strong>PlayLA ($10)</strong> – 40+ sports at 88 LA rec centers. Waivers available for qualifying families.</>,
-              <><strong>Pasadena PRCS</strong> – Residents/PUSD students pay $10–$75 for most programs. Ask about <em>Passport to Fun</em> scholarships: (626) 744-6500.</>,
-              <><strong>Boys & Girls Clubs</strong> – Financial aid always available. No child turned away for cost.</>,
-              <><strong>AYSO</strong> – Pay-what-you-can available for soccer registration.</>,
+              <><strong>Municipal Rec Camps</strong> – Pasadena, Glendale, Burbank, Arcadia & more offer resident rates from $10–$100/week. Check each city's Parks & Rec for scholarships.</>,
+              <><strong>Boys & Girls Clubs</strong> – Pasadena, Burbank, and SGV locations. Financial aid always available.</>,
+              <><strong>YMCA LA</strong> – Sliding-scale fees and Open Doors financial assistance at all branches.</>,
+              <><strong>AYSO Soccer</strong> – Pay-what-you-can available. Regions in Pasadena, Glendale, Burbank, Arcadia and more.</>,
             ]}
           />
 
-          {/* Deadlines */}
+          {/* Summer/Winter coverage */}
           <HighlightCard
-            icon="📅"
-            title="Dec 2026 – Jan 2027 Deadlines"
+            icon="☀️"
+            title="Summer & Winter Camp Planning"
             items={[
-              <><strong>Dec 15</strong> – Pasadena PRCS winter swim lessons (residents)</>,
-              <><strong>Dec 22</strong> – Pasadena PRCS winter swim (non-residents)</>,
-              <><strong>Dec 31</strong> – AYSO Winter Stars 80% refund cutoff</>,
-              <><strong>Jan 3, 2027</strong> – Pasadena Little League early rate ($100 vs $150)</>,
-              <><strong>Jan 5, 2027</strong> – Los Feliz AYSO Spring early rate ($300 vs $350)</>,
-              <><strong>Jan 16, 2027</strong> – West Pasadena Little League registration closes</>,
-              <><strong>Jan 24, 2027</strong> – Pasadena Youth Basketball registration closes</>,
+              <><strong>Summer 2027</strong> – Most camp registration opens Jan–Mar 2027. City rec programs fill fast—register opening day.</>,
+              <><strong>Winter Break 2026</strong> – Many cities offer Dec 23–Jan 6 break camps. Check Pasadena, Arcadia, La Cañada for openings.</>,
+              <><strong>Spring Break 2027</strong> – Limited spots; registration typically 4–6 weeks before break dates.</>,
+              <><strong>Year-Round Options</strong> – Martial arts, gymnastics, swim lessons, and arts classes run continuously across all cities.</>,
             ]}
           />
 
-          {/* Altadena / Fire recovery */}
+          {/* Regional highlights */}
           <HighlightCard
-            icon="🏕️"
-            title="Altadena Park Updates (Post-Eaton Fire)"
+            icon="🏙️"
+            title="Highlights by Area"
             items={[
-              <><strong>Loma Alta Park</strong> – Reopened May 2025. Tiny Tots, after-school, and summer programs running.</>,
-              <><strong>Farnsworth Park</strong> – Groundbreaking Nov 2026 (Dodgers Dreamfields). Baseball fields currently closed.</>,
-              <><strong>Charles White Park</strong> – Groundbreaking Oct 2026. Reopening TBA.</>,
-              <>Fire-affected families: Armory Center for the Arts offers full financial aid for San Gabriel residents.</>,
+              <><strong>Pasadena/Altadena</strong> – PRCS camps ($10–$75 for residents), Kidspace, Rose Bowl Aquatics, Armory arts scholarships.</>,
+              <><strong>San Gabriel Valley</strong> – Arcadia Wilderness Camp, La Cañada Day Camp, Sierra Madre rec. Great outdoor programs.</>,
+              <><strong>Glendale/Burbank</strong> – City camps, YMCA, plus studio-adjacent specialty camps (animation, film, voice).</>,
+              <><strong>LA Westside</strong> – Culver City, Santa Monica, Malibu day camps and surf/beach programs.</>,
+              <><strong>Fire-Affected Families</strong> – Many programs offer full financial aid—ask about hardship waivers.</>,
             ]}
           />
         </div>

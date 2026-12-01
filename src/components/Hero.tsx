@@ -17,7 +17,7 @@ export function Hero({ programs }: HeroProps) {
         </h1>
         
         <p className="text-lg sm:text-xl text-orange-100 mb-8 max-w-2xl mx-auto">
-          Find the perfect camp, sports league, or class for your kid — 
+          {stats.totalPrograms} verified programs across {stats.cityCount} Greater LA & San Gabriel Valley cities — 
           filter by city, age, season, budget, and more. All programs verified December 2026.
         </p>
 
@@ -28,9 +28,9 @@ export function Hero({ programs }: HeroProps) {
             icon="📋"
           />
           <StatBadge 
-            value={stats.zipCodesCount} 
-            label="Zip Codes" 
-            icon="📍"
+            value={stats.cityCount} 
+            label="Cities Covered" 
+            icon="🏙️"
           />
           <StatBadge 
             value={stats.freeOrLowCost} 
@@ -40,7 +40,7 @@ export function Hero({ programs }: HeroProps) {
         </div>
 
         <div className="text-sm text-orange-100 opacity-90">
-          Pasadena • Altadena • Los Angeles
+          Greater Los Angeles & San Gabriel Valley
         </div>
       </div>
     </section>

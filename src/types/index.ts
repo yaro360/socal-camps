@@ -39,7 +39,7 @@ export interface ProgramsData {
   programs: Program[];
 }
 
-export type City = 'All' | 'Pasadena' | 'Altadena' | 'Los Angeles';
+export type City = 'All' | (string & {});
 export type Season = 'All' | 'Summer' | 'Winter' | 'Spring Break' | 'Fall/Spring League' | 'Year-Round';
 export type BudgetTier = 'All' | 'Free / Low-Cost (<$100)' | 'Mid-Range ($100–$350/wk)' | 'Premium ($350+/wk)' | 'Varies';
 export type SkillLevel = 'All' | 'All Levels' | 'Beginner / Rec' | 'Intermediate' | 'Competitive / Club';

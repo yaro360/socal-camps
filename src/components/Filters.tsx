@@ -1,12 +1,15 @@
+import { useState } from 'react';
 import type { FilterState, City, Season, BudgetTier, SkillLevel } from '../types';
 
 interface FiltersProps {
   filters: FilterState;
   setFilters: React.Dispatch<React.SetStateAction<FilterState>>;
   categories: string[];
-  cityCounts: { cities: City[]; counts: Record<City, number> };
+  cityCounts: { cities: City[]; counts: Record<string, number> };
   resultCount: number;
 }
+
+const TOP_CITIES_COUNT = 5;
 
 const SEASONS: Season[] = ['All', 'Summer', 'Winter', 'Spring Break', 'Fall/Spring League', 'Year-Round'];
 const BUDGET_TIERS: BudgetTier[] = ['All', 'Free / Low-Cost (<$100)', 'Mid-Range ($100–$350/wk)', 'Premium ($350+/wk)', 'Varies'];
@@ -65,18 +68,12 @@ export function Filters({ filters, setFilters, categories, cityCounts, resultCou
           </div>
         </div>
 
-        {/* City tabs */}
-        <div className="flex flex-wrap gap-2 mb-4">
-          {cityCounts.cities.map(city => (
-            <button
-              key={city}
-              onClick={() => updateFilter('city', city)}
-              className={`filter-btn ${filters.city === city ? 'filter-btn-active' : 'filter-btn-inactive'}`}
-            >
-              {city} <span className="ml-1 opacity-75">({cityCounts.counts[city]})</span>
-            </button>
-          ))}
-        </div>
+        {/* City tabs - Top cities as pills + dropdown for all */}
+        <CityFilter 
+          cityCounts={cityCounts}
+          selectedCity={filters.city}
+          onCityChange={(city) => updateFilter('city', city)}
+        />
 
         {/* Filter row 1: Age */}
         <div className="mb-4">
@@ -196,6 +193,97 @@ function FilterSelect<T extends string>({ label, value, options, optionLabels, o
           </option>
         ))}
       </select>
+    </div>
+  );
+}
+
+interface CityFilterProps {
+  cityCounts: { cities: City[]; counts: Record<string, number> };
+  selectedCity: City;
+  onCityChange: (city: City) => void;
+}
+
+function CityFilter({ cityCounts, selectedCity, onCityChange }: CityFilterProps) {
+  const [showAllCities, setShowAllCities] = useState(false);
+  
+  const topCities = cityCounts.cities.slice(0, TOP_CITIES_COUNT + 1);
+  const remainingCities = cityCounts.cities.slice(TOP_CITIES_COUNT + 1);
+  const hasMoreCities = remainingCities.length > 0;
+  
+  const isSelectedInRemaining = remainingCities.includes(selectedCity);
+
+  return (
+    <div className="mb-4">
+      <div className="flex flex-wrap items-center gap-2">
+        {topCities.map(city => (
+          <button
+            key={city}
+            onClick={() => onCityChange(city)}
+            className={`filter-btn ${selectedCity === city ? 'filter-btn-active' : 'filter-btn-inactive'}`}
+          >
+            {city} <span className="ml-1 opacity-75">({cityCounts.counts[city]})</span>
+          </button>
+        ))}
+        
+        {hasMoreCities && (
+          <>
+            {/* Dropdown for remaining cities */}
+            <div className="relative">
+              <select
+                value={isSelectedInRemaining ? selectedCity : ''}
+                onChange={(e) => {
+                  if (e.target.value) {
+                    onCityChange(e.target.value);
+                  }
+                }}
+                className={`px-3 py-1.5 border rounded-lg text-sm focus:ring-2 focus:ring-orange-500 focus:border-orange-500 bg-white min-w-[160px] ${
+                  isSelectedInRemaining 
+                    ? 'border-orange-500 bg-orange-50 text-orange-700 font-medium' 
+                    : 'border-gray-300 text-gray-600'
+                }`}
+              >
+                <option value="">+ {remainingCities.length} more cities</option>
+                {remainingCities.map(city => (
+                  <option key={city} value={city}>
+                    {city} ({cityCounts.counts[city]})
+                  </option>
+                ))}
+              </select>
+            </div>
+            
+            {/* Expand button to show all cities */}
+            <button
+              onClick={() => setShowAllCities(!showAllCities)}
+              className="text-sm text-orange-600 hover:text-orange-700 font-medium flex items-center gap-1"
+            >
+              {showAllCities ? 'Show less' : 'Show all'}
+              <svg 
+                className={`w-4 h-4 transition-transform ${showAllCities ? 'rotate-180' : ''}`} 
+                fill="none" 
+                stroke="currentColor" 
+                viewBox="0 0 24 24"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+          </>
+        )}
+      </div>
+      
+      {/* Expanded view - all remaining cities as pills */}
+      {showAllCities && hasMoreCities && (
+        <div className="flex flex-wrap gap-2 mt-3 pt-3 border-t border-gray-100">
+          {remainingCities.map(city => (
+            <button
+              key={city}
+              onClick={() => onCityChange(city)}
+              className={`filter-btn text-sm ${selectedCity === city ? 'filter-btn-active' : 'filter-btn-inactive'}`}
+            >
+              {city} <span className="ml-1 opacity-75">({cityCounts.counts[city]})</span>
+            </button>
+          ))}
+        </div>
+      )}
     </div>
   );
 }
