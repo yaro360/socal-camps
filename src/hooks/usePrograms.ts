@@ -80,13 +80,7 @@ export function useFilteredPrograms(programs: Program[], filters: FilterState) {
 
 export function useCityCounts(programs: Program[], filters: Omit<FilterState, 'city'>) {
   return useMemo(() => {
-    const cities: City[] = ['All', 'Pasadena', 'Altadena', 'Los Angeles'];
-    const counts: Record<City, number> = {
-      'All': 0,
-      'Pasadena': 0,
-      'Altadena': 0,
-      'Los Angeles': 0,
-    };
+    const counts: Record<string, number> = { 'All': 0 };
 
     programs.forEach(p => {
       let matches = true;
@@ -126,11 +120,15 @@ export function useCityCounts(programs: Program[], filters: Omit<FilterState, 'c
 
       if (matches) {
         counts['All']++;
-        if (p.city === 'Pasadena') counts['Pasadena']++;
-        else if (p.city === 'Altadena') counts['Altadena']++;
-        else if (p.city === 'Los Angeles') counts['Los Angeles']++;
+        counts[p.city] = (counts[p.city] || 0) + 1;
       }
     });
+
+    const sortedCities = Object.keys(counts)
+      .filter(c => c !== 'All')
+      .sort((a, b) => counts[b] - counts[a]);
+
+    const cities: City[] = ['All', ...sortedCities];
 
     return { cities, counts };
   }, [programs, filters]);
@@ -145,16 +143,21 @@ export function getCategories(programs: Program[]): string[] {
 export function getStats(programs: Program[]) {
   const freeOrLowCost = programs.filter(p => p.budget_tier === 'Free / Low-Cost (<$100)').length;
   const zipCodes = new Set<string>();
+  const cities = new Set<string>();
   programs.forEach(p => {
     if (p.zip_code && p.zip_code !== 'Various' && p.zip_code !== 'Citywide') {
       zipCodes.add(p.zip_code);
     }
     p.zip_codes.forEach(z => zipCodes.add(z));
+    if (p.city) {
+      cities.add(p.city);
+    }
   });
   
   return {
     totalPrograms: programs.length,
     freeOrLowCost,
     zipCodesCount: zipCodes.size,
+    cityCount: cities.size,
   };
 }

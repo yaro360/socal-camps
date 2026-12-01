@@ -1,76 +1,137 @@
 {
-  "title": "Pasadena, Altadena & Los Angeles Youth Camps & Sports Guide – Phase 1 dataset",
+  "title": "Southern California Youth Camps & Sports Guide – Pasadena, Altadena, Los Angeles & Nearby Cities",
   "generated": "2026-12-01 (America/Los_Angeles)",
-  "program_count": 50,
+  "program_count": 151,
   "by_city": {
-    "Pasadena": 33,
-    "Altadena": 7,
-    "Los Angeles": 10
+    "Pasadena": 38,
+    "Altadena": 8,
+    "Los Angeles": 47,
+    "Burbank": 8,
+    "Alhambra": 6,
+    "Glendale": 4,
+    "Culver City": 3,
+    "Malibu": 1,
+    "La Cañada Flintridge": 12,
+    "Sierra Madre": 2,
+    "Monrovia": 2,
+    "South Pasadena": 4,
+    "Arcadia": 11,
+    "Topanga": 1,
+    "San Marino": 2,
+    "Santa Monica": 1,
+    "West Hollywood": 1
   },
   "by_category": {
-    "Day Camp": 19,
-    "Multi-Sport": 16,
-    "Arts": 12,
-    "Soccer": 10,
-    "Basketball": 8,
-    "STEM": 8,
-    "Aquatics": 6,
-    "Nature": 5,
-    "Youth Development": 5,
-    "Baseball": 5,
-    "Flag Football": 2,
-    "Martial Arts": 2,
-    "Music": 2,
-    "Dance": 2,
-    "Volleyball": 1,
-    "Tennis": 1,
-    "Gymnastics": 1
+    "Day Camp": 83,
+    "Multi-Sport": 63,
+    "Arts": 47,
+    "Aquatics": 26,
+    "STEM": 23,
+    "Nature": 18,
+    "Soccer": 15,
+    "Youth Development": 13,
+    "Basketball": 11,
+    "Baseball": 11,
+    "Dance": 6,
+    "Tennis": 4,
+    "Gymnastics": 4,
+    "Flag Football": 3,
+    "Martial Arts": 3,
+    "Music": 3,
+    "Volleyball": 2,
+    "Academic": 2
   },
   "by_budget_tier": {
-    "Free / Low-Cost (<$100)": 15,
-    "Varies": 12,
-    "Mid-Range ($100–$350/wk)": 16,
-    "Premium ($350+/wk)": 7
+    "Free / Low-Cost (<$100)": 23,
+    "Varies": 39,
+    "Mid-Range ($100–$350/wk)": 64,
+    "Premium ($350+/wk)": 25
   },
   "by_season": {
-    "Summer": 22,
-    "Winter": 21,
-    "Spring Break": 6,
-    "Fall/Spring League": 14,
-    "Year-Round": 17
+    "Summer": 83,
+    "Winter": 38,
+    "Spring Break": 12,
+    "Fall/Spring League": 34,
+    "Year-Round": 24
   },
   "by_skill_level": {
-    "All Levels": 37,
-    "Beginner / Rec": 9,
+    "All Levels": 108,
+    "Beginner / Rec": 39,
     "Intermediate": 3,
     "Competitive / Club": 1
   },
   "zip_codes_covered": [
     "90004",
+    "90007",
+    "90012",
     "90018",
     "90020",
+    "90024",
     "90025",
+    "90026",
     "90027",
     "90029",
+    "90036",
     "90037",
     "90041",
     "90044",
+    "90045",
+    "90046",
+    "90064",
     "90065",
+    "90089",
+    "90095",
+    "90230",
+    "90232",
+    "90265",
+    "90272",
+    "90290",
+    "90292",
+    "90405",
     "91001",
+    "91006",
+    "91007",
+    "91011",
+    "91016",
+    "91020",
+    "91024",
+    "91030",
+    "91042",
     "91101",
     "91103",
     "91104",
     "91105",
     "91106",
     "91107",
-    "91125"
+    "91108",
+    "91125",
+    "91204",
+    "91205",
+    "91208",
+    "91306",
+    "91316",
+    "91326",
+    "91335",
+    "91401",
+    "91411",
+    "91502",
+    "91504",
+    "91505",
+    "91506",
+    "91602",
+    "91604",
+    "91607",
+    "91801"
   ],
   "notes": [
     "Prices are the latest published; many 2027 camp rates are not yet posted and 2026 rates are shown and labeled.",
     "'Contact / varies' means no public price was found.",
     "Budget tiers use cost per enrollment unit: per week for camps; per season/session for leagues & classes; per month for ongoing programs.",
     "age_max is capped at 17 for open-ended ages; age_label keeps the provider's wording.",
-    "data_basis flags items whose winter prices come from a secondary aggregator (Summerground) rather than the provider."
+    "data_basis flags items whose winter prices come from a secondary aggregator (Summerground) rather than the provider.",
+    "Dataset expanded 2026-12-01 to Burbank, Glendale, Alhambra, South Pasadena, Arcadia, Monrovia, Sierra Madre, San Marino, La Cañada Flintridge, Culver City, Malibu, Topanga and West Hollywood.",
+    "Burbank YMCA programs now come from ymcala.org Summer 2026 day-camp pages; stale burbankymca.org entries were removed.",
+    "Entries marked Varies had no public price in the sources checked."
   ],
   "programs": [
     {
@@ -1874,6 +1935,3713 @@
       "source_verified_date": "2026-12-01",
       "data_source": "lazoo.org Zoo Camp page",
       "data_basis": "Summer 2026 published (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-ucla-rec-day-camps",
+      "name": "UCLA Recreation Day Camps: Rec Camp, Rec Cubs & Rec Grizzlies",
+      "provider": "UCLA Recreation Youth Programs",
+      "city": "Los Angeles",
+      "zip_code": "90095",
+      "zip_codes": [
+        "90095"
+      ],
+      "neighborhood_or_address": "Sunset Canyon Recreation Center, UCLA campus, 330 De Neve Dr, Westwood",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood",
+        "Brentwood",
+        "Santa Monica"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 13,
+      "age_label": "Ages 5–13 (Rec Cubs 5–6; Rec Camp 5–10; Rec Grizzlies 11–13)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 weekly fee (general public): $695 for most weeks, $595 for short weeks 1 & 3; UCLA staff/faculty $595 / $495; UCLA students $445 / $375.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "8:30 AM–4:30 PM Mon–Fri (Rec Cubs 9:00 AM–4:00 PM; Grizzlies 8:30 AM–4:00 PM)",
+      "activities_summary": "One-week day camps with arts & crafts, noncompetitive sports and games, science-based fun and recreational swimming; grouped by age within a 2–3 year range. Learn-to-Swim add-on lessons available.",
+      "registration_notes": "Summer 2026 ran Jun 15–Aug 21; registration opened Feb 10, 2026. 2027 dates/fees not yet posted. Ages measured as of Sep 1.",
+      "website_url": "https://recreation.ucla.edu/summercamps/rec-camp",
+      "source_verified_date": "2026-12-01",
+      "data_source": "UCLA Recreation Summer Camps pages (recreation.ucla.edu/summercamps)",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-ucla-arts-camps",
+      "name": "UCLA Recreation Arts Camps: Theatrix & Creativity Clubhouse (K–2nd)",
+      "provider": "UCLA Recreation Youth Programs",
+      "city": "Los Angeles",
+      "zip_code": "90095",
+      "zip_codes": [
+        "90095"
+      ],
+      "neighborhood_or_address": "John Wooden Center (Theatrix) and Sunset Canyon Recreation Center (Creativity Clubhouse), UCLA campus, Westwood",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood",
+        "Brentwood"
+      ],
+      "categories": [
+        "Arts",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 7,
+      "age_label": "Ages 5–7 (K–2nd grade)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 weekly fee (general public): Theatrix $745; Creativity Clubhouse $535 (UCLA staff/faculty $595 / $425; students $465 / $335).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Theatrix 8:30 AM–4:00 PM; Creativity Clubhouse 9:30 AM–2:30 PM (no extended care)",
+      "activities_summary": "Theatrix: improv, storytelling, theater games, music, puppetry and crafts. Creativity Clubhouse: arts and crafts, science-based activities and basic writing around a daily read-aloud story.",
+      "registration_notes": "Summer 2026 offered select weeks only (Theatrix weeks 2, 4, 9; Clubhouse weeks 8–10). Registration opened Feb 10, 2026; 2027 TBA.",
+      "website_url": "https://recreation.ucla.edu/summercamps/theatrix",
+      "source_verified_date": "2026-12-01",
+      "data_source": "UCLA Recreation Theatrix and Creativity Clubhouse pages",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-ucla-strokes-plus",
+      "name": "UCLA Recreation Strokes+ Tennis, Swim & Arts Camp",
+      "provider": "UCLA Recreation Youth Programs",
+      "city": "Los Angeles",
+      "zip_code": "90095",
+      "zip_codes": [
+        "90095"
+      ],
+      "neighborhood_or_address": "Sunset Canyon Recreation Center, UCLA campus, Westwood",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood",
+        "Brentwood"
+      ],
+      "categories": [
+        "Tennis",
+        "Aquatics",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 7,
+      "age_max": 10,
+      "age_label": "Ages 7–10 (2nd–5th grade)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Summer 2026 (general public): half-day AM or PM $425/week ($365 weeks 1 & 3); all-day $795/week ($675 weeks 1 & 3).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "AM 8:00 AM–12:00 PM; PM 12:00–4:00 PM; all-day 8:00 AM–4:00 PM",
+      "activities_summary": "AM: group tennis and swim instruction for beginning and continuing campers in a noncompetitive setting. PM: arts & crafts, problem-solving, non-competitive sports and weekly water play.",
+      "registration_notes": "Summer 2026 weeks 1–7 (Jun 15–Jul 31). Registration opened Feb 10, 2026; 2027 TBA.",
+      "website_url": "https://recreation.ucla.edu/summercamps/Strokes",
+      "source_verified_date": "2026-12-01",
+      "data_source": "UCLA Recreation Strokes+ page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-ucla-adventure-camps",
+      "name": "UCLA Recreation Adventure Camps with Friday Field Trips: Discover & Voyager",
+      "provider": "UCLA Recreation Youth Programs",
+      "city": "Los Angeles",
+      "zip_code": "90095",
+      "zip_codes": [
+        "90095"
+      ],
+      "neighborhood_or_address": "Sunset Canyon Recreation Center, UCLA campus, Westwood (Voyager also uses Marina Aquatic Center, Marina del Rey)",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood",
+        "Santa Monica",
+        "Culver City"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Day Camp",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 8,
+      "age_max": 15,
+      "age_label": "Discover ages 8–10 (3rd–5th); Voyager ages 11–15 (6th–10th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 (general public): Discover $895/week ($1,044 for field-trip-heavy weeks 5, 7, 8); Voyager $995/week.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "8:30 AM–4:00 PM Mon–Fri (Fridays extended for field trips, 8:00 AM drop-off)",
+      "activities_summary": "Discover: recreational swimming, challenges and games plus weekly theme-park field trips (Six Flags, Knott's, Disneyland, Universal, etc.). Voyager: rock climbing, swimming, sailing and kayaking at the Marina Aquatic Center, and two field trips a week.",
+      "registration_notes": "Swim test required for water activities (25 consecutive yards and tread water 1 min). Summer 2026 weeks 2–8; registration opened Feb 10, 2026; 2027 TBA.",
+      "website_url": "https://recreation.ucla.edu/summercamps/discover",
+      "source_verified_date": "2026-12-01",
+      "data_source": "UCLA Recreation Discover and Voyager pages",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-ucla-sailing-camp",
+      "name": "UCLA Recreation Sailing Camp at Marina Aquatic Center",
+      "provider": "UCLA Recreation Youth Programs",
+      "city": "Los Angeles",
+      "zip_code": "90292",
+      "zip_codes": [
+        "90292"
+      ],
+      "neighborhood_or_address": "UCLA Marina Aquatic Center, 14001 Fiji Way, Marina del Rey",
+      "serves_cities": [
+        "Los Angeles",
+        "Marina del Rey",
+        "Venice",
+        "Culver City"
+      ],
+      "categories": [
+        "Aquatics",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 11,
+      "age_max": 15,
+      "age_label": "Ages 11–15 (6th–10th grade)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Summer 2026 weekly fee (general public): $795 (UCLA staff/faculty $695; students $495).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "8:30 AM–4:00 PM Mon–Fri (no extended care; no transportation from UCLA campus)",
+      "activities_summary": "One-week full-day camp that combines land and water exercises to teach sailing fundamentals in Marina del Rey.",
+      "registration_notes": "Swim test required. Summer 2026 weeks ran through Aug 7; registration opened Feb 10, 2026; 2027 TBA.",
+      "website_url": "https://recreation.ucla.edu/summercamps/sailing-camp",
+      "source_verified_date": "2026-12-01",
+      "data_source": "UCLA Recreation Sailing Camp page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-csc-hands-on-camp",
+      "name": "California Science Center Hands-On Science Camp",
+      "provider": "California Science Center",
+      "city": "Los Angeles",
+      "zip_code": "90037",
+      "zip_codes": [
+        "90037"
+      ],
+      "neighborhood_or_address": "Wallis Annenberg Building for Science Learning and Innovation, 700 Exposition Park Dr, Exposition Park",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "STEM",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 3,
+      "age_max": 13,
+      "age_label": "Pre-K (age 3) through 8th grade; 25+ courses",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $240 per half-day class ($225 members); $480 per full-day class ($450 members); optional Extended Day $120/week ($110 members). Scholarships available.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Half-day 9:00–11:30 AM or 12:30–3:00 PM (Pre-K 2-hour classes); extended day 8:00 AM–5:00 PM",
+      "activities_summary": "Weeklong science classes in physics, chemistry, biology, space and Earth science (e.g., Vet Detectives, Blast Off!, Chemical Meltdown, Skate Science, Eclectic Engineering) taught by degreed educators in the Big Lab.",
+      "registration_notes": "Summer 2026 ran Jun 15–Aug 7 (7 weeks). Member pre-sale Feb 18–24, general enrollment Feb 25, 2026; 2027 dates TBA. Call (213) 744-7444.",
+      "website_url": "https://californiasciencecenter.org/programs/summer-camp/parent-information",
+      "source_verified_date": "2026-12-01",
+      "data_source": "California Science Center Hands-On Science Camp 2026 flyer and parent information",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-nhm-adventures-in-nature",
+      "name": "Natural History Museum Adventures in Nature Day Camps (Grades K–5)",
+      "provider": "Natural History Museum of Los Angeles County",
+      "city": "Los Angeles",
+      "zip_code": "90007",
+      "zip_codes": [
+        "90007"
+      ],
+      "neighborhood_or_address": "900 Exposition Blvd, Exposition Park",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Nature",
+        "STEM",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 11,
+      "age_label": "Grades K–5",
+      "skill_level": "All Levels",
+      "cost_summary": "Weekly fee not posted for 2027 yet; a third-party directory (1degree.org) listed $315/week members and $350/week non-members. Extended care $75/week (2026).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–3:00 PM Mon–Fri (check-in 8:30–9:00); extended care until 5:00 PM",
+      "activities_summary": "Weeklong themed camps using the museum's research collections, from bugs to dinosaurs, with outdoor time in the Nature Gardens; low staff-to-camper ratio.",
+      "registration_notes": "Provider says camp returns Summer 2027; registration expected early 2027. Questions: AIN@nhm.org, (213) 763-DINO.",
+      "website_url": "https://nhm.org/adventures-nature-day-camps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "NHM Adventures in Nature page and 2026 Parent Guide; price from 1degree.org (secondary)",
+      "data_basis": "Price from secondary directory; 2027 TBA",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-tumbleweed-day-camp",
+      "name": "Tumbleweed Day Camp (Pre-K–8th grade, free bus transportation)",
+      "provider": "Tumbleweed Day Camp",
+      "city": "Los Angeles",
+      "zip_code": "Various",
+      "zip_codes": [],
+      "neighborhood_or_address": "Free bus transportation from pickup stops around Los Angeles; camp site details on provider site; Tumbleweed South serves PK–2nd",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer",
+        "Winter"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "PK through 8th grade (campers must be 4+)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2027: $985/week plus $75 registration fee per child per summer; early-registration 'Tumbleweed Forever Rate' if registered before Dec 31.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Buses pick up 8:00–9:00 AM and arrive at camp ~9:15 AM",
+      "activities_summary": "Traditional outdoor day camp with daily-changing activities, theme weeks and small 5:1 camper-to-counselor ratios; separate Tumbleweed South program for PK–2nd grade. Winter camp Dec 21–24 and Dec 28–31, 2026.",
+      "registration_notes": "Summer 2027 weeks run Jun 14–Aug 13. Winter 2026 enrollment open now.",
+      "website_url": "https://www.tumbleweedcamp.com/dates-tuition",
+      "source_verified_date": "2026-12-01",
+      "data_source": "tumbleweedcamp.com dates & tuition and programs pages",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bur-summer-daze",
+      "name": "Burbank Summer Daze Day Camps (McCambridge, Robert Gross & Verdugo)",
+      "provider": "City of Burbank Parks & Recreation",
+      "city": "Burbank",
+      "zip_code": "91505",
+      "zip_codes": [
+        "91505",
+        "91506",
+        "91504"
+      ],
+      "neighborhood_or_address": "McCambridge Park, 1515 N Glenoaks Blvd; Robert Gross Park, 2800 W Empire Ave; Verdugo Park, 3201 W Verdugo Ave",
+      "serves_cities": [
+        "Burbank"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 11,
+      "age_label": "Ages 5½–10 (McCambridge, Verdugo) and 5½–11 (Robert Gross)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 rates: $220/week ($185 for the short weeks 3 & 5); $40 extended care per session; +$10 per session for non-residents.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM Mon–Fri; extended care 7:30–9:00 AM and 4:00–6:00 PM",
+      "activities_summary": "Ten one-week themed sessions (e.g., Cosmic Campers, Camps Got Talent, Neon Odyssey) with weekly field trips such as Griffith Observatory, Discovery Cube, the Natural History Museum and Santa Monica Pier.",
+      "registration_notes": "Summer 2026 registration ran Feb–Mar 2026 at burbankparks.com; 2027 dates coming soon. Financial help via the Burbank PASS subsidy. Phone (818) 238-5435.",
+      "website_url": "https://www.burbankca.gov/web/parks-recreation/summer-daze-day-camps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Burbank Parks & Recreation Summer Daze Day Camps page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bur-teen-summer-daze",
+      "name": "Burbank Teen Summer Daze (Mary Alvord Recreation Center)",
+      "provider": "City of Burbank Parks & Recreation",
+      "city": "Burbank",
+      "zip_code": "91505",
+      "zip_codes": [
+        "91505"
+      ],
+      "neighborhood_or_address": "Mary Alvord Recreation Center, 3201 W Verdugo Ave",
+      "serves_cities": [
+        "Burbank"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 10,
+      "age_max": 14,
+      "age_label": "Ages 10½–14",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 rates: $220/week ($185 for the short weeks 3 & 5); $40 extended care per session; +$10 per session for non-residents.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM Mon–Fri; extended care 7:30–9:00 AM and 4:00–6:00 PM",
+      "activities_summary": "Ten one-week sessions of the city's teen day camp, run alongside the Summer Daze themes and field trips.",
+      "registration_notes": "Summer 2026 registration ran Feb–Mar 2026 at burbankparks.com; 2027 dates coming soon. Financial help via the Burbank PASS subsidy. Phone (818) 238-5435.",
+      "website_url": "https://www.burbankca.gov/web/parks-recreation/summer-daze-day-camps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Burbank Parks & Recreation Summer Daze Day Camps page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bur-art-summer-daze",
+      "name": "Burbank Art Summer Daze (Ovrom Community Center)",
+      "provider": "City of Burbank Parks & Recreation",
+      "city": "Burbank",
+      "zip_code": "91502",
+      "zip_codes": [
+        "91502"
+      ],
+      "neighborhood_or_address": "Ovrom Community Center, 601 S San Fernando Blvd",
+      "serves_cities": [
+        "Burbank"
+      ],
+      "categories": [
+        "Arts",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 11,
+      "age_label": "Ages 5½–11",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $220/week ($185 for short weeks); $20 extended care; open registration Mar 17.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM Mon–Fri; extended care 8:00 AM–5:00 PM",
+      "activities_summary": "Nine weekly art themes (Art Across the World, Camps Got Talent, Big Top Creations, Electric Expressions) with a variety of art media.",
+      "registration_notes": "Summer 2026 registration ran Feb–Mar 2026 at burbankparks.com; 2027 dates coming soon. Financial help via the Burbank PASS subsidy. Phone (818) 238-5435.",
+      "website_url": "https://www.burbankca.gov/web/parks-recreation/art-summer-daze",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Burbank Parks & Recreation Art Summer Daze page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bur-nature-summer-daze",
+      "name": "Burbank Nature Summer Daze (Stough Canyon Nature Center)",
+      "provider": "City of Burbank Parks & Recreation",
+      "city": "Burbank",
+      "zip_code": "91504",
+      "zip_codes": [
+        "91504"
+      ],
+      "neighborhood_or_address": "Stough Canyon Nature Center, 2300 E Walnut Ave",
+      "serves_cities": [
+        "Burbank"
+      ],
+      "categories": [
+        "Nature",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 11,
+      "age_label": "Ages 5½–11",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $220/week ($185 for short weeks); extended care available; open registration Mar 17.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM Mon–Fri; extended care 8:00 AM–5:00 PM",
+      "activities_summary": "Nine weekly nature themes (Wild West Wonders, Scales & Trails, Creature Quest, Taking Flight) in the Verdugo foothills.",
+      "registration_notes": "Summer 2026 registration ran Feb–Mar 2026 at burbankparks.com; 2027 dates coming soon. Financial help via the Burbank PASS subsidy. Phone (818) 238-5435.",
+      "website_url": "https://www.burbankca.gov/web/parks-recreation/nature-summer-daze",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Burbank Parks & Recreation Nature Summer Daze page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bur-holly-spring-daze",
+      "name": "Burbank Holly Daze (Winter) & Spring Daze Break Camps",
+      "provider": "City of Burbank Parks & Recreation",
+      "city": "Burbank",
+      "zip_code": "91505",
+      "zip_codes": [
+        "91505"
+      ],
+      "neighborhood_or_address": "Burbank recreation centers (see city camp page for sites)",
+      "serves_cities": [
+        "Burbank"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break"
+      ],
+      "age_min": 5,
+      "age_max": 11,
+      "age_label": "Ages 5½–10/11 (per city listing)",
+      "skill_level": "All Levels",
+      "cost_summary": "Fee not listed on the camp hub page; see registration at burbankparks.com.",
+      "budget_tier": "Varies",
+      "hours": "Typically 9:00 AM–4:00 PM (confirm at registration)",
+      "activities_summary": "Holiday-break day camps for school-age kids: Holly Daze Dec 21–24 and Dec 28–31, 2026; Spring Daze Mar 22–26, 2027.",
+      "registration_notes": "Winter 2026 and Spring 2027 registration via burbankparks.com; call (818) 238-5435.",
+      "website_url": "https://www.burbankca.gov/web/parks-recreation/day-camps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Burbank Parks & Recreation Day Camps page",
+      "data_basis": "Dates published; fees not on hub page",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "alh-camp-alhambra",
+      "name": "Camp Alhambra Summer Day Camp (Granada Park)",
+      "provider": "City of Alhambra Parks & Recreation",
+      "city": "Alhambra",
+      "zip_code": "91801",
+      "zip_codes": [
+        "91801"
+      ],
+      "neighborhood_or_address": "Granada Park, Alhambra",
+      "serves_cities": [
+        "Alhambra"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 7,
+      "age_max": 12,
+      "age_label": "Ages 7–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $125/week residents, $150/week non-residents; sibling discounts (SummerBoss listing of city camp).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM Mon–Fri",
+      "activities_summary": "Ten themed weeks of crafts, sports, games and activities; camp shirt, lunch and snack included.",
+      "registration_notes": "Summer 2026 ran Jun 1 onward; 2027 TBA. Register through the City of Alhambra Recreation Office.",
+      "website_url": "https://www.alhambraca.gov/361/Youth-Sports-Teams",
+      "source_verified_date": "2026-12-01",
+      "data_source": "SummerBoss listing for Camp Alhambra 2026 (secondary); city site",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "alh-superstars",
+      "name": "Alhambra Superstars Club (Ages 5–7 Multi-Sport)",
+      "provider": "City of Alhambra Parks & Recreation",
+      "city": "Alhambra",
+      "zip_code": "91801",
+      "zip_codes": [
+        "91801"
+      ],
+      "neighborhood_or_address": "Almansor Park and Granada Park, Alhambra",
+      "serves_cities": [
+        "Alhambra"
+      ],
+      "categories": [
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 7,
+      "age_label": "Ages 5–7 (must be 5 by start date)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fee not posted on the program page; includes club jersey and full eight-week session.",
+      "budget_tier": "Varies",
+      "hours": "Mon/Wed/Fri 2:30–3:30 PM",
+      "activities_summary": "Eight-week summer program teaching basic rules and skills of a variety of sports with an emphasis on participation and sportsmanship.",
+      "registration_notes": "Summer 2026 registration opened Apr 20 (residents) and Apr 27 (non-residents); contact the Recreation Office.",
+      "website_url": "https://www.alhambraca.gov/361/Youth-Sports-Teams",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Alhambra Youth Sports Teams page",
+      "data_basis": "Program details published; fee not listed",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "alh-youth-basketball",
+      "name": "Alhambra Youth Basketball League (Grades 3–8)",
+      "provider": "City of Alhambra Parks & Recreation",
+      "city": "Alhambra",
+      "zip_code": "91801",
+      "zip_codes": [
+        "91801"
+      ],
+      "neighborhood_or_address": "Practices at after-school playground sites; games at Almansor Park Gym",
+      "serves_cities": [
+        "Alhambra"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 8,
+      "age_max": 14,
+      "age_label": "Grades 3–8",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fee not posted on the program page.",
+      "budget_tier": "Varies",
+      "hours": "Practices during the After-School Program; games at Almansor Park Gym",
+      "activities_summary": "Learn speed, agility, strategy and sportsmanship; season ends with All-City Playoffs and Championships.",
+      "registration_notes": "Contact the Alhambra Recreation Office for registration dates.",
+      "website_url": "https://www.alhambraca.gov/361/Youth-Sports-Teams",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Alhambra Youth Sports Teams page",
+      "data_basis": "Program details published; fee not listed",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "alh-flag-football",
+      "name": "Alhambra Youth Flag Football (Grades 3–8)",
+      "provider": "City of Alhambra Parks & Recreation",
+      "city": "Alhambra",
+      "zip_code": "91801",
+      "zip_codes": [
+        "91801"
+      ],
+      "neighborhood_or_address": "Practices at school sites; games at Almansor Park",
+      "serves_cities": [
+        "Alhambra"
+      ],
+      "categories": [
+        "Flag Football"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 8,
+      "age_max": 14,
+      "age_label": "Grades 3–8",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fee not posted on the program page.",
+      "budget_tier": "Varies",
+      "hours": "Weekday after-school practices; games at Almansor Park",
+      "activities_summary": "Players from Alhambra's elementary schools learn passing, blocking and teamwork in a city league.",
+      "registration_notes": "Contact the Alhambra Recreation Office for registration dates.",
+      "website_url": "https://www.alhambraca.gov/361/Youth-Sports-Teams",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Alhambra Youth Sports Teams page",
+      "data_basis": "Program details published; fee not listed",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "alh-cheer-drill",
+      "name": "Alhambra Cheerleading & Drill Team (Grades 3–8)",
+      "provider": "City of Alhambra Parks & Recreation",
+      "city": "Alhambra",
+      "zip_code": "91801",
+      "zip_codes": [
+        "91801"
+      ],
+      "neighborhood_or_address": "After-school playground sites; clinics at Almansor Gym",
+      "serves_cities": [
+        "Alhambra"
+      ],
+      "categories": [
+        "Dance"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 8,
+      "age_max": 14,
+      "age_label": "Grades 3–8",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fee not posted on the program page.",
+      "budget_tier": "Varies",
+      "hours": "After-school practices; five Wednesday clinics at Almansor Gym (transportation provided)",
+      "activities_summary": "Cheer and drill skills—rhythm, choreography, marching and showmanship—culminating in the All-City Cheerleading and Drill Team Championships.",
+      "registration_notes": "Contact the Alhambra Recreation Office for registration dates.",
+      "website_url": "https://www.alhambraca.gov/361/Youth-Sports-Teams",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Alhambra Youth Sports Teams page",
+      "data_basis": "Program details published; fee not listed",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "alh-leisure-classes",
+      "name": "Alhambra Leisure Classes for Kids (Martial Arts, Tennis, Music, Dance, Fencing & more)",
+      "provider": "City of Alhambra Parks & Recreation",
+      "city": "Alhambra",
+      "zip_code": "91801",
+      "zip_codes": [
+        "91801"
+      ],
+      "neighborhood_or_address": "Alhambra recreation facilities (see leisure guide)",
+      "serves_cities": [
+        "Alhambra"
+      ],
+      "categories": [
+        "Martial Arts",
+        "Tennis",
+        "Music",
+        "Dance",
+        "Arts"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 2,
+      "age_max": 17,
+      "age_label": "Ages 2 and up (class-specific)",
+      "skill_level": "All Levels",
+      "cost_summary": "Class fees vary; see the current Leisure Activities Guide.",
+      "budget_tier": "Varies",
+      "hours": "Varies by class",
+      "activities_summary": "Year-round youth classes including Kung Fu, Nippon Kempo karate, classical fencing, kids golf, Pee Wee Tennis with a youth league, piano/drums/violin lessons, ballet & tap, hip-hop and arts & crafts.",
+      "registration_notes": "Resident registration precedes non-resident; call the Recreation Office.",
+      "website_url": "https://www.alhambraca.gov/327/Leisure-Class-Offerings",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Alhambra Leisure Class Offerings page",
+      "data_basis": "Class categories published; fees per guide",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "gle-maple-starz",
+      "name": "Glendale Maple Starz Summer Camp (Maple Park Community Center)",
+      "provider": "City of Glendale Community Services & Parks",
+      "city": "Glendale",
+      "zip_code": "91205",
+      "zip_codes": [
+        "91205"
+      ],
+      "neighborhood_or_address": "Maple Park Community Center, 820 E Maple St",
+      "serves_cities": [
+        "Glendale"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 12,
+      "age_label": "Ages 6–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Weekly rate not captured from the city page (resident/non-resident rates apply); see MyGlendaleParks.com.",
+      "budget_tier": "Varies",
+      "hours": "Mon–Fri, weekly registration (June 15–Aug 14, 2026)",
+      "activities_summary": "Supervised indoor/outdoor camp with games, arts and crafts, music, sports and water fun; hot/cold lunch via the GUSD Seamless Summer Lunch Program.",
+      "registration_notes": "Glendale resident rates require proof of residency (GUSD boundaries); register at MyGlendaleParks.com or call (818) 548-2184. $20 late-registration fee after Wednesday 5 PM.",
+      "website_url": "https://www.glendaleca.gov/government/departments/community-services-parks/recreation-programs/day-camps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Glendale Community Services & Parks (Maple Starz page, via search result)",
+      "data_basis": "Summer 2026 details; fee not captured",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "gle-summer-blast",
+      "name": "Glendale Summer Blast Camp (Brand Studios at Brand Park)",
+      "provider": "City of Glendale Community Services & Parks",
+      "city": "Glendale",
+      "zip_code": "91204",
+      "zip_codes": [
+        "91204"
+      ],
+      "neighborhood_or_address": "Brand Studios at Brand Park, 1601 W Mountain St",
+      "serves_cities": [
+        "Glendale"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "2025 listing: about $140–$155 per week (CampSearch, secondary); 2026 resident/non-resident rates on MyGlendaleParks.com.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Full day 9 AM–4 PM; before care 7–9 AM, aftercare 4–6 PM (2025 listing)",
+      "activities_summary": "Arts and crafts, sports, games, swimming, a weekly Tuesday field trip and movies at camp; campers bring lunch and snacks.",
+      "registration_notes": "Glendale resident rates require proof of residency (GUSD boundaries); register at MyGlendaleParks.com or call (818) 548-2184. $20 late-registration fee after Wednesday 5 PM.",
+      "website_url": "https://www.glendaleca.gov/government/departments/community-services-parks/recreation-programs/day-camps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Glendale (Summer Blast Camp page via search) and CampSearch listing",
+      "data_basis": "Fee from secondary 2025 listing",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "gle-kinder-camp",
+      "name": "Glendale Kinder Summer Camp (Pacific Community Center)",
+      "provider": "City of Glendale Community Services & Parks",
+      "city": "Glendale",
+      "zip_code": "91204",
+      "zip_codes": [
+        "91204"
+      ],
+      "neighborhood_or_address": "Pacific Community Center, 501 S Pacific Ave",
+      "serves_cities": [
+        "Glendale"
+      ],
+      "categories": [
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 5,
+      "age_label": "Ages 4–5 (must be 4 by start)",
+      "skill_level": "All Levels",
+      "cost_summary": "Weekly rate not captured from the city page; see MyGlendaleParks.com.",
+      "budget_tier": "Varies",
+      "hours": "Mon–Fri weekly sessions, June 15–Aug 14, 2026",
+      "activities_summary": "Preschool-age day camp run by the city's Pacific Community Center; call (818) 548-4098.",
+      "registration_notes": "Glendale resident rates require proof of residency (GUSD boundaries); register at MyGlendaleParks.com or call (818) 548-2184. $20 late-registration fee after Wednesday 5 PM.",
+      "website_url": "https://www.glendaleca.gov/government/departments/community-services-parks/recreation-programs/day-camps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Glendale (Kinder Summer Camp page via search result)",
+      "data_basis": "Summer 2026 details; fee not captured",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "gle-seasonal-day-camps",
+      "name": "Glendale Winter & Spring Break Day Camps (Dec 2026 & Mar 2027)",
+      "provider": "City of Glendale Community Services & Parks",
+      "city": "Glendale",
+      "zip_code": "91208",
+      "zip_codes": [
+        "91208"
+      ],
+      "neighborhood_or_address": "Glendale community centers (camp sites listed on MyGlendaleParks.com)",
+      "serves_cities": [
+        "Glendale"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "School-age (varies by site)",
+      "skill_level": "All Levels",
+      "cost_summary": "Fees set per site; see MyGlendaleParks.com.",
+      "budget_tier": "Varies",
+      "hours": "Varies by site",
+      "activities_summary": "Seasonal holiday-break day camps: Winter Dec 21, 2026–Jan 8, 2027 (general registration opened Nov 2, 2026) and Spring Mar 22–26, 2027 (registration opens Feb 8, 2027).",
+      "registration_notes": "Glendale resident rates require proof of residency (GUSD boundaries); register at MyGlendaleParks.com or call (818) 548-2184. $20 late-registration fee after Wednesday 5 PM.",
+      "website_url": "https://www.glendaleca.gov/government/departments/community-services-parks/recreation-programs/day-camps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of Glendale Day Camps page (fetched 2026-12-01)",
+      "data_basis": "Dates published; fees per site",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-rp-eagle-rock-winter",
+      "name": "Eagle Rock Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Eagle Rock Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90041",
+      "zip_codes": [
+        "90041"
+      ],
+      "neighborhood_or_address": "1100 Eagle Vista Dr, Eagle Rock",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$340/week with Friday trip (5 days) or $240/week for 4 days without trip, Winter 2026–27.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM Mon–Fri",
+      "activities_summary": "Seasonal arts & crafts, games and sports; Week 3 field trip to John's Incredible Pizza (Jan 8). Lunch not provided; afternoon snack included. Minimum 20 participants.",
+      "registration_notes": "Registration started Nov 9, 2026. Phone (323) 341-5658. Winter 2026–27 camp runs Dec 21, 2026–Jan 8, 2027 (no camp Dec 25 & Jan 1). Register online at laparks.org; refunds 85% if requested 14+ days before start.",
+      "website_url": "https://recreation.parks.lacity.gov/sites/default/files/reccenter/eagle-rock-recreation-center/media/winter-camp-2026-2027.pdf",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Eagle Rock Recreation Center Winter Camp 2026–27 flyer (recreation.parks.lacity.gov)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-rp-silver-lake-winter",
+      "name": "Silver Lake Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Silver Lake Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90026",
+      "zip_codes": [
+        "90026"
+      ],
+      "neighborhood_or_address": "1850 W Silverlake Dr, Silver Lake",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$220/week for Dec 21–24 and Dec 28–31; $240 for Jan 4–8, Winter 2026–27.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "See flyer (weekday camp hours)",
+      "activities_summary": "Winter day camp capped at 40 campers with no field trips; lunch not included, snack provided.",
+      "registration_notes": "Registration started Nov 16 at 9 AM; no refunds unless requested by Dec 7. Phone (323) 644-3946. Winter 2026–27 camp runs Dec 21, 2026–Jan 8, 2027 (no camp Dec 25 & Jan 1). Register online at laparks.org; refunds 85% if requested 14+ days before start.",
+      "website_url": "https://recreation.parks.lacity.gov/sites/default/files/reccenter/silver-lake-recreation-center/media/winter-camp.pdf",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Silver Lake Recreation Center Winter Camp 2026–27 flyer (recreation.parks.lacity.gov)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-rp-yosemite-winter",
+      "name": "Yosemite Recreation Center Winter Day Camp (Eagle Rock)",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Yosemite Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90041",
+      "zip_codes": [
+        "90041"
+      ],
+      "neighborhood_or_address": "1840 Yosemite Dr, Eagle Rock",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$220 for Dec 21–24 and Dec 28–31; $285 for Jan 4–8 (with bowling trip); extended care $30 (4–6 PM).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–4:00 PM; extended care 4:00–6:00 PM",
+      "activities_summary": "Themed weeks (Reindeer Games, Ready Set Celebrate, Game On Winter Edition); 1 staff per 10 children; Back Alley Bowling trip Jan 7. Lunch not provided; snack included.",
+      "registration_notes": "Registration opened Nov 16, 2026 at 11 AM, online only. Phone (323) 257-1644. Winter 2026–27 camp runs Dec 21, 2026–Jan 8, 2027 (no camp Dec 25 & Jan 1). Register online at laparks.org; refunds 85% if requested 14+ days before start.",
+      "website_url": "https://recreation.parks.lacity.gov/sites/default/files/reccenter/yosemite-recreation-center/media/2026-27-winter-day-camp-flyer-1.pdf",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Yosemite Recreation Center Winter Camp 2026–27 flyer (recreation.parks.lacity.gov)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-rp-glassell-winter",
+      "name": "Glassell Recreation Complex Winter Camp (Glassell Park)",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Glassell Recreation Center & Youth Center",
+      "city": "Los Angeles",
+      "zip_code": "90065",
+      "zip_codes": [
+        "90065"
+      ],
+      "neighborhood_or_address": "2727 Crestmoore Pl, Glassell Park",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$160 (Dec 21–24), $180 (Dec 28–31), $215 (Jan 4–8) plus $30 registration fee.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM",
+      "activities_summary": "Winter camp with trips on Dec 30 and Jan 8; lunch not included, afternoon snack provided; minimum 10 participants.",
+      "registration_notes": "Registration began Nov 9 at 9 AM online and in person. Phone (323) 341-5681. Winter 2026–27 camp runs Dec 21, 2026–Jan 8, 2027 (no camp Dec 25 & Jan 1). Register online at laparks.org; refunds 85% if requested 14+ days before start.",
+      "website_url": "https://recreation.parks.lacity.gov/sites/default/files/reccenter/glassell-recreation-center-and-youth-center/media/winter-camp-flyer-2026.pdf",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Glassell Recreation Center & Youth Center Winter Camp 2026–27 flyer (recreation.parks.lacity.gov)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-rp-winnetka-winter",
+      "name": "Winnetka Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Winnetka Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "91306",
+      "zip_codes": [
+        "91306"
+      ],
+      "neighborhood_or_address": "8401 Winnetka Ave, Winnetka",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Weeks 1–2: $100 (3-day) or $120 (4-day); Week 3: $120 (4-day) or $150 (5-day, includes AMC trip); one-time $25 registration fee.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:30 AM–6:00 PM",
+      "activities_summary": "Festive games, creative crafts and challenges; Week 3 AMC field trip on Jan 8.",
+      "registration_notes": "Registration began Nov 2 (9 AM online / 9:30 AM in person). Phone (818) 756-7876. Winter 2026–27 camp runs Dec 21, 2026–Jan 8, 2027 (no camp Dec 25 & Jan 1). Register online at laparks.org; refunds 85% if requested 14+ days before start.",
+      "website_url": "https://recreation.parks.lacity.gov/sites/default/files/reccenter/winnetka-recreation-center/media/winter-camp-2026-2027-flyer-8.pdf",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Winnetka Recreation Center Winter Camp 2026–27 flyer (recreation.parks.lacity.gov)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-rp-delano-winter",
+      "name": "Delano Recreation Center Winter Camp (Van Nuys)",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Delano Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "91411",
+      "zip_codes": [
+        "91411"
+      ],
+      "neighborhood_or_address": "15100 Erwin St, Van Nuys",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$120/week for Dec 21–24 and Dec 28–31; $150 for Jan 4–8.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM",
+      "activities_summary": "Weekly themes (Grinchmas, Winter Wonderland, Go for the Gold) with arts & crafts, games, science and music.",
+      "registration_notes": "Registration began Nov 23, 2026, in person or online. Phone (818) 756-8529. Winter 2026–27 camp runs Dec 21, 2026–Jan 8, 2027 (no camp Dec 25 & Jan 1). Register online at laparks.org; refunds 85% if requested 14+ days before start.",
+      "website_url": "https://recreation.parks.lacity.gov/sites/default/files/reccenter/delano-recreation-center/media/winter-camp-flyer-english-2.pdf",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Delano Recreation Center Winter Camp 2026–27 flyer (recreation.parks.lacity.gov)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-rp-encino-winter",
+      "name": "Camp Encino Winter Camp (Encino Community Center)",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Encino Community Center",
+      "city": "Los Angeles",
+      "zip_code": "91316",
+      "zip_codes": [
+        "91316"
+      ],
+      "neighborhood_or_address": "4935 Balboa Blvd, Encino",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 13,
+      "age_label": "Ages 5–13",
+      "skill_level": "All Levels",
+      "cost_summary": "$250/week with trip (weeks 1–2, 4 days); $270 (week 3, 5 days with trip); $230 (4 non-trip days) or $210 (3 non-trip days); $35 registration fee incl. T-shirt; $30 weekly deposit.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM; extended care 7:30 AM–6:00 PM",
+      "activities_summary": "Sports, arts & crafts, science, games, cooking, themed weeks, contests and field trips (Winnetka Bowl/Topanga AMC, Aquarium of the Pacific, John's Incredible Pizza).",
+      "registration_notes": "Registration began Oct 19, 2026. Phone (818) 995-1690. Winter 2026–27 camp runs Dec 21, 2026–Jan 8, 2027 (no camp Dec 25 & Jan 1). Register online at laparks.org; refunds 85% if requested 14+ days before start.",
+      "website_url": "https://recreation.parks.lacity.gov/sites/default/files/reccenter/encino-community-center/media/winter-camp-26-27.pdf",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Encino Community Center Winter Camp 2026–27 flyer (recreation.parks.lacity.gov)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-rp-north-weddington-winter",
+      "name": "Camp Cool Kids Winter Camp (North Weddington Recreation Center)",
+      "provider": "City of Los Angeles Department of Recreation and Parks – North Weddington Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "91602",
+      "zip_codes": [
+        "91602"
+      ],
+      "neighborhood_or_address": "10844 Acama St, North Hollywood",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$200 (Dec 28–Jan 1, AMC trip) and $250 (Jan 4–8, Universal Studios trip); one-time $25 registration fee.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–6:00 PM (scheduled activities 10 AM–4 PM; extended free play 9–10 AM & 4–6 PM)",
+      "activities_summary": "Weekly field trips, games, arts & crafts, sports and snacks. No camp Dec 21–25.",
+      "registration_notes": "Registration began Nov 30, 2026 at 9 AM online. Phone (818) 506-1467. Camp runs Dec 28, 2026–Jan 8, 2027 only (no camp Dec 21–25; no camp Jan 1). Refund requests 14+ days before start incur a 15% fee.",
+      "website_url": "https://recreation.parks.lacity.gov/sites/default/files/reccenter/north-weddington-recreation-center/media/2026-2027-winter-camp-flyer.pdf",
+      "source_verified_date": "2026-12-01",
+      "data_source": "North Weddington Recreation Center Winter Camp 2026–27 flyer (recreation.parks.lacity.gov)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-primetime-silver-lake",
+      "name": "Prime Time Sports Camp – Silver Lake (Elysian Heights) Winter Camp",
+      "provider": "Prime Time Sports Camp",
+      "city": "Los Angeles",
+      "zip_code": "90026",
+      "zip_codes": [
+        "90026"
+      ],
+      "neighborhood_or_address": "Elysian Heights, Silver Lake",
+      "serves_cities": [
+        "Los Angeles",
+        "Silver Lake",
+        "Echo Park",
+        "Los Feliz"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Ages 4–14 (TK–8th grade)",
+      "skill_level": "All Levels",
+      "cost_summary": "$450/week, $99/day (winter 2026–27); extended care AM 8–9, PM 4–6.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM; extended care 8–9 AM and 4–6 PM",
+      "activities_summary": "Choice of Sports Camp (sports, clinics, tournaments), Day Camp (themes plus daily STEAM) or Junior Camp (TK–1st); daily water play, halftime show and special events.",
+      "registration_notes": "Winter Camp: Jan 4–8, 2027 (no fall camp). Winter camp; registration via primetimesportscamp.com. 10% sibling discount; 20% off for Prime Time After-School families. Camp hours 9–4; ages 4–14 per provider FAQ; Sports & Day Camp for grades 2–8, Junior Camp for TK–1st.",
+      "website_url": "https://primetimesportscamp.com/camps/locations/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Prime Time Sports Camp 2026 Camps page (primetimesportscamp.com)",
+      "data_basis": "Winter 2026–27 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "culver-primetime-culver-city",
+      "name": "Prime Time Sports Camp – Culver City Middle School Winter Camp",
+      "provider": "Prime Time Sports Camp",
+      "city": "Culver City",
+      "zip_code": "90230",
+      "zip_codes": [
+        "90230"
+      ],
+      "neighborhood_or_address": "Culver City Middle School, Culver City",
+      "serves_cities": [
+        "Culver City",
+        "Los Angeles"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Ages 4–14 (TK–8th grade)",
+      "skill_level": "All Levels",
+      "cost_summary": "$470/week, $99/day (winter 2026–27); extended care AM 8–9, PM 4–6.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM; extended care 8–9 AM and 4–6 PM",
+      "activities_summary": "Choice of Sports Camp (sports, clinics, tournaments), Day Camp (themes plus daily STEAM) or Junior Camp (TK–1st); daily water play, halftime show and special events.",
+      "registration_notes": "Winter Camp: Dec 21–23 and Dec 28–30, 2026. Winter camp; registration via primetimesportscamp.com. 10% sibling discount; 20% off for Prime Time After-School families. Camp hours 9–4; ages 4–14 per provider FAQ; Sports & Day Camp for grades 2–8, Junior Camp for TK–1st.",
+      "website_url": "https://primetimesportscamp.com/camps/locations/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Prime Time Sports Camp 2026 Camps page (primetimesportscamp.com)",
+      "data_basis": "Winter 2026–27 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-primetime-marina-del-rey",
+      "name": "Prime Time Sports Camp – Marina del Rey (Short Ave. Elementary) Winter Camp",
+      "provider": "Prime Time Sports Camp",
+      "city": "Los Angeles",
+      "zip_code": "90292",
+      "zip_codes": [
+        "90292"
+      ],
+      "neighborhood_or_address": "Short Avenue Elementary School, Marina del Rey",
+      "serves_cities": [
+        "Los Angeles",
+        "Marina del Rey",
+        "Venice",
+        "Culver City"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Ages 4–14 (TK–8th grade)",
+      "skill_level": "All Levels",
+      "cost_summary": "$450/week, $99/day (winter 2026–27); extended care AM 8–9, PM 4–5:30.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM; extended care 8–9 AM and 4–5:30 PM (Marina del Rey closes 5:30)",
+      "activities_summary": "Choice of Sports Camp (sports, clinics, tournaments), Day Camp (themes plus daily STEAM) or Junior Camp (TK–1st); daily water play, halftime show and special events.",
+      "registration_notes": "Winter Camp: Jan 4–8, 2027. Winter camp; registration via primetimesportscamp.com. 10% sibling discount; 20% off for Prime Time After-School families. Camp hours 9–4; ages 4–14 per provider FAQ; Sports & Day Camp for grades 2–8, Junior Camp for TK–1st.",
+      "website_url": "https://primetimesportscamp.com/camps/locations/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Prime Time Sports Camp 2026 Camps page (primetimesportscamp.com)",
+      "data_basis": "Winter 2026–27 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "culver-galileo-echo-horizon",
+      "name": "Camp Galileo Culver City (Echo Horizon School) Summer 2027",
+      "provider": "Camp Galileo",
+      "city": "Culver City",
+      "zip_code": "90232",
+      "zip_codes": [
+        "90232"
+      ],
+      "neighborhood_or_address": "Echo Horizon School, 3430 McManus Ave, Culver City",
+      "serves_cities": [
+        "Culver City",
+        "Los Angeles"
+      ],
+      "categories": [
+        "STEM",
+        "Arts",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 15,
+      "age_label": "Grades K–10 (age bands by grade)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2027 weekly tuition for rising K–1st graders $545–$615 (themes like Celebration Station $545; most $615); other grade bands priced per course on the site.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "9:00 AM–3:00 PM; extended care 8–9 AM and 3–6 PM",
+      "activities_summary": "STEAM exploration and outdoor fun: daily opening ceremony, Innovator's Studio projects taken home weekly, snack breaks and mindful outdoor play.",
+      "registration_notes": "Summer 2027 enrollment opened Nov 30, 2026. Camp day 9 AM–3 PM; extended care AM 8–9, PM 3–6. Camp runs Jun 21–Jul 30, 2027. Phone (424) 460-3342.",
+      "website_url": "https://galileo-camps.com/our-camps/locations/echo-horizon-school-culver-city/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Camp Galileo Echo Horizon location page",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-galileo-westwood",
+      "name": "Camp Galileo Westwood (Fairburn Elementary) Summer 2027",
+      "provider": "Camp Galileo",
+      "city": "Los Angeles",
+      "zip_code": "90024",
+      "zip_codes": [
+        "90024"
+      ],
+      "neighborhood_or_address": "Fairburn Elementary School, 1403 Fairburn Ave, Westwood",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood",
+        "Brentwood"
+      ],
+      "categories": [
+        "STEM",
+        "Arts",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 14,
+      "age_label": "Grades K–8 (age bands by grade)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2027 weekly tuition for rising K–1st graders $495–$565 (most themes $565); other grade bands priced per course on the site.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "9:00 AM–3:00 PM; extended care 8–9 AM and 3–6 PM",
+      "activities_summary": "STEAM exploration and outdoor fun with weekly projects, opening ceremony and mindful outdoor play.",
+      "registration_notes": "Summer 2027 enrollment opened Nov 30, 2026. Camp day 9 AM–3 PM; extended care AM 8–9, PM 3–6. Camp runs Jun 14–Jul 23, 2027.",
+      "website_url": "https://galileo-camps.com/our-camps/locations/fairburn-elementary-school-westwood/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Camp Galileo Fairburn Elementary location page",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-idtech-ucla",
+      "name": "iD Tech Coding, Robotics & Game Design Camps at UCLA",
+      "provider": "iD Tech",
+      "city": "Los Angeles",
+      "zip_code": "90095",
+      "zip_codes": [
+        "90095"
+      ],
+      "neighborhood_or_address": "UCLA campus, Westwood",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood",
+        "Santa Monica",
+        "Culver City"
+      ],
+      "categories": [
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 7,
+      "age_max": 17,
+      "age_label": "Ages 7–17 (day and overnight options)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Summer 2027: day camps from $1,134 per week (payment plan; deposits as low as $410); overnight options cost more.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Day camps about 9:00 AM–4:30 PM",
+      "activities_summary": "One-week courses in coding, game development, robotics, 3D printing, AI/ML, animation and Minecraft modding on the UCLA campus; skill levels beginner to advanced.",
+      "registration_notes": "Summer 2027 sessions June 21–Aug 6, 2027; registration open now; $250 cancellation charge per week after the first cancellation window.",
+      "website_url": "https://www.idtech.com/locations/california-summer-camps/ucla",
+      "source_verified_date": "2026-12-01",
+      "data_source": "iD Tech UCLA location page",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "malibu-aloha-beach-camp",
+      "name": "Aloha Beach Camp – Surf, Boogie Board & Beach Day Camp (Zuma Beach, free Santa Monica/LA transportation)",
+      "provider": "Aloha Beach Camp",
+      "city": "Malibu",
+      "zip_code": "90265",
+      "zip_codes": [
+        "90265"
+      ],
+      "neighborhood_or_address": "Zuma Beach, Malibu; free transportation from meeting points incl. Santa Monica",
+      "serves_cities": [
+        "Malibu",
+        "Santa Monica",
+        "Los Angeles"
+      ],
+      "categories": [
+        "Aquatics",
+        "Day Camp",
+        "Nature"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Ages 4–14",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $198 per camper per day, choose your own days (pay-per-day, no sessions); promo and name-your-own-price options; transportation included.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Full day at the beach (see provider)",
+      "activities_summary": "Surfing, boogie boarding, swimming and ocean safety led by trained lifeguard counselors; flexible day-by-day enrollment.",
+      "registration_notes": "Summer 2027 Black Friday promo (50% off first 10-day pack) ran through Nov 30, 2026; check site for current pricing.",
+      "website_url": "https://www.alohabeachcamp.com/dates-and-rates.html",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Aloha Beach Camp Dates & Rates and Santa Monica camp pages",
+      "data_basis": "Summer 2026 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-summer-day-camp",
+      "name": "YMCA of the Foothills Summer Day Camp (East Site La Cañada / West Site Montrose)",
+      "provider": "YMCA of the Foothills",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011",
+        "91020"
+      ],
+      "neighborhood_or_address": "East Site: La Cañada Elementary, 4540 Encinas Dr, La Cañada Flintridge; West Site: Girl Scouts Program Center, 2732 Montrose Ave, Montrose",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Montrose",
+        "Glendale",
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 14,
+      "age_label": "Ages 5–14",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 weekly price: $399 YMCA family members, $465 non-members; $60 registration fee (includes camp shirt) and $30 non-refundable weekly deposit.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Mon–Fri 7:30 AM–6:00 PM (camp 9:00 AM–4:00 PM)",
+      "activities_summary": "Weekly swimming, physical activities, arts and crafts and off-site adventures (Underwood Farm, Sky Zone, Science Center, Knott's, Adventure City, Universal Studios, Medieval Times).",
+      "registration_notes": "Financial assistance available. Summer 2027 camp rally and booklet to be posted; sessions run in June–August.",
+      "website_url": "https://www.ymcafoothills.org/summercamp",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills Summer Day Camp page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-kinder-camp",
+      "name": "YMCA of the Foothills Kinder Camp (Half-Day, La Cañada Elementary)",
+      "provider": "YMCA of the Foothills",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "La Cañada Elementary, 4540 Encinas Dr, La Cañada Flintridge",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Montrose",
+        "Glendale"
+      ],
+      "categories": [
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 7,
+      "age_label": "Ages 4–7 (entering Kindergarten)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $195 per week for family members, $240 non-members; $60 registration fee and $30 weekly deposit.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Mon–Fri 7:30 AM–1:00 PM",
+      "activities_summary": "Half-day camp with songs, games, water play, circle time and crafts; a gentle introduction to day camp.",
+      "registration_notes": "Financial assistance available. Summer 2026 ran Jun 8–Aug 14; 2027 TBA.",
+      "website_url": "https://www.ymcafoothills.org/kindercamp",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills Kinder Camp page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-specialty-camps",
+      "name": "YMCA of the Foothills Summer Specialty Camps (Gymnastics, Basketball, Soccer, STEAM, Arts, Aquatics, Dance & more)",
+      "provider": "YMCA of the Foothills",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011",
+        "91042"
+      ],
+      "neighborhood_or_address": "Crescenta-Cañada Family YMCA (La Cañada Flintridge) and Verdugo Hills Family YMCA, 6840 Foothill Blvd, Tujunga",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Glendale",
+        "Tujunga",
+        "Pasadena"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Gymnastics",
+        "Basketball",
+        "Soccer",
+        "STEM",
+        "Arts",
+        "Dance",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 14,
+      "age_label": "Ages 5–14",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: from $230 per week for family members, $290 non-members (gymnastics, basketball); $60 registration fee; extended care $125 per week.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Mon–Fri 7:30 AM–1:00 PM (half-day specialty weeks)",
+      "activities_summary": "Week-long camps on a single focus—All Sports, Arts & Crafts, Kid Fit, Aquatics, Gymnastics, E-Sports, STEAM, Cheer, Soccer, Basketball and Dance.",
+      "registration_notes": "Financial assistance available. Summer 2026 ran Jun 15–Aug 14; Summer 2027 details TBA.",
+      "website_url": "https://www.ymcafoothills.org/specialtycamps",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills Specialty Camps page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-coed-basketball",
+      "name": "YMCA of the Foothills Co-Ed Youth Basketball League (Winter 2027)",
+      "provider": "YMCA of the Foothills",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "Practices at Crescenta-Cañada Family YMCA, 1930 Foothill Blvd, La Cañada Flintridge; games at Verdugo Hills Family YMCA, 6840 Foothill Blvd, Tujunga",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Glendale",
+        "Tujunga",
+        "Montrose"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 5,
+      "age_max": 14,
+      "age_label": "Ages 5–14 (K–8th grade)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Winter season: $245 for YMCA members, $350 non-members.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "One practice/week (Mon–Thu 5:55–8:55 PM or Fri 3:40–8:40 PM); games Saturdays 8 AM–7 PM",
+      "activities_summary": "Rec-level league emphasizing family involvement and participation: 5–6, 7–8, 9–10 and 11–14 age divisions.",
+      "registration_notes": "Mandatory player evaluations Saturday Jan 9, 2027 (by age group); first practice week Feb 1; opening day Feb 13; last game Mar 27, 2027.",
+      "website_url": "https://www.ymcafoothills.org/basketball",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills Basketball page",
+      "data_basis": "Winter 2027 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-gymnastics",
+      "name": "Gymnastics Classes at Crescenta-Cañada YMCA (Kinder Gym, Levels 1–2)",
+      "provider": "YMCA of the Foothills",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "Crescenta-Cañada Family YMCA, 1930 Foothill Blvd, La Cañada Flintridge",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Glendale",
+        "Pasadena"
+      ],
+      "categories": [
+        "Gymnastics"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 3,
+      "age_max": 11,
+      "age_label": "Ages 3–5 (Kinder Gym) and 5–11 (Levels 1–2)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Per session: Kinder Gym $110 member / $145 non-member; Levels 1–2 twice-weekly $190 / $250; Saturday levels $110 / $145.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Weekday 3:30–5:30 PM, Saturday mornings (varies by level)",
+      "activities_summary": "Gymnastics fundamentals—vault, bars, balance beam and floor—taught in session blocks; leotards required at Level 2.",
+      "registration_notes": "Session 10 ran Nov 16–Dec 19, 2026 (member registration Nov 2, non-member Nov 4); sessions repeat through the year.",
+      "website_url": "https://www.ymcafoothills.org/gymnastics",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills Gymnastics page",
+      "data_basis": "Fall 2026 session rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-swim-lessons",
+      "name": "Swim Lessons at Crescenta-Cañada YMCA (Parent-Child, Preschool, School-Age)",
+      "provider": "YMCA of the Foothills",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "Crescenta-Cañada Family YMCA, 1930 Foothill Blvd, La Cañada Flintridge",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Glendale",
+        "Pasadena",
+        "La Crescenta"
+      ],
+      "categories": [
+        "Aquatics"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 0,
+      "age_max": 12,
+      "age_label": "6 months–12 years (Parent-Child 6 mo–3 yrs; Preschool 3–5; School-Age groups)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "School-age group lessons: weekday classes $230 members / $318 non-members; Saturday $118 / $170 per session.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Weekday and Saturday classes (see schedule)",
+      "activities_summary": "Water-safety and stroke instruction with progressive levels, from parent-child bubbles and floats to stroke development.",
+      "registration_notes": "Session 10: Nov 16–Dec 19, 2026 (member registration Nov 2, non-member Nov 4).",
+      "website_url": "https://www.ymcafoothills.org/ccy-swim",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills Swim Lessons page",
+      "data_basis": "Fall 2026 session rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-volleyball",
+      "name": "YMCA of the Foothills Youth Volleyball (Beginner & Intermediate, Ages 10–17)",
+      "provider": "YMCA of the Foothills",
+      "city": "Los Angeles",
+      "zip_code": "91042",
+      "zip_codes": [
+        "91042"
+      ],
+      "neighborhood_or_address": "Verdugo Hills Family YMCA, 6840 Foothill Blvd, Tujunga",
+      "serves_cities": [
+        "Los Angeles",
+        "Glendale",
+        "La Cañada Flintridge",
+        "Tujunga"
+      ],
+      "categories": [
+        "Volleyball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 10,
+      "age_max": 17,
+      "age_label": "Ages 10–17",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Per session: $170 YMCA members, $225 non-members.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Tuesdays & Thursdays; Beginners 5:30–6:30 PM, Intermediate 6:30–7:30 PM",
+      "activities_summary": "Modified-court youth volleyball teaching fundamentals, hand-eye coordination and sportsmanship; knee pads required.",
+      "registration_notes": "Session 10: Nov 16–Dec 19, 2026 (member registration Nov 2, non-member Nov 4); sessions repeat.",
+      "website_url": "https://www.ymcafoothills.org/volleyball",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills Volleyball page",
+      "data_basis": "Fall 2026 session rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-cheer-dance",
+      "name": "YMCA of the Foothills Cheer/Dance (Ages 5–12)",
+      "provider": "YMCA of the Foothills",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "Crescenta-Cañada Family YMCA, 1930 Foothill Blvd, La Cañada Flintridge",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Glendale"
+      ],
+      "categories": [
+        "Dance"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Per session: $170 members, $220 non-members.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Thursdays 6–7 PM; Saturdays 12–1 PM",
+      "activities_summary": "Fundamental dance and cheer movements, tumbling, flexibility and balance on a gymnastics floor; routines performed at YMCA basketball games.",
+      "registration_notes": "Session 10: Nov 16–Dec 19, 2026; sessions repeat.",
+      "website_url": "https://www.ymcafoothills.org/cheer",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills Cheer page",
+      "data_basis": "Fall 2026 session rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-ymca-esports",
+      "name": "YMCA of the Foothills E-Sports Program (Ages 7–13)",
+      "provider": "YMCA of the Foothills",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "E-Sports Room, Crescenta-Cañada Family YMCA, 1930 Foothill Blvd, La Cañada Flintridge",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Glendale"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Youth Development"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 7,
+      "age_max": 13,
+      "age_label": "Ages 7–13",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Per session: $80 YMCA members, $130 non-members.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Tuesdays & Thursdays 5:30–7:00 PM",
+      "activities_summary": "Video-game skills, healthy gaming habits and teamwork paired with physical exercise breaks.",
+      "registration_notes": "Session 10: Nov 16–Dec 19, 2026; sessions repeat.",
+      "website_url": "https://www.ymcafoothills.org/esports",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of the Foothills E-Sports page",
+      "data_basis": "Fall 2026 session rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "bur-ymca-ymcala-day-camp",
+      "name": "Burbank YMCA Summer Day Camp (Child Development Center, K–5th)",
+      "provider": "YMCA of Metropolitan Los Angeles – Burbank YMCA",
+      "city": "Burbank",
+      "zip_code": "91502",
+      "zip_codes": [
+        "91502"
+      ],
+      "neighborhood_or_address": "Burbank YMCA Child Development Center, 332 E San Jose Ave, Burbank",
+      "serves_cities": [
+        "Burbank",
+        "Glendale"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th; must be 4 years 9 months)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $219/week YMCA family members, $259 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 1–Aug 7 (closed Jul 3)",
+      "activities_summary": "American Camp Association-accredited day camp with weekly themes, sports, STEM and arts, on-site enrichment visits for ages 4–6 and bus field trips for ages 7–11.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "bur-ymca-club-good-times",
+      "name": "Burbank YMCA Club Good Times Middle School Camp (Grades 6–9)",
+      "provider": "YMCA of Metropolitan Los Angeles – Burbank YMCA",
+      "city": "Burbank",
+      "zip_code": "91502",
+      "zip_codes": [
+        "91502"
+      ],
+      "neighborhood_or_address": "Burbank YMCA Child Development Center, 332 E San Jose Ave, Burbank",
+      "serves_cities": [
+        "Burbank",
+        "Glendale"
+      ],
+      "categories": [
+        "Day Camp",
+        "Youth Development"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 11,
+      "age_max": 15,
+      "age_label": "Grades 6–9",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $239/week members, $279 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 1–Aug 7 (closed Jul 3)",
+      "activities_summary": "Middle-school camp with weekly field trips, leadership development, team games and STEM projects.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "bur-ymca-cit-leadership",
+      "name": "Burbank YMCA Counselor-In-Training Leadership Camp (Grades 10–12)",
+      "provider": "YMCA of Metropolitan Los Angeles – Burbank YMCA",
+      "city": "Burbank",
+      "zip_code": "91502",
+      "zip_codes": [
+        "91502"
+      ],
+      "neighborhood_or_address": "Counselor-In-Training Program, Child Development Center, 332 E San Jose Ave, Burbank",
+      "serves_cities": [
+        "Burbank",
+        "Glendale"
+      ],
+      "categories": [
+        "Youth Development",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 15,
+      "age_max": 17,
+      "age_label": "Grades 10–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $90/week.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 1–Aug 7 (closed Jul 3)",
+      "activities_summary": "Leadership program for high-school students who help staff the YMCA summer day camp.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "culver-ymca-culver-palms-day-camp",
+      "name": "Culver-Palms YMCA Summer Day Camp (El Rincon Elementary)",
+      "provider": "YMCA of Metropolitan Los Angeles – Culver-Palms Family YMCA",
+      "city": "Culver City",
+      "zip_code": "90230",
+      "zip_codes": [
+        "90230"
+      ],
+      "neighborhood_or_address": "El Rincon Elementary, 11177 Overland Ave, Culver City",
+      "serves_cities": [
+        "Culver City",
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $229/week members, $269 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 15–Aug 14 (closed Jul 3)",
+      "activities_summary": "American Camp Association-accredited day camp with weekly themes, sports, STEM and arts, on-site enrichment visits for ages 4–6 and bus field trips for ages 7–11.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-east-valley-day-camp",
+      "name": "East Valley YMCA Summer Day Camp (Studio City & Toluca Lake)",
+      "provider": "YMCA of Metropolitan Los Angeles – East Valley Family YMCA",
+      "city": "Los Angeles",
+      "zip_code": "91604",
+      "zip_codes": [
+        "91604"
+      ],
+      "neighborhood_or_address": "Carpenter Elementary, 3909 Carpenter Ave, Studio City; Toluca Lake Elementary, 4840 Cahuenga Blvd, North Hollywood",
+      "serves_cities": [
+        "Los Angeles",
+        "Studio City",
+        "North Hollywood"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $209/week members, $249 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 15–Aug 7 (closed Jul 3)",
+      "activities_summary": "American Camp Association-accredited day camp with weekly themes, sports, STEM and arts, on-site enrichment visits for ages 4–6 and bus field trips for ages 7–11.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-mid-valley-day-camp",
+      "name": "Mid Valley YMCA Summer Day Camp (Chandler Elementary, Sherman Oaks)",
+      "provider": "YMCA of Metropolitan Los Angeles – Mid Valley Family YMCA",
+      "city": "Los Angeles",
+      "zip_code": "91401",
+      "zip_codes": [
+        "91401"
+      ],
+      "neighborhood_or_address": "Chandler Elementary School, 14030 Weddington St, Sherman Oaks",
+      "serves_cities": [
+        "Los Angeles",
+        "Sherman Oaks",
+        "Van Nuys"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $199/week members, $239 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM Mon–Fri, Jun 15–Aug 7 (closed Jun 19 and Jul 3)",
+      "activities_summary": "American Camp Association-accredited day camp with weekly themes, sports, STEM and arts, on-site enrichment visits for ages 4–6 and bus field trips for ages 7–11.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-lowe-palisades-day-camp",
+      "name": "Lowe Family YMCA Summer Day Camp at Simon Meadow (Palisades, outdoor)",
+      "provider": "YMCA of Metropolitan Los Angeles – Lowe Family YMCA (Palisades-Malibu)",
+      "city": "Los Angeles",
+      "zip_code": "90272",
+      "zip_codes": [
+        "90272"
+      ],
+      "neighborhood_or_address": "YMCA Simon Meadow, corner of Sunset Blvd & Temescal Canyon Rd, Pacific Palisades",
+      "serves_cities": [
+        "Los Angeles",
+        "Pacific Palisades",
+        "Malibu"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12 (grades 1–6)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $259/week members, $299 community.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "8:00 AM–5:30 PM Mon–Fri, Jun 8–Aug 14 (closed Jul 3)",
+      "activities_summary": "100% outdoor ACA-accredited day camp.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-lowe-preschool-camp",
+      "name": "Lowe Family YMCA Summer Preschool Camp (Ages 3–4, half-day)",
+      "provider": "YMCA of Metropolitan Los Angeles – Lowe Family YMCA (Palisades-Malibu)",
+      "city": "Los Angeles",
+      "zip_code": "90272",
+      "zip_codes": [
+        "90272"
+      ],
+      "neighborhood_or_address": "YMCA Simon Meadow, Sunset Blvd & Temescal Canyon Rd, Pacific Palisades",
+      "serves_cities": [
+        "Los Angeles",
+        "Pacific Palisades",
+        "Malibu"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 3,
+      "age_max": 4,
+      "age_label": "Ages 3–4 (must be fully potty-trained)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $129/week members, $169 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–12:00 PM Mon–Fri, Jun 8–Aug 14",
+      "activities_summary": "100% outdoor half-day preschool camp (no off-site bus field trips).",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-lowe-cit",
+      "name": "Lowe Family YMCA Counselors-In-Training Leadership Camp (Ages 13–17)",
+      "provider": "YMCA of Metropolitan Los Angeles – Lowe Family YMCA (Palisades-Malibu)",
+      "city": "Los Angeles",
+      "zip_code": "90272",
+      "zip_codes": [
+        "90272"
+      ],
+      "neighborhood_or_address": "YMCA Simon Meadow, Sunset Blvd & Temescal Canyon Rd, Pacific Palisades",
+      "serves_cities": [
+        "Los Angeles",
+        "Pacific Palisades",
+        "Malibu"
+      ],
+      "categories": [
+        "Youth Development",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 13,
+      "age_max": 17,
+      "age_label": "Ages 13–17",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $99/week (no family-member discount).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "8:00 AM–5:30 PM Mon–Fri, Jun 8–Aug 14",
+      "activities_summary": "Teen leadership program assisting counselors at the outdoor day camp.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "sm-ymca-pasadena-sierra-madre-day-camp",
+      "name": "Pasadena-Sierra Madre YMCA Summer Day Camp (100% outdoors, with swim lessons)",
+      "provider": "YMCA of Metropolitan Los Angeles – Pasadena-Sierra Madre YMCA",
+      "city": "Sierra Madre",
+      "zip_code": "91024",
+      "zip_codes": [
+        "91024"
+      ],
+      "neighborhood_or_address": "611 E Sierra Madre Blvd, Sierra Madre",
+      "serves_cities": [
+        "Sierra Madre",
+        "Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $219/week members, $259 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 8–Aug 14 (closed Jul 3)",
+      "activities_summary": "Outdoor ACA-accredited day camp; optional weekly swim lessons twice a week for 30 minutes at the on-site pool.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "mon-ymca-santa-anita-day-camp",
+      "name": "Santa Anita Family YMCA Summer Day Camp (Monrovia, with swim lessons)",
+      "provider": "YMCA of Metropolitan Los Angeles – Santa Anita Family YMCA",
+      "city": "Monrovia",
+      "zip_code": "91016",
+      "zip_codes": [
+        "91016"
+      ],
+      "neighborhood_or_address": "501 Mountain Ave, Monrovia",
+      "serves_cities": [
+        "Monrovia",
+        "Arcadia",
+        "Duarte"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $189/week members, $229 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 8–Aug 7 (closed Jul 3)",
+      "activities_summary": "American Camp Association-accredited day camp with weekly themes, sports, STEM and arts, on-site enrichment visits for ages 4–6 and bus field trips for ages 7–11. Optional weekly swim lessons at the on-site pool.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-north-valley-day-camp",
+      "name": "North Valley YMCA Summer Day Camp (Northridge, Granada Hills & Porter Ranch schools)",
+      "provider": "YMCA of Metropolitan Los Angeles – North Valley Family YMCA",
+      "city": "Los Angeles",
+      "zip_code": "91326",
+      "zip_codes": [
+        "91326"
+      ],
+      "neighborhood_or_address": "Beckford Elementary, 19130 Tulsa St, Northridge; also Calahan, Castlebay, Dearborn and Van Gogh elementary schools",
+      "serves_cities": [
+        "Los Angeles",
+        "Northridge",
+        "Granada Hills",
+        "Porter Ranch"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $209/week members, $249 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 15–Aug 7 (closed Jun 19 and Jul 3)",
+      "activities_summary": "American Camp Association-accredited day camp with weekly themes, sports, STEM and arts, on-site enrichment visits for ages 4–6 and bus field trips for ages 7–11.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-west-valley-day-camp",
+      "name": "West Valley YMCA Summer Day Camp (Reseda main center, with swim lessons)",
+      "provider": "YMCA of Metropolitan Los Angeles – West Valley Family YMCA",
+      "city": "Los Angeles",
+      "zip_code": "91335",
+      "zip_codes": [
+        "91335"
+      ],
+      "neighborhood_or_address": "West Valley Family YMCA, 18810 Vanowen St, Reseda",
+      "serves_cities": [
+        "Los Angeles",
+        "Reseda",
+        "West Hills",
+        "Woodland Hills"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $209/week members, $249 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 15–Aug 7 (closed Jul 3)",
+      "activities_summary": "American Camp Association-accredited day camp with weekly themes, sports, STEM and arts, on-site enrichment visits for ages 4–6 and bus field trips for ages 7–11. Optional swim lessons twice weekly at the main center pool.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-westchester-day-camp",
+      "name": "Westchester YMCA Summer Day Camp (with swim lessons)",
+      "provider": "YMCA of Metropolitan Los Angeles – Westchester Family YMCA",
+      "city": "Los Angeles",
+      "zip_code": "90045",
+      "zip_codes": [
+        "90045"
+      ],
+      "neighborhood_or_address": "Westchester Family YMCA, 8015 S Sepulveda Blvd, Westchester",
+      "serves_cities": [
+        "Los Angeles",
+        "Westchester",
+        "Inglewood",
+        "Playa del Rey"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (K–5th)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $229/week members, $269 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 15–Aug 7 (closed Jul 3)",
+      "activities_summary": "American Camp Association-accredited day camp with weekly themes, sports, STEM and arts, on-site enrichment visits for ages 4–6 and bus field trips for ages 7–11. Optional swim lessons twice weekly.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "la-ymca-westchester-club-good-times",
+      "name": "Westchester YMCA Club Good Times Middle School Camp (Grades 6–9)",
+      "provider": "YMCA of Metropolitan Los Angeles – Westchester Family YMCA",
+      "city": "Los Angeles",
+      "zip_code": "90045",
+      "zip_codes": [
+        "90045"
+      ],
+      "neighborhood_or_address": "Westchester Family YMCA, 8015 S Sepulveda Blvd, Westchester",
+      "serves_cities": [
+        "Los Angeles",
+        "Westchester",
+        "Inglewood"
+      ],
+      "categories": [
+        "Day Camp",
+        "Youth Development"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 11,
+      "age_max": 15,
+      "age_label": "Grades 6–9",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $249/week members, $289 community.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM Mon–Fri, Jun 15–Aug 7 (closed Jul 3)",
+      "activities_summary": "Middle-school camp with weekly field trips, leadership activities and STEM projects.",
+      "registration_notes": "No YMCA membership needed to enroll; financial assistance available. Summer 2027 dates and fees will be posted on ymcala.org; questions: DayCamp@ymcaLA.org. Listing shows Summer 2026 details.",
+      "website_url": "https://www.ymcala.org/programs/youth/family/day-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "YMCA of Metropolitan LA Day Camp page (ymcala.org/programs/youth/family/day-camp), fetched 2026-12-01",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "sp-camp-med",
+      "name": "Camp Med Summer Camp (South Pasadena, Orange Grove Park)",
+      "provider": "City of South Pasadena Community Services – Recreation Division",
+      "city": "South Pasadena",
+      "zip_code": "91030",
+      "zip_codes": [
+        "91030"
+      ],
+      "neighborhood_or_address": "Orange Grove Park, 815 Mission St, South Pasadena",
+      "serves_cities": [
+        "South Pasadena",
+        "Pasadena",
+        "San Marino"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer",
+        "Spring Break"
+      ],
+      "age_min": 5,
+      "age_max": 11,
+      "age_label": "Ages 5–11",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $178 for the first participant per week, $165 each additional participant.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:30 AM–6:00 PM Mon–Fri, Jun 8–Aug 7, 2026",
+      "activities_summary": "Nine weeks of games, sports, arts and crafts, pool trips to South Pasadena High School and charter-bus excursions (L.A. Zoo, John's Incredible Pizza, Adventure City and more).",
+      "registration_notes": "Camp Med Spring Break and Summer Camp continue for 2027; dates, registration and fees will be posted on the city site. The Camp Med After School Program was discontinued for 2026–27. Phone (626) 403-7380.",
+      "website_url": "https://www.southpasadenaca.gov/Your-Government/Department-Service-Areas/Community-Services/Recreation-Youth-Services/Camp-Med-Program",
+      "source_verified_date": "2026-12-01",
+      "data_source": "City of South Pasadena Camp Med Program page (fetched 2026-12-01)",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "sp-crowell-ymca",
+      "name": "Crowell Family YMCA (South Pasadena) – Youth Swim & Aquatics Programs",
+      "provider": "YMCA of Metropolitan Los Angeles – Crowell Family YMCA (formerly South Pasadena-San Marino YMCA)",
+      "city": "South Pasadena",
+      "zip_code": "91030",
+      "zip_codes": [
+        "91030"
+      ],
+      "neighborhood_or_address": "1605 Garfield Ave, South Pasadena",
+      "serves_cities": [
+        "South Pasadena",
+        "San Marino",
+        "Pasadena"
+      ],
+      "categories": [
+        "Aquatics"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 0,
+      "age_max": 17,
+      "age_label": "Parent-child, preschool, school-age and teen lessons",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fees not listed on the branch page; see ymcala.org aquatics.",
+      "budget_tier": "Varies",
+      "hours": "Branch hours Mon–Fri 6 AM–8 PM, Sat 7 AM–3 PM",
+      "activities_summary": "Indoor heated pool with parent-child, preschool, school-age and teen swim lessons, private lessons, safety-around-water classes and competition swim.",
+      "registration_notes": "Search by age and program type at ymcala.org; phone (626) 799-9119.",
+      "website_url": "https://www.ymcala.org/locations/crowell-family-ymca/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Crowell Family YMCA and YMCA of Metro LA Swim pages",
+      "data_basis": "Program categories published; fees not listed",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "sp-ayso-214",
+      "name": "AYSO Region 214 South Pasadena & San Marino – Fall Core Soccer",
+      "provider": "AYSO Region 214",
+      "city": "South Pasadena",
+      "zip_code": "91030",
+      "zip_codes": [
+        "91030"
+      ],
+      "neighborhood_or_address": "South Pasadena High School and South Pasadena Middle School fields",
+      "serves_cities": [
+        "South Pasadena",
+        "San Marino"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 19,
+      "age_label": "Ages 2–19 (by birth year; U4–19U)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fees set in registration system; scholarships available via the region's form.",
+      "budget_tier": "Varies",
+      "hours": "Games usually Saturdays (U4–U6 in the morning); weekday practices set by coach",
+      "activities_summary": "Recreational AYSO soccer (Everyone Plays, balanced teams, open registration) serving South Pasadena and San Marino; Fall core season starts early September.",
+      "registration_notes": "Register at ayso214.org (Fall Core). Teams formed early-to-mid August; waitlist guaranteed only by volunteering to coach or referee.",
+      "website_url": "https://www.ayso214.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "AYSO Region 214 website",
+      "data_basis": "Program details published; fee not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "sp-little-league",
+      "name": "South Pasadena Little League – Spring 2027 Baseball & Softball",
+      "provider": "South Pasadena Little League",
+      "city": "South Pasadena",
+      "zip_code": "91030",
+      "zip_codes": [
+        "91030"
+      ],
+      "neighborhood_or_address": "Arroyo Seco fields, South Pasadena",
+      "serves_cities": [
+        "South Pasadena"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 13,
+      "age_label": "Roughly ages 4–13 (Tee Ball through divisions)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Spring 2027 registration open with early-bird discount (fees on registration page). A third-party directory listed Spring 2026 at $200–$275 by division; Challenger free.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Spring season (Opening Night in March)",
+      "activities_summary": "Chartered Little League with tee ball, coach pitch, machine pitch, American division, softball and a Challenger division, plus a separate no-boundary summer program.",
+      "registration_notes": "Spring 2027 registration open at spll.com; early-bird discount applied at checkout. Contact spllregistrar@gmail.com.",
+      "website_url": "https://www.spll.com/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "spll.com and CageList directory (secondary for fees)",
+      "data_basis": "Fee from secondary 2026 listing",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-arboretum-nature-camp",
+      "name": "LA County Arboretum Nature Camp (Arcadia, Spring & Summer)",
+      "provider": "Los Angeles County Arboretum and Botanic Garden",
+      "city": "Arcadia",
+      "zip_code": "91007",
+      "zip_codes": [
+        "91007"
+      ],
+      "neighborhood_or_address": "301 N Baldwin Ave, Arcadia",
+      "serves_cities": [
+        "Arcadia",
+        "Pasadena",
+        "Monrovia"
+      ],
+      "categories": [
+        "Nature",
+        "STEM",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer",
+        "Spring Break"
+      ],
+      "age_min": 5,
+      "age_max": 10,
+      "age_label": "Ages 5–10",
+      "skill_level": "All Levels",
+      "cost_summary": "$425/week members, $450/week non-members (Spring and Summer 2026 rates; Spring 2027 posted at same rate).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "9:00 AM–5:00 PM Mon–Fri (drop-off program)",
+      "activities_summary": "Garden exploration with nature-themed science, art and cooking projects and a new seasonal theme each week.",
+      "registration_notes": "No Autumn or Winter 2026 camps because of Baldwin Lake restoration; Spring Nature Camp planned for 2027 (check page for registration). Summer 2026 sold out. $100 cancellation fee per child per week. Contact (626) 821-5897.",
+      "website_url": "https://arboretum.org/camp-for-kids/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "The Arboretum Nature Camp and Spring Nature Camp pages",
+      "data_basis": "Published rates; 2027 dates TBA",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-descanso-discoveries",
+      "name": "Descanso Discoveries Garden Camp (Child Educational Center at Descanso Gardens)",
+      "provider": "Child Educational Center (CEC)",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "Descanso Gardens, 1418 Descanso Dr, La Cañada Flintridge",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Pasadena",
+        "Glendale"
+      ],
+      "categories": [
+        "Nature",
+        "STEM",
+        "Arts",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 13,
+      "age_label": "Children entering grades K–7",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 tuition: $700 for full weeks (Jun 8–12, Jun 22–26) and $560 for the short week (Jun 15–18).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "9:00 AM–5:00 PM",
+      "activities_summary": "Garden camp where children tend an edible garden, prepare healthy snacks from Descanso's gardens and explore nature through art and science activities.",
+      "registration_notes": "Summer 2026 ran three weeks in June; 2027 dates TBA at ceconline.org/summer.",
+      "website_url": "https://www.ceconline.org/summer",
+      "source_verified_date": "2026-12-01",
+      "data_source": "CEC Summer page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-cec-exploration-camp",
+      "name": "CEC Summer Exploration Day Camp (La Cañada Oak Grove & Caltech sites)",
+      "provider": "Child Educational Center (CEC)",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011",
+        "91125"
+      ],
+      "neighborhood_or_address": "Oak Grove Site, 140 Foothill Blvd, La Cañada; Caltech Site, 240 S Michigan Ave, Pasadena",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Arts",
+        "STEM",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 13,
+      "age_label": "Children entering grades K–7",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 weekly tuition $490–$615 depending on week length (e.g., $615 full week, $490 four-day week).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "8:00 AM–6:00 PM Mon–Fri, Jun 8–Jul 24, 2026",
+      "activities_summary": "Seven themed weeks (Journey Through Time, Music Fest, Explore Your Senses, Animal Planet, Kitchen Works, Art-Tastic, Splish Splash) with special guests, outdoor play and field trips for grades 4–7.",
+      "registration_notes": "Summer 2026 registration launched Feb 7, 2026; 2027 TBA. Extended Summer Fun runs Aug 10–28.",
+      "website_url": "https://www.ceconline.org/summer2026non",
+      "source_verified_date": "2026-12-01",
+      "data_source": "CEC Summer 2026 page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-ayso-region-2",
+      "name": "AYSO Region 2 – Arcadia Recreational Soccer",
+      "provider": "AYSO Region 2",
+      "city": "Arcadia",
+      "zip_code": "91006",
+      "zip_codes": [
+        "91006"
+      ],
+      "neighborhood_or_address": "Arcadia area fields (see ayso2.org)",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 19,
+      "age_label": "Youth recreational divisions",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fees set in AYSO registration system; see ayso2.org.",
+      "budget_tier": "Varies",
+      "hours": "Weekend games",
+      "activities_summary": "Recreational AYSO soccer for Arcadia families, with Fall season (opening weekend Sep 12, 2026), Turkey Tournament and end-of-season playoffs.",
+      "registration_notes": "Registration and field status at ayso2.org.",
+      "website_url": "https://www.ayso2.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "AYSO Region 2 website and IYSDF listing",
+      "data_basis": "Program details published; fee not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-american-little-league",
+      "name": "Arcadia American Little League – Spring 2027",
+      "provider": "Arcadia American Little League",
+      "city": "Arcadia",
+      "zip_code": "91006",
+      "zip_codes": [
+        "91006"
+      ],
+      "neighborhood_or_address": "Hugo Reid Field and Arcadia fields",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 3,
+      "age_max": 13,
+      "age_label": "Ages 3 and up (3-year-old program through Little League divisions, plus softball)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Spring 2027 fees on the league site.",
+      "budget_tier": "Varies",
+      "hours": "Spring season",
+      "activities_summary": "Youth baseball and softball including a 3-year-old introductory program.",
+      "registration_notes": "Spring 2027 registration published on aallbaseball.org.",
+      "website_url": "https://www.aallbaseball.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia American Little League website",
+      "data_basis": "Program details published; fee not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-little-league",
+      "name": "Arcadia Little League Baseball – Spring 2027 Registration",
+      "provider": "Arcadia Little League",
+      "city": "Arcadia",
+      "zip_code": "91006",
+      "zip_codes": [
+        "91006"
+      ],
+      "neighborhood_or_address": "Arcadia fields",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 13,
+      "age_label": "Youth baseball divisions",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Early-bird pricing available until Dec 2, 2026; rates on the league site.",
+      "budget_tier": "Varies",
+      "hours": "Spring season",
+      "activities_summary": "Spring 2027 baseball registration opened Nov 6, 2026 with early-bird pricing.",
+      "registration_notes": "Register at arcadialittleleague.com; early-bird ends Dec 2.",
+      "website_url": "https://www.arcadialittleleague.com/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia Little League website",
+      "data_basis": "Program details published; fee not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-usc-trojan-kids-camp",
+      "name": "USC Trojan Kids Camp (Recreational Sports, ages 9–15)",
+      "provider": "USC Recreational Sports",
+      "city": "Los Angeles",
+      "zip_code": "90089",
+      "zip_codes": [
+        "90089"
+      ],
+      "neighborhood_or_address": "Lyon Center and USC University Park Campus, 1026 W 34th St, Los Angeles",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 9,
+      "age_max": 15,
+      "age_label": "Ages 9–15",
+      "skill_level": "All Levels",
+      "cost_summary": "2027 weekly price not yet posted (TBD per week including a non-refundable registration fee); $25 late fee for late registrants.",
+      "budget_tier": "Varies",
+      "hours": "8:30 AM–4:00 PM Mon–Fri (no supervision outside camp hours)",
+      "activities_summary": "Sports and academic day camp for community youth: basketball, flag football, soccer, swimming, self-defense, group exercise and volleyball; capped at 125 participants.",
+      "registration_notes": "2027 camp dates July 6–30, four one-week sessions (register for one to four weeks). USC also runs the After School Sports Connection during the school year.",
+      "website_url": "https://recsports.usc.edu/programs-and-classes/youth-programs/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "USC Recreational Sports Youth Programs page",
+      "data_basis": "2027 dates published; price TBD",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "topanga-cali-camp",
+      "name": "Cali Camp (Topanga Canyon Day Camp with Bus Transportation)",
+      "provider": "Cali Camp",
+      "city": "Topanga",
+      "zip_code": "90290",
+      "zip_codes": [
+        "90290"
+      ],
+      "neighborhood_or_address": "1717 Old Topanga Canyon Rd, Topanga; bus stops across LA, the Valley and Westside",
+      "serves_cities": [
+        "Los Angeles",
+        "Topanga",
+        "Calabasas",
+        "Santa Monica"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 15,
+      "age_label": "Ages 4–15",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2027: Classic Camp $1,125/week, Wrangler Camp $1,450/week, transportation included; non-refundable $50 registration fee.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Bus departs camp 8:45 AM, arrives 3:45 PM (see route schedule)",
+      "activities_summary": "Traditional kids' camp in a natural canyon setting with streams, meadows and oak trees; Wrangler Camp adds horse activities.",
+      "registration_notes": "Summer 2027 runs Jun 7–Aug 13 in one-week sessions (choose 1–9 weeks); 2027 theme calendar coming soon. Phone (310) 455-0404.",
+      "website_url": "https://www.calicamp.com/dates-and-rates",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Cali Camp Dates and Rates page",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-gotgame-winter-camp",
+      "name": "Got Game Winter Camp 2026–27 (Mid-City, West LA, Encino & SFV)",
+      "provider": "Got Game Camp",
+      "city": "Los Angeles",
+      "zip_code": "90036",
+      "zip_codes": [
+        "90036"
+      ],
+      "neighborhood_or_address": "Hancock Park Elementary, 408 S Fairfax Ave (Mid-City); additional West LA, Encino and San Fernando Valley sites",
+      "serves_cities": [
+        "Los Angeles",
+        "Culver City",
+        "Encino",
+        "Westchester"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Ages 4–14",
+      "skill_level": "All Levels",
+      "cost_summary": "Weekly $285–$495 or daily $105; early-bird rates end 12/2/26; 20% sibling discount.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–3:30 PM; extended care 8 AM–5 PM",
+      "activities_summary": "Customizable day-camp schedule of sports and activities during winter break.",
+      "registration_notes": "Dec 21–23 and Dec 28–30 (Mon–Wed) and Jan 4–8, 2027; flexible weekly or daily sign-ups.",
+      "website_url": "https://gotgamecamp.com/Schedule/winter-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Got Game Camp Winter Camp page",
+      "data_basis": "Winter 2026–27 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-gotgame-hancock-park",
+      "name": "Got Game Summer Camp at Hancock Park Elementary (Mid-City)",
+      "provider": "Got Game Camp",
+      "city": "Los Angeles",
+      "zip_code": "90036",
+      "zip_codes": [
+        "90036"
+      ],
+      "neighborhood_or_address": "Hancock Park Elementary School, 408 S Fairfax Ave, Los Angeles",
+      "serves_cities": [
+        "Los Angeles",
+        "Mid-City",
+        "Hancock Park"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Ages 4–14",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $415–$495 per week; early-bird discounts $40–$80 off per week; 20% sibling discount.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–3:30 PM; extended care 8 AM–5 PM",
+      "activities_summary": "Day camp where each camper customizes their day around sports and other interests.",
+      "registration_notes": "Summer 2026 ran Jun 15–Jul 31; 2027 TBA at gotgamecamp.com.",
+      "website_url": "https://gotgamecamp.com/Schedule/mid-city-hancock-park-el-summer-camp/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Got Game Camp Hancock Park summer page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "pas-destination-science",
+      "name": "Destination Science STEM Day Camps (Pasadena, Glendale, La Cañada & LA County)",
+      "provider": "Destination Science",
+      "city": "Pasadena",
+      "zip_code": "91101",
+      "zip_codes": [
+        "91101"
+      ],
+      "neighborhood_or_address": "Pasadena site: Southern California Children's Museum, 459 E Colorado Blvd; other LA County sites incl. Glendale and La Cañada",
+      "serves_cities": [
+        "Pasadena",
+        "Glendale",
+        "La Cañada Flintridge",
+        "Los Angeles",
+        "Santa Monica"
+      ],
+      "categories": [
+        "STEM",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 11,
+      "age_label": "Ages 5–11",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 example: $459 for Space Base Astronaut Camp at the Pasadena site; LA County weeklong camps typically $424–$459.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–3:00 PM Mon–Fri; extended care at Pasadena, Glendale, La Cañada and other sites",
+      "activities_summary": "Hands-on weeklong science camps (Robot Olympic Challenge, Movie Maker STEM Lab, Space Base Astronaut Camp, Superhero Physics) with experiments and engineering challenges.",
+      "registration_notes": "Summer 2027 registration open; choose a location by city on destinationscience.org. Phone 888-909-2822.",
+      "website_url": "https://destinationscience.org/southern-ca-science-camps/los-angeles-county/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Destination Science Los Angeles County page and Find-Your-Camp results",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lcf-golden-knights-sports-camp",
+      "name": "Golden Knights Sports Camp (St. Francis High School)",
+      "provider": "Golden Knights Sports Camp",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "St. Francis High School, 200 Foothill Blvd, La Cañada Flintridge",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Pasadena",
+        "Glendale"
+      ],
+      "categories": [
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 7,
+      "age_max": 13,
+      "age_label": "Grades 2–8",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$320/week for the first 50 registrants, $420/week regular, $130 single day; early drop-off 8 AM / late pick-up $40 per hour.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–1:00 PM Mon–Fri",
+      "activities_summary": "Week-long half-day sessions of kickball, basketball, lacrosse, ultimate frisbee, volleyball, gaga ball and team-building; 10 campers per counselor, no experience needed.",
+      "registration_notes": "Register via ActivityHero; contact goldenknightscamp@gmail.com or (323) 456-3838.",
+      "website_url": "https://www.gksports.us/faqs",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Golden Knights Sports Camp FAQ page",
+      "data_basis": "Published camp rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "pas-sequoyah-summerhouse",
+      "name": "Summerhouse at Sequoyah School (Ages 5–10)",
+      "provider": "Sequoyah School",
+      "city": "Pasadena",
+      "zip_code": "91105",
+      "zip_codes": [
+        "91105"
+      ],
+      "neighborhood_or_address": "Sequoyah School K-8 Campus, 535 S Pasadena Ave, Pasadena",
+      "serves_cities": [
+        "Pasadena",
+        "South Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "STEM",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 10,
+      "age_label": "Ages 5–10",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $645 per 5-day week, $516 for the 4-day holiday week, $145 daily drop-in (excludes homeroom fees).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "8:00 AM–5:30 PM Mon–Fri, Jun 22–Aug 14, 2026",
+      "activities_summary": "Rotating weekly activities: water play, STEAM, stop-motion animation, filmmaking, dance, baking, boat racing and arts and crafts.",
+      "registration_notes": "One-week registration blocks with daily option subject to availability; 2027 details TBA at sequoyahschool.org/summer.",
+      "website_url": "https://sequoyahschool.org/summer/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Summer at Sequoyah page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "pas-sequoyah-cit",
+      "name": "Sequoyah Summerhouse Counselor-in-Training Program (Ages 12–17)",
+      "provider": "Sequoyah School",
+      "city": "Pasadena",
+      "zip_code": "91105",
+      "zip_codes": [
+        "91105"
+      ],
+      "neighborhood_or_address": "Sequoyah School K-8 Campus, 535 S Pasadena Ave, Pasadena",
+      "serves_cities": [
+        "Pasadena",
+        "South Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Youth Development",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 12,
+      "age_max": 17,
+      "age_label": "Ages 12–17",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $275 per 5-day week, $220 for the 4-day holiday week (excludes homeroom fees); minimum two weeks plus mandatory training week.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Summerhouse hours 8:00 AM–5:30 PM",
+      "activities_summary": "Training in management, operations and leadership, then two weeks working alongside Summerhouse staff and campers.",
+      "registration_notes": "Applications open in spring; check sequoyahschool.org/summer.",
+      "website_url": "https://sequoyahschool.org/summer/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Summer at Sequoyah page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "sm-huntington-explorers-camp",
+      "name": "The Huntington Explorers Camp (San Marino)",
+      "provider": "The Huntington Library, Art Museum, and Botanical Gardens",
+      "city": "San Marino",
+      "zip_code": "91108",
+      "zip_codes": [
+        "91108"
+      ],
+      "neighborhood_or_address": "1151 Oxford Rd, San Marino (Education & Visitor Center, Haaga Hall and gardens)",
+      "serves_cities": [
+        "San Marino",
+        "Pasadena",
+        "South Pasadena",
+        "Arcadia"
+      ],
+      "categories": [
+        "Nature",
+        "Arts",
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 13,
+      "age_label": "Ages 5–13 (rising K–8 in four age groups)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $430 per one-week session.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–1:00 PM Mon–Fri (2026)",
+      "activities_summary": "Behind-the-scenes hands-on experiences with the art, library and botanical collections.",
+      "registration_notes": "2026 sessions ran Jul 13, 20 and 27; Summer 2027 dates TBA at huntington.org/explorers-camp.",
+      "website_url": "https://www.huntington.org/explorers-camp",
+      "source_verified_date": "2026-12-01",
+      "data_source": "The Huntington Explorers Camp page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 429); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "lcf-flintridge-prep-summer",
+      "name": "Summer Session at Flintridge Prep (Grades 6–12)",
+      "provider": "Flintridge Preparatory School",
+      "city": "La Cañada Flintridge",
+      "zip_code": "91011",
+      "zip_codes": [
+        "91011"
+      ],
+      "neighborhood_or_address": "Flintridge Preparatory School, La Cañada Flintridge",
+      "serves_cities": [
+        "La Cañada Flintridge",
+        "Pasadena",
+        "Glendale"
+      ],
+      "categories": [
+        "Academic",
+        "Arts",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 11,
+      "age_max": 17,
+      "age_label": "Students entering grades 6–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Tuition not captured (registration page requires email sign-up).",
+      "budget_tier": "Varies",
+      "hours": "See school page",
+      "activities_summary": "Curriculum-based courses, sports clinics and 'just for fun' classes (arts, astronomy, cooking, fashion design, digital design, robotics, speech & debate, comics).",
+      "registration_notes": "Sign up for updates and registration on the school's Summer Session page.",
+      "website_url": "https://www.flintridgeprep.org/summer-temp2",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Flintridge Prep summer page (via search result) and ScholarComp listing",
+      "data_basis": "Program details published; price not captured",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "pas-mayfield-summer",
+      "name": "Summer @ Mayfield (Mayfield Junior School, Pre-K–Grade 5 courses)",
+      "provider": "Mayfield Junior School",
+      "city": "Pasadena",
+      "zip_code": "91105",
+      "zip_codes": [
+        "91105"
+      ],
+      "neighborhood_or_address": "405 S Euclid Ave, Pasadena",
+      "serves_cities": [
+        "Pasadena",
+        "South Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Academic",
+        "Arts",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 3,
+      "age_max": 11,
+      "age_label": "Pre-K through grade 5",
+      "skill_level": "All Levels",
+      "cost_summary": "Course fees not captured.",
+      "budget_tier": "Varies",
+      "hours": "See school page",
+      "activities_summary": "Elective summer courses such as reading & writing, math, science experiments, art, sports and baking, plus the Ready Set Go course helping incoming kindergarteners prepare.",
+      "registration_notes": "Summer program runs June–July; see mayfieldjs.org/community/summer-mayfield.",
+      "website_url": "https://www.mayfieldjs.org/community/summer-mayfield",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Mayfield Junior School Summer page (via search result)",
+      "data_basis": "Program details published; fees not captured",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); content confirmed via web fetch/search 2026-12-01"
+    },
+    {
+      "id": "mon-mybl-baseball",
+      "name": "Monrovia Youth Baseball League – Spring 2027",
+      "provider": "Monrovia Youth Baseball League",
+      "city": "Monrovia",
+      "zip_code": "91016",
+      "zip_codes": [
+        "91016"
+      ],
+      "neighborhood_or_address": "Monrovia fields (mailing: PO Box 341, Monrovia)",
+      "serves_cities": [
+        "Monrovia",
+        "Arcadia",
+        "Duarte"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Youth baseball divisions",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Early-bird pricing offered through Nov 14, 2026 (or first 100 registrants); fees on mybl.org.",
+      "budget_tier": "Varies",
+      "hours": "Spring season; opening ceremony Feb 27, 2027",
+      "activities_summary": "Community youth baseball league serving Monrovia families.",
+      "registration_notes": "Register at mybl.org.",
+      "website_url": "https://www.mybl.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "MYBL website and MonroviaNow (Nov 11, 2026)",
+      "data_basis": "Registration details published; fee not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "sm-sierra-madre-little-league",
+      "name": "Sierra Madre Little League – Spring 2027 (Tee-Ball through Juniors)",
+      "provider": "Sierra Madre Little League",
+      "city": "Sierra Madre",
+      "zip_code": "91024",
+      "zip_codes": [
+        "91024"
+      ],
+      "neighborhood_or_address": "Sierra Madre, CA",
+      "serves_cities": [
+        "Sierra Madre",
+        "Pasadena",
+        "Altadena"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Tee-Ball 4–7; Minors A 6–9; AA 7–10; AAA up to 11; Majors up to 12; Intermediate 50/70 age 13; Juniors; Challenger",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fee on the league registration page.",
+      "budget_tier": "Varies",
+      "hours": "Spring season; Opening Day 2027",
+      "activities_summary": "Little League baseball with tee-ball, machine/coach pitch, kid-pitch divisions, Intermediate and Juniors and an adaptive Challenger division.",
+      "registration_notes": "Player assessments for AA, AAA and Majors on Dec 5, 2026; register through the league site.",
+      "website_url": "https://tshq.bluesombrero.com/Default.aspx?tabid=2473308",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Sierra Madre Little League website",
+      "data_basis": "Program details published; fee not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "sm-san-marino-national-little-league",
+      "name": "San Marino National Little League – Spring 2027",
+      "provider": "San Marino National Little League",
+      "city": "San Marino",
+      "zip_code": "91108",
+      "zip_codes": [
+        "91108"
+      ],
+      "neighborhood_or_address": "San Marino, CA",
+      "serves_cities": [
+        "San Marino",
+        "South Pasadena",
+        "Pasadena"
+      ],
+      "categories": [
+        "Baseball"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Youth baseball and softball divisions",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Early-bird pricing through Nov 15, 2026; fees on smnll.org.",
+      "budget_tier": "Varies",
+      "hours": "Spring season; Opening Day Feb 27, 2027",
+      "activities_summary": "Chartered Little League that drew a record 616 players last year.",
+      "registration_notes": "Registration closes Dec 31, 2026; player evaluations Jan 9, 2027 (makeup Jan 16).",
+      "website_url": "https://www.smnll.org/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "San Marino Tribune (Oct 23, 2026) and SMNLL website",
+      "data_basis": "Registration details published; fee not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "pas-playhouse-youth-classes",
+      "name": "Pasadena Playhouse Youth & Teen Theater Classes and Summer Camps",
+      "provider": "Pasadena Playhouse Education",
+      "city": "Pasadena",
+      "zip_code": "91101",
+      "zip_codes": [
+        "91101"
+      ],
+      "neighborhood_or_address": "39 S El Molino Ave, Pasadena",
+      "serves_cities": [
+        "Pasadena",
+        "Altadena",
+        "South Pasadena"
+      ],
+      "categories": [
+        "Arts"
+      ],
+      "seasons": [
+        "Fall/Spring League",
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 18,
+      "age_label": "Ages 5–18 (Little Players 5–7; Physical Comedy & Puppetry 8–11; Playwriting 9–13; Playhouse Players 7–12 and 11–16; Teen Acting Intensive 14–18)",
+      "skill_level": "All Levels",
+      "cost_summary": "Class and camp fees not captured from the announcement pages.",
+      "budget_tier": "Varies",
+      "hours": "Varies by class",
+      "activities_summary": "Youth theater classes and summer camps, including Little Players (animated-classic music and movement), Playhouse Players musicals (Matilda JR. summer camp sold out), puppetry, physical comedy, playwriting and a teen acting intensive.",
+      "registration_notes": "Spring/Summer 2026 lineup announced; check pasadenaplayhouse.org Education for the next semester.",
+      "website_url": "https://www.pasadenaplayhouse.org/spring-summer-2026-classes/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Pasadena Playhouse Classes Spring/Summer 2026 page",
+      "data_basis": "Class lineup published; fees not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "alt-lacounty-park-on-the-move",
+      "name": "LA County Parks 'Park on the Move' Free Summer Play Program (Altadena)",
+      "provider": "LA County Department of Parks and Recreation",
+      "city": "Altadena",
+      "zip_code": "91001",
+      "zip_codes": [
+        "91001"
+      ],
+      "neighborhood_or_address": "Pop-up events such as Bob Lucas Memorial Library & Literacy Center, Altadena",
+      "serves_cities": [
+        "Altadena",
+        "Pasadena"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Youth Development"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Altadena youth",
+      "skill_level": "All Levels",
+      "cost_summary": "Free events with trained LA County Parks staff (Super Bowl LVI Legacy Program with the Play Equity Fund).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Event-based (first event Friday, June 5, 2026)",
+      "activities_summary": "Interactive games, playground sports, healthy-movement activities and music for local children supporting post-fire community connection.",
+      "registration_notes": "Watch LA County Parks announcements for 2027 dates.",
+      "website_url": "https://parks.lacounty.gov/innovative-park-on-the-move-program/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "LA County Parks press release (June 8, 2026)",
+      "data_basis": "Event published; 2027 dates TBA",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "steve-kate-mar-vista",
+      "name": "Steve & Kate's Camp Mar Vista (Citizens of the World Charter School)",
+      "provider": "Steve & Kate's Camp",
+      "city": "Los Angeles",
+      "zip_code": "90064",
+      "zip_codes": [
+        "90064"
+      ],
+      "neighborhood_or_address": "11561 Gateway Blvd, Mar Vista",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Arts",
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 12,
+      "age_label": "Ages 4–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 pricing by Day Passes bought in any quantity (shown by location on the fees page); unused passes refunded; lunch and snacks included. Exact per-day rate not captured.",
+      "budget_tier": "Varies",
+      "hours": "8:00 AM–6:00 PM (all hours included)",
+      "activities_summary": "Self-directed camp where kids choose activities in real time (sewing, coding, film, sports, art and more).",
+      "registration_notes": "Buy any number of Day Passes and use them any day camp is open; Bright Horizons Back-Up Care accepted.",
+      "website_url": "https://steveandkatescamp.com/locations/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Steve & Kate's locations and fees pages",
+      "data_basis": "Locations and day-pass model published; rate not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "steve-kate-santa-monica",
+      "name": "Steve & Kate's Camp Santa Monica (REALM Learning)",
+      "provider": "Steve & Kate's Camp",
+      "city": "Santa Monica",
+      "zip_code": "90405",
+      "zip_codes": [
+        "90405"
+      ],
+      "neighborhood_or_address": "400 Pico Blvd, Santa Monica",
+      "serves_cities": [
+        "Santa Monica"
+      ],
+      "categories": [
+        "Day Camp",
+        "Arts",
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 12,
+      "age_label": "Ages 4–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 pricing by Day Passes bought in any quantity (shown by location on the fees page); unused passes refunded; lunch and snacks included. Exact per-day rate not captured.",
+      "budget_tier": "Varies",
+      "hours": "8:00 AM–6:00 PM (all hours included)",
+      "activities_summary": "Self-directed camp where kids choose activities in real time (sewing, coding, film, sports, art and more).",
+      "registration_notes": "Buy any number of Day Passes and use them any day camp is open; Bright Horizons Back-Up Care accepted.",
+      "website_url": "https://steveandkatescamp.com/locations/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Steve & Kate's locations and fees pages",
+      "data_basis": "Locations and day-pass model published; rate not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "steve-kate-valley-village",
+      "name": "Steve & Kate's Camp Valley Village (The Country School)",
+      "provider": "Steve & Kate's Camp",
+      "city": "Los Angeles",
+      "zip_code": "91607",
+      "zip_codes": [
+        "91607"
+      ],
+      "neighborhood_or_address": "5243 Laurel Canyon Blvd, Valley Village",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Arts",
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 12,
+      "age_label": "Ages 4–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026 pricing by Day Passes bought in any quantity (shown by location on the fees page); unused passes refunded; lunch and snacks included. Exact per-day rate not captured.",
+      "budget_tier": "Varies",
+      "hours": "8:00 AM–6:00 PM (all hours included)",
+      "activities_summary": "Self-directed camp where kids choose activities in real time (sewing, coding, film, sports, art and more).",
+      "registration_notes": "Buy any number of Day Passes and use them any day camp is open; Bright Horizons Back-Up Care accepted.",
+      "website_url": "https://steveandkatescamp.com/locations/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Steve & Kate's locations and fees pages",
+      "data_basis": "Locations and day-pass model published; rate not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "weho-camp-wildfolk",
+      "name": "Camp Wildfolk West Hollywood (Summer Day Camp)",
+      "provider": "Camp Wildfolk",
+      "city": "West Hollywood",
+      "zip_code": "90046",
+      "zip_codes": [
+        "90046"
+      ],
+      "neighborhood_or_address": "1265 N Fairfax Ave, West Hollywood",
+      "serves_cities": [
+        "West Hollywood",
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer",
+        "Winter",
+        "Spring Break"
+      ],
+      "age_min": 4,
+      "age_max": 16,
+      "age_label": "TK–10th grade (third-party listings show ages 4–16)",
+      "skill_level": "All Levels",
+      "cost_summary": "Rates are posted as images on the camp site; third-party listing shows summer from about $1,090. Not verified.",
+      "budget_tier": "Varies",
+      "hours": "9:00 AM–3:00 PM; extended care 8:00 AM–5:30 PM",
+      "activities_summary": "Outdoor-focused day camp with creative, sports and adventure programming; seasonal summer, winter, spring and fall camps.",
+      "registration_notes": "Register at campwildfolk.com; separate rate pages for each location and season.",
+      "website_url": "https://www.campwildfolk.com/summercamp",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Camp Wildfolk site (summer camp and rate pages)",
+      "data_basis": "Locations/ages published; rates not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-camp-wildfolk-east-valley",
+      "name": "Camp Wildfolk East Valley (Valley Village)",
+      "provider": "Camp Wildfolk",
+      "city": "Los Angeles",
+      "zip_code": "91607",
+      "zip_codes": [
+        "91607"
+      ],
+      "neighborhood_or_address": "12020 Burbank Blvd, Valley Village",
+      "serves_cities": [
+        "Los Angeles",
+        "Burbank",
+        "Studio City",
+        "Sherman Oaks"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer",
+        "Winter",
+        "Spring Break"
+      ],
+      "age_min": 4,
+      "age_max": 16,
+      "age_label": "TK–10th grade (third-party listings show ages 4–16)",
+      "skill_level": "All Levels",
+      "cost_summary": "Rates are posted as images on the camp site; not captured.",
+      "budget_tier": "Varies",
+      "hours": "9:00 AM–3:00 PM; extended care 8:00 AM–5:30 PM",
+      "activities_summary": "Outdoor-focused day camp with creative, sports and adventure programming; Sherman Oaks HQ at 14320 Ventura Blvd.",
+      "registration_notes": "Register at campwildfolk.com.",
+      "website_url": "https://www.campwildfolk.com/ratesummereastvalley",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Camp Wildfolk East Valley rates page",
+      "data_basis": "Locations published; rates not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-swimla-city-pool-lessons",
+      "name": "SwimLA / PlayLA Learn-to-Swim Lessons at LA City Pools",
+      "provider": "City of Los Angeles Department of Recreation and Parks",
+      "city": "Los Angeles",
+      "zip_code": "90012",
+      "zip_codes": [
+        "90012"
+      ],
+      "neighborhood_or_address": "Year-round and seasonal LA City pools citywide (search by pool at recreation.parks.lacity.gov)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Aquatics"
+      ],
+      "seasons": [
+        "Year-Round"
+      ],
+      "age_min": 0,
+      "age_max": 17,
+      "age_label": "Parent & Child (6 mo–3 yrs), Preschool/Tiny Tots (3–6), Water Confidence through advanced (7–17)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Free to low-cost swim lessons at LA City pools; a free swim assessment is required before registering.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Class times vary by pool",
+      "activities_summary": "American Red Cross-based lesson levels from parent-and-child through intermediate/advanced strokes; adaptive lessons available; 18,148 youth registrations in 2025.",
+      "registration_notes": "Get a free assessment at your nearest pool, then register online or in person; classes under 50% enrollment may be combined or cancelled.",
+      "website_url": "https://swimla.recreation.parks.lacity.gov/swimming-lessons.html",
+      "source_verified_date": "2026-12-01",
+      "data_source": "SwimLA swimming lessons page and LA Rec & Parks aquatics page",
+      "data_basis": "Program and level details published; per-class fee set by pool",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-city-summer-camps",
+      "name": "City of Arcadia Summer Camps (Wilderness, Specialty & Sports)",
+      "provider": "City of Arcadia Recreation & Community Services",
+      "city": "Arcadia",
+      "zip_code": "91006",
+      "zip_codes": [
+        "91006"
+      ],
+      "neighborhood_or_address": "Dana Middle School Gym, 1401 S First Ave and other Arcadia sites; office 375 Campus Dr",
+      "serves_cities": [
+        "Arcadia",
+        "Monrovia",
+        "Temple City",
+        "Pasadena"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 14,
+      "age_label": "Elementary through teen",
+      "skill_level": "All Levels",
+      "cost_summary": "Example 2026 price: $180/week for a sports camp at Dana Middle School (per third-party listing); other camp fees on the city's registration site.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Varies by camp",
+      "activities_summary": "City-run summer camps including wilderness, specialty and sports camps; register on Arcadia's online registration portal; office (626) 574-5113.",
+      "registration_notes": "Summer 2027 camps typically announced in the spring activity guide.",
+      "website_url": "https://www.arcadiaca.gov/government/recreation/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia Recreation page and 1degree.org / summer-camp-planner listing (secondary for price)",
+      "data_basis": "Camp types published; price from secondary listing",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-youth-cooking-baking",
+      "name": "Arcadia Youth Cooking & Baking Classes (Fall 2026)",
+      "provider": "City of Arcadia Recreation & Community Services",
+      "city": "Arcadia",
+      "zip_code": "91007",
+      "zip_codes": [
+        "91007"
+      ],
+      "neighborhood_or_address": "Arcadia Community Center, 365 Campus Dr, Arcadia",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Arts",
+        "Youth Development"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Basic Cooking for Kids 6–12; Teens 13–17; Is It Really Cake? 8–17; Cupcake/Pumpkin workshops 5–14",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$66 per one-night workshop; $96–$126 per multi-week class session.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Evenings, 4–7 PM, Mon/Wed/Thu",
+      "activities_summary": "Hands-on cooking, cake decorating and holiday baking workshops.",
+      "registration_notes": "Register by activity code in the city portal; guide covers Sep–Dec 2026.",
+      "website_url": "https://www.arcadiaca.gov/government/recreation/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia 'The Buzz' Fall 2026 activity guide and Recreation & Community Services page",
+      "data_basis": "Fall 2026 fees published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-youth-jr-tennis",
+      "name": "Arcadia Jr Tennis Academy (Tennis Anyone)",
+      "provider": "City of Arcadia Recreation & Community Services",
+      "city": "Arcadia",
+      "zip_code": "91006",
+      "zip_codes": [
+        "91006"
+      ],
+      "neighborhood_or_address": "Arcadia High School Tennis Courts, 180 Campus Dr, Courts 1–3",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Tennis"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 7,
+      "age_max": 13,
+      "age_label": "Ages 7–13 (ages 3–6 clinics separate)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$149–$155 for 4-week sessions; $191–$231 for 6-week sessions; 35% off additional classes in the same session.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Tue/Thu 6:30–7:30 PM and Sat 8:15–9:15 AM",
+      "activities_summary": "Lessons on forehand, backhand, volley and serve with fitness-focused fun.",
+      "registration_notes": "Register by session code; beginners over 13 join the Intermediate/Advanced Jr Tennis Academy.",
+      "website_url": "https://www.arcadiaca.gov/government/recreation/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia 'The Buzz' Fall 2026 activity guide and Recreation & Community Services page",
+      "data_basis": "Fall 2026 fees published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-youth-bestsoccer",
+      "name": "Arcadia Youth Soccer Fundamentals – B.E.S.T. Sports Training (Ages 6–9)",
+      "provider": "City of Arcadia Recreation & Community Services",
+      "city": "Arcadia",
+      "zip_code": "91007",
+      "zip_codes": [
+        "91007"
+      ],
+      "neighborhood_or_address": "Arcadia City Hall Lawn, 240 W Huntington Dr",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 6,
+      "age_max": 9,
+      "age_label": "Ages 6–9",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$97 per session (5–6 Saturdays).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Saturdays 11:30 AM–12:15 PM and 12:20–1:05 PM",
+      "activities_summary": "Beginner-friendly skill-based drills, teamwork challenges and game-like activities.",
+      "registration_notes": "Sessions Sep 19–Oct 17 and Oct 31–Dec 12, 2026 (no class 11/28, 12/05).",
+      "website_url": "https://www.arcadiaca.gov/government/recreation/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia 'The Buzz' Fall 2026 activity guide and Recreation & Community Services page",
+      "data_basis": "Fall 2026 fees published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-youth-kidz-love-soccer",
+      "name": "Arcadia Tot Soccer – Kidz Love Soccer (Ages 2–4)",
+      "provider": "City of Arcadia Recreation & Community Services",
+      "city": "Arcadia",
+      "zip_code": "91006",
+      "zip_codes": [
+        "91006"
+      ],
+      "neighborhood_or_address": "Dana Gym, 1402 S First Ave",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 2,
+      "age_max": 4,
+      "age_label": "Ages 2–4 (2–3.5 and 3.5–4 groups)",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$169 per 6-week session.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Saturday mornings, 30-minute classes",
+      "activities_summary": "Large-motor-skill development through soccer games like 'Bugs in the House'.",
+      "registration_notes": "Session Sep 19–Oct 31, 2026.",
+      "website_url": "https://www.arcadiaca.gov/government/recreation/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia 'The Buzz' Fall 2026 activity guide and Recreation & Community Services page",
+      "data_basis": "Fall 2026 fees published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-young-rembrandts",
+      "name": "Arcadia Young Rembrandts Drawing & Cartoon Class (Ages 6–12)",
+      "provider": "City of Arcadia Recreation & Community Services",
+      "city": "Arcadia",
+      "zip_code": "91007",
+      "zip_codes": [
+        "91007"
+      ],
+      "neighborhood_or_address": "Arcadia Community Center, 365 Campus Dr",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Arts"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 6,
+      "age_max": 12,
+      "age_label": "Ages 6–12",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$96 per 6-week session.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Mondays 4–5 PM",
+      "activities_summary": "Elementary and cartoon drawing fundamentals taught by Young Rembrandts staff.",
+      "registration_notes": "Session Sep 28–Nov 2, 2026.",
+      "website_url": "https://www.arcadiaca.gov/government/recreation/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia 'The Buzz' Fall 2026 activity guide and Recreation & Community Services page",
+      "data_basis": "Fall 2026 fees published",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "arc-pre-gymnastics",
+      "name": "Arcadia Pre-Gymnastics (Stars Athletic Foundation, Ages 4–6)",
+      "provider": "City of Arcadia Recreation & Community Services",
+      "city": "Arcadia",
+      "zip_code": "91007",
+      "zip_codes": [
+        "91007"
+      ],
+      "neighborhood_or_address": "Arcadia Community Center, 365 Campus Dr",
+      "serves_cities": [
+        "Arcadia"
+      ],
+      "categories": [
+        "Gymnastics"
+      ],
+      "seasons": [
+        "Fall/Spring League"
+      ],
+      "age_min": 4,
+      "age_max": 6,
+      "age_label": "Ages 4–6",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "Fee not captured from the guide's text.",
+      "budget_tier": "Varies",
+      "hours": "Saturdays 3:00–3:45 PM and 3:50–4:35 PM",
+      "activities_summary": "Developmental motor skills and basic tumbling taught by Stars Athletic Foundation staff.",
+      "registration_notes": "Session Sep 19–Dec 19, 2026 (no class 11/21, 12/05).",
+      "website_url": "https://www.arcadiaca.gov/government/recreation/",
+      "source_verified_date": "2026-12-01",
+      "data_source": "Arcadia 'The Buzz' Fall 2026 activity guide and Recreation & Community Services page",
+      "data_basis": "Class details published; fee not captured",
       "url_status": "OK (HTTP 200)"
     }
   ]
