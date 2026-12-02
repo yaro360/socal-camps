@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ea580c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f9fafb;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="1100" cy="100" r="150" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="100" cy="530" r="120" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="1050" cy="480" r="80" fill="rgba(255,255,255,0.08)"/>
+  
+  <!-- Main card -->
+  <rect x="60" y="80" width="1080" height="470" rx="24" fill="url(#card)" filter="drop-shadow(0 10px 30px rgba(0,0,0,0.15))"/>
+  
+  <!-- Logo/Icon area -->
+  <circle cx="150" cy="170" r="50" fill="#f97316"/>
+  <text x="150" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="40" fill="white" text-anchor="middle">🏕️</text>
+  
+  <!-- Title -->
+  <text x="220" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="bold" fill="#111827">SoCal Youth Camps</text>
+  <text x="220" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="bold" fill="#111827">&amp; Sports Directory</text>
+  
+  <!-- Subtitle -->
+  <text x="100" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#6b7280">Find verified camps, sports leagues, and classes for kids</text>
+  <text x="100" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#6b7280">in Pasadena, Altadena, and Los Angeles</text>
+  
+  <!-- Stats boxes -->
+  <rect x="100" y="360" width="200" height="100" rx="12" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+  <text x="200" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="bold" fill="#c2410c" text-anchor="middle">50+</text>
+  <text x="200" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#9a3412" text-anchor="middle">Verified Programs</text>
+  
+  <rect x="330" y="360" width="200" height="100" rx="12" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="2"/>
+  <text x="430" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="bold" fill="#166534" text-anchor="middle">15</text>
+  <text x="430" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#166534" text-anchor="middle">Free / Under $100</text>
+  
+  <rect x="560" y="360" width="200" height="100" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="660" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="bold" fill="#1e40af" text-anchor="middle">3</text>
+  <text x="660" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#1e40af" text-anchor="middle">Cities Covered</text>
+  
+  <rect x="790" y="360" width="250" height="100" rx="12" fill="#fefce8" stroke="#fef08a" stroke-width="2"/>
+  <text x="915" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="bold" fill="#854d0e" text-anchor="middle">Ages 2-18</text>
+  <text x="915" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#854d0e" text-anchor="middle">All Age Groups</text>
+  
+  <!-- Footer URL -->
+  <text x="100" y="510" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#9ca3af">yaro360.github.io/socal-camps</text>
+  
+  <!-- Sports icons decorative row -->
+  <text x="750" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="48">⚽</text>
+  <text x="820" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="48">🏀</text>
+  <text x="890" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="48">⚾</text>
+  <text x="960" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="48">🎨</text>
+  <text x="1030" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="48">🏊</text>
+</svg>
