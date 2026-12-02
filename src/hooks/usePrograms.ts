@@ -1,5 +1,5 @@
-import { useMemo } from 'react';
-import type { Program, FilterState, City } from '../types';
+import { useMemo, useEffect, useState } from 'react';
+import type { Program, FilterState, City, Season, BudgetTier } from '../types';
 
 const BUDGET_TIER_ORDER: Record<string, number> = {
   'Free / Low-Cost (<$100)': 0,
@@ -157,4 +157,70 @@ export function getStats(programs: Program[]) {
     freeOrLowCost,
     zipCodesCount: zipCodes.size,
   };
+}
+
+const VALID_CITIES: City[] = ['All', 'Pasadena', 'Altadena', 'Los Angeles'];
+const VALID_SEASONS: Season[] = ['All', 'Summer', 'Winter', 'Spring Break', 'Fall/Spring League', 'Year-Round'];
+const VALID_BUDGET_TIERS: BudgetTier[] = ['All', 'Free / Low-Cost (<$100)', 'Mid-Range ($100–$350/wk)', 'Premium ($350+/wk)', 'Varies'];
+
+export function useUrlParams(initialFilters: FilterState): [FilterState, React.Dispatch<React.SetStateAction<FilterState>>] {
+  const [filters, setFilters] = useState<FilterState>(() => {
+    if (typeof window === 'undefined') return initialFilters;
+    
+    const params = new URLSearchParams(window.location.search);
+    const newFilters = { ...initialFilters };
+    
+    const city = params.get('city');
+    if (city && VALID_CITIES.includes(city as City)) {
+      newFilters.city = city as City;
+    }
+    
+    const season = params.get('season');
+    if (season && VALID_SEASONS.includes(season as Season)) {
+      newFilters.season = season as Season;
+    }
+    
+    const category = params.get('category');
+    if (category) {
+      newFilters.category = category;
+    }
+    
+    const budget = params.get('budget');
+    if (budget && VALID_BUDGET_TIERS.includes(budget as BudgetTier)) {
+      newFilters.budgetTier = budget as BudgetTier;
+    }
+    
+    const q = params.get('q');
+    if (q) {
+      newFilters.search = q;
+    }
+    
+    const age = params.get('age');
+    if (age && !isNaN(parseInt(age))) {
+      newFilters.age = parseInt(age);
+    }
+    
+    return newFilters;
+  });
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    
+    const params = new URLSearchParams();
+    
+    if (filters.city !== 'All') params.set('city', filters.city);
+    if (filters.season !== 'All') params.set('season', filters.season);
+    if (filters.category !== 'All') params.set('category', filters.category);
+    if (filters.budgetTier !== 'All') params.set('budget', filters.budgetTier);
+    if (filters.search) params.set('q', filters.search);
+    if (filters.age !== null) params.set('age', filters.age.toString());
+    
+    const newUrl = params.toString() 
+      ? `${window.location.pathname}?${params.toString()}`
+      : window.location.pathname;
+    
+    window.history.replaceState({}, '', newUrl);
+  }, [filters]);
+
+  return [filters, setFilters];
 }

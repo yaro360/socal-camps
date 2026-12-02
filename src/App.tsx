@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Hero, Filters, ProgramCard, ProgramModal, ParentHighlights } from './components';
 import { Footer } from './components/Footer';
-import { useFilteredPrograms, useCityCounts, getCategories } from './hooks/usePrograms';
+import { FaqSection } from './components/FaqSection';
+import { useFilteredPrograms, useCityCounts, getCategories, useUrlParams } from './hooks/usePrograms';
 import type { FilterState, Program, ProgramsData } from './types';
 import programsData from './data/programs.json';
 
@@ -19,7 +20,7 @@ const initialFilters: FilterState = {
 };
 
 export default function App() {
-  const [filters, setFilters] = useState<FilterState>(initialFilters);
+  const [filters, setFilters] = useUrlParams(initialFilters);
   const [selectedProgram, setSelectedProgram] = useState<Program | null>(null);
 
   const programs = data.programs;
@@ -68,6 +69,8 @@ export default function App() {
           </div>
         )}
       </main>
+
+      <FaqSection />
 
       <Footer />
 
