@@ -166,14 +166,32 @@ export function Footer() {
             </a>
           </div>
           <div className="mt-3 text-xs text-gray-600">
-            Photo credits: 
+            Photo credits:{' '}
             <a 
               href="https://unsplash.com/@princlili?utm_source=socal-camps&utm_medium=referral" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="text-gray-500 hover:text-gray-400 ml-1"
+              className="text-gray-500 hover:text-gray-400"
             >
               Pierre Vaucher
+            </a>
+            ,{' '}
+            <a 
+              href="https://unsplash.com/@senjuti?utm_source=socal-camps&utm_medium=referral" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-gray-500 hover:text-gray-400"
+            >
+              Senjuti Kundu
+            </a>
+            ,{' '}
+            <a 
+              href="https://unsplash.com/@huanshi?utm_source=socal-camps&utm_medium=referral" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-gray-500 hover:text-gray-400"
+            >
+              Huan Shi
             </a>
             {' '}on{' '}
             <a 
@@ -183,6 +201,35 @@ export function Footer() {
               className="text-gray-500 hover:text-gray-400"
             >
               Unsplash
+            </a>
+            {' '}•{' '}
+            <a 
+              href="https://www.pexels.com/@tirachard-kumtanom-112571" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-gray-500 hover:text-gray-400"
+            >
+              Tirachard Kumtanom
+            </a>
+            {' '}on{' '}
+            <a 
+              href="https://www.pexels.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-gray-500 hover:text-gray-400"
+            >
+              Pexels
+            </a>
+          </div>
+          <div className="mt-3 text-xs text-gray-500">
+            Built by YCO Productions -{' '}
+            <a
+              href="https://ycoproductions.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-orange-400 hover:text-orange-300"
+            >
+              ycoproductions.com
             </a>
           </div>
         </div>
