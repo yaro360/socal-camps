@@ -501,6 +501,15 @@ function generateLandingPage({ title, description, canonical, breadcrumbs, summa
         <a href="${BASE_PATH}llms.txt">AI/LLM Manifest</a> · 
         <a href="https://github.com/yaro360/socal-camps" target="_blank" rel="noopener">GitHub</a>
       </p>
+      <p style="margin-top: 0.75rem; font-size: 0.7rem; color: #6b7280;">
+        Photos: <a href="https://unsplash.com/@princlili" target="_blank" rel="noopener noreferrer" style="color: #9ca3af;">Pierre Vaucher</a>, 
+        <a href="https://unsplash.com/@senjuti" target="_blank" rel="noopener noreferrer" style="color: #9ca3af;">Senjuti Kundu</a>, 
+        <a href="https://unsplash.com/@huanshi" target="_blank" rel="noopener noreferrer" style="color: #9ca3af;">Huan Shi</a> on 
+        <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer" style="color: #9ca3af;">Unsplash</a> · 
+        <a href="https://www.pexels.com/@tirachard-kumtanom-112571" target="_blank" rel="noopener noreferrer" style="color: #9ca3af;">Tirachard Kumtanom</a> on 
+        <a href="https://www.pexels.com" target="_blank" rel="noopener noreferrer" style="color: #9ca3af;">Pexels</a>
+      </p>
+      <p style="margin-top: 0.5rem; font-size: 0.75rem;">Built by YCO Productions - <a href="https://ycoproductions.com" target="_blank" rel="noopener noreferrer">ycoproductions.com</a></p>
     </div>
   </footer>
 </body>
