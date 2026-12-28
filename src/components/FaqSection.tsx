@@ -24,7 +24,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: "What cities are covered in this directory?",
-    answer: "Currently we cover Pasadena, Altadena, and Los Angeles. This includes programs from City of Pasadena Parks & Recreation, LA County Parks (Loma Alta Park), City of LA Recreation and Parks (PlayLA), AYSO regions 13 and 1567, Boys & Girls Clubs, YMCAs, and many private providers. We're expanding to more SoCal cities soon."
+    answer: "We cover 21 cities across Greater Los Angeles and the San Gabriel Valley: Los Angeles (including 26 LA City Rec Centers like El Sereno, Rose Hill, Lincoln Heights, and Highland Park), Pasadena, Altadena, Arcadia, Burbank, Glendale, Alhambra, La Cañada Flintridge, South Pasadena, Sierra Madre, Monrovia, San Marino, Culver City, Santa Monica, Malibu, West Hollywood, Topanga, Monterey Park, Rosemead, San Gabriel, and Temple City. This includes city Parks & Rec departments, PlayLA, AYSO, Boys & Girls Clubs, YMCAs, and many private providers."
   },
   {
     question: "Are scholarships and financial aid available?",
