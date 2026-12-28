@@ -39,10 +39,10 @@ export function ParentHighlights() {
             title="Highlights by Area"
             items={[
               <><strong>Pasadena/Altadena</strong> – PRCS camps ($10–$75 for residents), Kidspace, Rose Bowl Aquatics, Armory arts scholarships.</>,
-              <><strong>San Gabriel Valley</strong> – Arcadia Wilderness Camp, La Cañada Day Camp, Sierra Madre rec. Great outdoor programs.</>,
+              <><strong>San Gabriel Valley</strong> – Arcadia Wilderness Camp, La Cañada Day Camp, Monterey Park, Rosemead, San Gabriel & Temple City rec programs.</>,
+              <><strong>LA City Rec Centers</strong> – 26 locations including El Sereno, Rose Hill (90032), Lincoln Heights, Highland Park. PlayLA $10 sports leagues.</>,
               <><strong>Glendale/Burbank</strong> – City camps, YMCA, plus studio-adjacent specialty camps (animation, film, voice).</>,
               <><strong>LA Westside</strong> – Culver City, Santa Monica, Malibu day camps and surf/beach programs.</>,
-              <><strong>Fire-Affected Families</strong> – Many programs offer full financial aid—ask about hardship waivers.</>,
             ]}
           />
         </div>

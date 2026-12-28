@@ -1,9 +1,27 @@
 const basePath = import.meta.env.BASE_URL || '/socal-camps/';
 
 const cities = [
-  { name: 'Pasadena', slug: 'pasadena' },
-  { name: 'Altadena', slug: 'altadena' },
   { name: 'Los Angeles', slug: 'los-angeles' },
+  { name: 'Pasadena', slug: 'pasadena' },
+  { name: 'La Cañada Flintridge', slug: 'la-canada-flintridge' },
+  { name: 'Arcadia', slug: 'arcadia' },
+  { name: 'Altadena', slug: 'altadena' },
+  { name: 'Burbank', slug: 'burbank' },
+  { name: 'Alhambra', slug: 'alhambra' },
+  { name: 'Glendale', slug: 'glendale' },
+  { name: 'South Pasadena', slug: 'south-pasadena' },
+  { name: 'Culver City', slug: 'culver-city' },
+  { name: 'Sierra Madre', slug: 'sierra-madre' },
+  { name: 'Monrovia', slug: 'monrovia' },
+  { name: 'San Marino', slug: 'san-marino' },
+  { name: 'Monterey Park', slug: 'monterey-park' },
+  { name: 'Malibu', slug: 'malibu' },
+  { name: 'West Hollywood', slug: 'west-hollywood' },
+  { name: 'Santa Monica', slug: 'santa-monica' },
+  { name: 'Topanga', slug: 'topanga' },
+  { name: 'Rosemead', slug: 'rosemead' },
+  { name: 'San Gabriel', slug: 'san-gabriel' },
+  { name: 'Temple City', slug: 'temple-city' },
 ];
 
 const categories = [
@@ -145,6 +163,26 @@ export function Footer() {
               className="text-orange-400 hover:text-orange-300 ml-1"
             >
               View on GitHub
+            </a>
+          </div>
+          <div className="mt-3 text-xs text-gray-600">
+            Photo credits: 
+            <a 
+              href="https://unsplash.com/@princlili?utm_source=socal-camps&utm_medium=referral" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-gray-500 hover:text-gray-400 ml-1"
+            >
+              Pierre Vaucher
+            </a>
+            {' '}on{' '}
+            <a 
+              href="https://unsplash.com/?utm_source=socal-camps&utm_medium=referral" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-gray-500 hover:text-gray-400"
+            >
+              Unsplash
             </a>
           </div>
         </div>

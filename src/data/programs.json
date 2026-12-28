@@ -1,11 +1,11 @@
 {
   "title": "Southern California Youth Camps & Sports Guide – Pasadena, Altadena, Los Angeles & Nearby Cities",
   "generated": "2026-12-01 (America/Los_Angeles)",
-  "program_count": 151,
+  "program_count": 183,
   "by_city": {
     "Pasadena": 38,
     "Altadena": 8,
-    "Los Angeles": 47,
+    "Los Angeles": 74,
     "Burbank": 8,
     "Alhambra": 6,
     "Glendale": 4,
@@ -19,44 +19,48 @@
     "Topanga": 1,
     "San Marino": 2,
     "Santa Monica": 1,
-    "West Hollywood": 1
+    "West Hollywood": 1,
+    "Monterey Park": 2,
+    "Rosemead": 1,
+    "San Gabriel": 1,
+    "Temple City": 1
   },
   "by_category": {
-    "Day Camp": 83,
-    "Multi-Sport": 63,
-    "Arts": 47,
-    "Aquatics": 26,
-    "STEM": 23,
+    "Day Camp": 112,
+    "Multi-Sport": 92,
+    "Arts": 74,
+    "Aquatics": 30,
+    "STEM": 24,
     "Nature": 18,
     "Soccer": 15,
     "Youth Development": 13,
-    "Basketball": 11,
+    "Basketball": 13,
     "Baseball": 11,
-    "Dance": 6,
+    "Dance": 7,
     "Tennis": 4,
-    "Gymnastics": 4,
+    "Gymnastics": 5,
     "Flag Football": 3,
-    "Martial Arts": 3,
+    "Martial Arts": 4,
     "Music": 3,
-    "Volleyball": 2,
+    "Volleyball": 3,
     "Academic": 2
   },
   "by_budget_tier": {
-    "Free / Low-Cost (<$100)": 23,
+    "Free / Low-Cost (<$100)": 29,
     "Varies": 39,
-    "Mid-Range ($100–$350/wk)": 64,
+    "Mid-Range ($100–$350/wk)": 90,
     "Premium ($350+/wk)": 25
   },
   "by_season": {
-    "Summer": 83,
-    "Winter": 38,
-    "Spring Break": 12,
-    "Fall/Spring League": 34,
+    "Summer": 90,
+    "Winter": 66,
+    "Spring Break": 15,
+    "Fall/Spring League": 35,
     "Year-Round": 24
   },
   "by_skill_level": {
-    "All Levels": 108,
-    "Beginner / Rec": 39,
+    "All Levels": 137,
+    "Beginner / Rec": 42,
     "Intermediate": 3,
     "Competitive / Club": 1
   },
@@ -71,14 +75,20 @@
     "90026",
     "90027",
     "90029",
+    "90031",
+    "90032",
+    "90033",
     "90036",
     "90037",
+    "90039",
     "90041",
+    "90042",
     "90044",
     "90045",
     "90046",
     "90064",
     "90065",
+    "90066",
     "90089",
     "90095",
     "90230",
@@ -113,7 +123,9 @@
     "91326",
     "91335",
     "91401",
+    "91405",
     "91411",
+    "91423",
     "91502",
     "91504",
     "91505",
@@ -121,6 +133,10 @@
     "91602",
     "91604",
     "91607",
+    "91754",
+    "91770",
+    "91776",
+    "91780",
     "91801"
   ],
   "notes": [
@@ -131,7 +147,8 @@
     "data_basis flags items whose winter prices come from a secondary aggregator (Summerground) rather than the provider.",
     "Dataset expanded 2026-12-01 to Burbank, Glendale, Alhambra, South Pasadena, Arcadia, Monrovia, Sierra Madre, San Marino, La Cañada Flintridge, Culver City, Malibu, Topanga and West Hollywood.",
     "Burbank YMCA programs now come from ymcala.org Summer 2026 day-camp pages; stale burbankymca.org entries were removed.",
-    "Entries marked Varies had no public price in the sources checked."
+    "Entries marked Varies had no public price in the sources checked.",
+    "Dataset expanded 2026-12-28 with LA City Recreation & Parks center camps (including El Sereno and Rose Hill, 90032) and municipal camps in Monterey Park, Rosemead, San Gabriel and Temple City."
   ],
   "programs": [
     {
@@ -5642,6 +5659,1165 @@
       "source_verified_date": "2026-12-01",
       "data_source": "Arcadia 'The Buzz' Fall 2026 activity guide and Recreation & Community Services page",
       "data_basis": "Class details published; fee not captured",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "la-rp-el-sereno-seasonal-camps",
+      "name": "El Sereno Recreation Center — Seasonal Day Camps & Youth Sports",
+      "provider": "City of Los Angeles Department of Recreation and Parks – El Sereno Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90032",
+      "zip_codes": [
+        "90032"
+      ],
+      "neighborhood_or_address": "4721 Klamath St., Los Angeles, CA 90032 (El Sereno)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "Gymnastics",
+        "Dance",
+        "Martial Arts"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break",
+        "Summer"
+      ],
+      "age_min": 3,
+      "age_max": 17,
+      "age_label": "Day camps ages 5–12 (Harvest Days); Winter 2027 PlayLA classes ages 3–17 by class",
+      "skill_level": "All Levels",
+      "cost_summary": "2026 Harvest Days Camp: $35 per day. Winter/school-break day camp fees: call (323) 225-3517 or check the official page for current session dates and fees. Winter 2027 PlayLA classes: $10 per class for 8 weeks.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Winter/school-break day camp: 8:00 AM–6:00 PM during the weeks local school districts are on vacation (per parent report; confirm current session dates with the center). 2026 Harvest Days Camp: Nov 23–25, 2026, 7:30 AM–6:00 PM.",
+      "activities_summary": "El Sereno Recreation Center seasonal day camps and youth programs in El Sereno (90032). 2026 Harvest Days Camp (Nov 23–25): activities, games, arts, crafts and sports. Winter/school-break day camp runs 8:00 AM–6:00 PM on local school-district vacation weeks. Winter 2027 PlayLA classes ($10/8 weeks): Co-Ed Kung Fu, Girls Self Defense, MMA, Little Tumblers, Girls & Advanced Gymnastics, Hip Hop, Skateboarding and Ballet, mostly at the El Sereno Senior Center, 4818 Klamath Pl.",
+      "registration_notes": "El Sereno is listed on LA City Recreation & Parks' Day Camps (Summer/Winter) network. Parents should call (323) 225-3517 or check the official page for current winter/school-break session dates and fees. PlayLA class registration began Monday, Dec 7, 2026; classes are not held on city holidays. Contact: El Sereno Recreation Center, 4721 Klamath St., Los Angeles, CA 90032 (El Sereno). Phone (323) 225-3517. Official page: https://recreation.parks.lacity.gov/reccenter/el-sereno.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/el-sereno",
+      "source_verified_date": "2026-12-28",
+      "data_source": "El Sereno Recreation Center page (recreation.parks.lacity.gov/reccenter/el-sereno); 2026 Harvest Days Camp flyer; Winter PlayLA Class Schedule 2027; LA City Day Camps list; winter/school-break hours per site owner",
+      "data_basis": "Harvest Days 2026 and Winter 2027 PlayLA published; winter/school-break day camp hours reported by site owner, dates/fees not posted",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-el-sereno-winter-basketball",
+      "name": "El Sereno Recreation Center — Winter 2027 PlayLA Co-Ed & Girls Basketball",
+      "provider": "City of Los Angeles Department of Recreation and Parks – El Sereno Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90032",
+      "zip_codes": [
+        "90032"
+      ],
+      "neighborhood_or_address": "4721 Klamath St., Los Angeles, CA 90032 (El Sereno)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Winter",
+        "Fall/Spring League"
+      ],
+      "age_min": 5,
+      "age_max": 15,
+      "age_label": "Co-ed divisions by birth year (Lil' Ballers born 2023–2022 through Juniors born 2013–2011); Girls (GPLA) Minors, Majors and Juniors",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$10 registration, includes uniform and trophy (PlayLA).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "League begins Saturday, Jan 16, 2027; evaluations Tue, Dec 15, 2026 (co-ed Minors 6:00 PM, Majors 7:00 PM, Juniors 8:00 PM) and Wed, Dec 16, 2026 (GPLA Minors 6:00 PM, Majors 7:00 PM, Juniors 8:00 PM).",
+      "activities_summary": "El Sereno Recreation Center Winter 2027 PlayLA basketball leagues in El Sereno: co-ed divisions and Girls PlayLA (GPLA) divisions.",
+      "registration_notes": "Registration began Monday, Nov 2, 2026. Proof of age required. PlayLA fees are not refundable except transfers between PlayLA activities. Contact: El Sereno Recreation Center, 4721 Klamath St., Los Angeles, CA 90032 (El Sereno). Phone (323) 225-3517. Official page: https://recreation.parks.lacity.gov/reccenter/el-sereno.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/el-sereno",
+      "source_verified_date": "2026-12-28",
+      "data_source": "El Sereno Recreation Center Winter 2027 Coed and GPLA Basketball flyers",
+      "data_basis": "Winter 2027 published",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-rose-hill-winter",
+      "name": "Rose Hill Recreation Center Winter Camp (El Sereno / Rose Hill)",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Rose Hill Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90032",
+      "zip_codes": [
+        "90032"
+      ],
+      "neighborhood_or_address": "4530 Mercury Ave., Los Angeles, CA 90032 (El Sereno / Rose Hill)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$175/week for Week 1 (Dec 21–24) and Week 2 (Dec 28–31); $200 for Week 3 (Jan 4–8, 2027).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–5:00 PM; Dec 21, 2026–Jan 8, 2027; no camp Dec 25 or Jan 1.",
+      "activities_summary": "Rose Hill Recreation Center winter camp in El Sereno / Rose Hill (90032): arts & crafts, games and active play. Snacks provided; bring a lunch.",
+      "registration_notes": "Registration was open as of the Winter Camp '26 '27 flyer. Contact: Rose Hill Recreation Center, 4530 Mercury Ave., Los Angeles, CA 90032 (El Sereno / Rose Hill). Phone (323) 225-0450. Official page: https://recreation.parks.lacity.gov/reccenter/rose-hill.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/rose-hill",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Rose Hill Recreation Center Winter Camp '26 '27 flyer and center page",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-montecito-heights-winter",
+      "name": "Montecito Heights Recreation Center Kids' Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Montecito Heights Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90031",
+      "zip_codes": [
+        "90031"
+      ],
+      "neighborhood_or_address": "4545 Homer St., Los Angeles, CA 90031 (Montecito Heights)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$150/week (Dec 21–24 and Dec 28–31), $190 (Jan 4–8); one-time $25 registration fee.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–5:00 PM; Dec 21, 2026–Jan 8, 2027; closed Dec 25 and Jan 1.",
+      "activities_summary": "Winter break day camp for kids. Lunch not provided; send a packed lunch.",
+      "registration_notes": "Registration began Nov 2, 2026. Contact: Montecito Heights Recreation Center, 4545 Homer St., Los Angeles, CA 90031 (Montecito Heights). Phone (213) 485-5148. Official page: https://recreation.parks.lacity.gov/reccenter/montecito-heights.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/montecito-heights",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Montecito Heights Recreation Center Kids' Camp 2026–2027 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-downey-winter",
+      "name": "Downey Recreation Center Winter Day Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Downey Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90031",
+      "zip_codes": [
+        "90031"
+      ],
+      "neighborhood_or_address": "1739 Albion St, Los Angeles, CA 90031",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$100 (Dec 28–31) and $130 (Jan 4–8).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM; Dec 28, 2026–Jan 8, 2027; no camp Jan 1.",
+      "activities_summary": "Arts & crafts, sports & games, outdoor activities and more. Afternoon snack provided; bring a daily lunch and water bottle. Minimum 25 campers.",
+      "registration_notes": "Registration began Nov 23. No refunds unless the facility cancels; 15% administrative fee on approved refunds. Contact: Downey Recreation Center, 1739 Albion St, Los Angeles, CA 90031. Phone (323) 225-7100. Official page: https://recreation.parks.lacity.gov/reccenter/downey.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/downey",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Downey Recreation Center Winter Day Camp 2026–2027 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-echo-park-winter",
+      "name": "Echo Park Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Echo Park Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90026",
+      "zip_codes": [
+        "90026"
+      ],
+      "neighborhood_or_address": "1632 Bellevue Ave., Los Angeles, CA 90026 (Echo Park)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "STEM"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$90/week for Weeks 1 and 2; $120 for Week 3.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "8:00 AM–6:00 PM; Week 1 Dec 21–24, Week 2 Dec 28–31, Week 3 Jan 7–11, 2027 (as printed on flyer); no camp Dec 25 and Jan 1.",
+      "activities_summary": "Arts & crafts, STEM, games, sports and more. Daily afternoon snack; lunch not provided.",
+      "registration_notes": "Registration opened Nov 30. Full refunds only if the center cancels; 15% cancellation fee on refunds. Contact: Echo Park Recreation Center, 1632 Bellevue Ave., Los Angeles, CA 90026 (Echo Park). Phone (213) 250-3578. Official page: https://recreation.parks.lacity.gov/reccenter/echo.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/echo",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Echo Park Recreation Center 2026 Winter Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-highland-park-turkey-camp",
+      "name": "Highland Park Recreation Center Turkey Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Highland Park Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90042",
+      "zip_codes": [
+        "90042"
+      ],
+      "neighborhood_or_address": "6150 Piedmont Ave., Los Angeles, CA 90042 (Highland Park)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Ages 5–13; CIT (Counselor-in-Training) ages 14–17",
+      "skill_level": "All Levels",
+      "cost_summary": "3-day camp $165 + $25 registration fee; 3-day CIT $100 (limited spots).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM; Nov 23–25, 2026 (Thanksgiving break); no camp Nov 26–27.",
+      "activities_summary": "Camp songs, arts & crafts, sports & games; Chuck E. Cheese field trip Tuesday, Nov 24. Snack provided; bring a lunch.",
+      "registration_notes": "Registration started Nov 2 at 10 AM, online and in person. All refunds assessed a 15% fee. Contact: Highland Park Recreation Center, 6150 Piedmont Ave., Los Angeles, CA 90042 (Highland Park). Phone (213) 847-4876. Official page: https://recreation.parks.lacity.gov/reccenter/highland.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/highland",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Highland Park Recreation Center Turkey Camp 2026 flyer",
+      "data_basis": "Fall 2026 published",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-hazard-winter",
+      "name": "Hazard Recreation Center Winter Camp & Teen Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Hazard Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90033",
+      "zip_codes": [
+        "90033"
+      ],
+      "neighborhood_or_address": "2230 Norfolk St., Los Angeles, CA 90033 (Boyle Heights)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Ages 5–12; Teen Winter Camp ages 13–17",
+      "skill_level": "All Levels",
+      "cost_summary": "$85/week (Dec 21–24 and Dec 28–31), $100 (Jan 4–8); $25 registration fee. Teen camp fee not listed on flyer.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "Winter Camp 8:00 AM–6:00 PM; Teen Winter Camp 9:00 AM–6:00 PM; Dec 21, 2026–Jan 8, 2027; no camp Dec 25 and Jan 1.",
+      "activities_summary": "Winter camp for ages 5–12; Teen Winter Camp offers sports, field trips, arts & crafts and more. Lunch not provided; bring packed lunch and water. Limited space.",
+      "registration_notes": "Teen Winter Camp registration open per flyer. Full refunds only when the center cancels. Contact: Hazard Recreation Center, 2230 Norfolk St., Los Angeles, CA 90033 (Boyle Heights). Phone (213) 485-6839. Official page: https://recreation.parks.lacity.gov/reccenter/hazard.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/hazard",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Hazard Recreation Center Winter Camp 2026 and Teen Camp 2026 flyers",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-hollenbeck-winter",
+      "name": "Hollenbeck Recreation Center Snoopy's Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Hollenbeck Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90033",
+      "zip_codes": [
+        "90033"
+      ],
+      "neighborhood_or_address": "415 S. St. Louis St., Los Angeles, CA 90033 (Boyle Heights)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages not listed on flyer; call the center to confirm",
+      "skill_level": "All Levels",
+      "cost_summary": "$110/week (Dec 21–24 and Dec 28–31), $130 (Jan 4–8, 2027).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:30 AM–6:00 PM; Dec 21, 2026–Jan 8, 2027; no camp Dec 25 and Jan 1.",
+      "activities_summary": "New friends, sports, art & craft. Snacks/food not provided; pack your own.",
+      "registration_notes": "Dates and fees subject to change or cancellation. Contact: Hollenbeck Recreation Center, 415 S. St. Louis St., Los Angeles, CA 90033 (Boyle Heights). Phone (323) 261-0113. Official page: https://recreation.parks.lacity.gov/reccenter/hollenbeck.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/hollenbeck",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Hollenbeck Recreation Center Snoopy's Winter Camp 2026 flyer (English)",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-lincoln-heights-winter",
+      "name": "Lincoln Heights Recreation Center Gingerbread Club Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Lincoln Heights Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90031",
+      "zip_codes": [
+        "90031"
+      ],
+      "neighborhood_or_address": "2303 Workman St., Los Angeles, CA 90031 (Lincoln Heights)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$140/week (Dec 21–24 and Dec 28–31), $160 (Jan 4–8, trip Jan 7 TBD).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM; Dec 21, 2026–Jan 9, 2027 (as printed); facility closed Dec 25 and Jan 1.",
+      "activities_summary": "Fun winter break activities: games, crafts and adventures each day. Bring a lunch.",
+      "registration_notes": "Registration begins Dec 1. Contact: Lincoln Heights Recreation Center, 2303 Workman St., Los Angeles, CA 90031 (Lincoln Heights). Phone (323) 225-2838. Official page: https://recreation.parks.lacity.gov/reccenter/lincoln-heights.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/lincoln-heights",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Lincoln Heights Recreation Center Winter Camp 26 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-state-street-winter",
+      "name": "State Street Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – State Street Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90033",
+      "zip_codes": [
+        "90033"
+      ],
+      "neighborhood_or_address": "716 N. State St., Los Angeles, CA 90033 (Boyle Heights)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$90/week + $25 registration fee; Jan 4–8, 2027 week $110 (cost subject to change).",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "9:00 AM–4:00 PM; before care 8:00–9:00 AM, after care 4:00–5:00 PM ($10/week each); Dec 21, 2026–Jan 8, 2027; closed Dec 25 and Jan 1.",
+      "activities_summary": "Sports, games, indoor/outdoor play, arts & craft, field trips and more. Limited spots.",
+      "registration_notes": "Registration began Nov 23; first come, served basis. Contact: State Street Recreation Center, 716 N. State St., Los Angeles, CA 90033 (Boyle Heights). Phone (213) 847-2790. Official page: https://recreation.parks.lacity.gov/reccenter/state-street.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/state-street",
+      "source_verified_date": "2026-12-28",
+      "data_source": "State Street Recreation Center Winter Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-bellevue-winter",
+      "name": "Bellevue Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Bellevue Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90026",
+      "zip_codes": [
+        "90026"
+      ],
+      "neighborhood_or_address": "826 Lucile Ave., Los Angeles, CA 90026",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$140/week (Dec 21–24 and Dec 28–31), $160 (Jan 4–8); early drop-off 7–9 AM and late pick-up 4–6 PM $20.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–4:00 PM (extended care 7–9 AM and 4–6 PM for added fee); Dec 21, 2026–Jan 8, 2027.",
+      "activities_summary": "Winter day camp. Snack and lunch not provided. No field trips. First come, first served.",
+      "registration_notes": "Registration began Nov 16 at 9 AM. No refunds after program start; 15% administrative fee on approved refunds. Contact: Bellevue Recreation Center, 826 Lucile Ave., Los Angeles, CA 90026. Phone (323) 664-2468. Official page: https://recreation.parks.lacity.gov/reccenter/bellevue.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/bellevue",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Bellevue Recreation Center Winter Camp 2026 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-lemon-grove-winter",
+      "name": "Lemon Grove Recreation Center Winter Day Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Lemon Grove Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90029",
+      "zip_codes": [
+        "90029"
+      ],
+      "neighborhood_or_address": "4959 Lemon Grove Ave., Los Angeles, CA 90029",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 13,
+      "age_label": "Ages 5–13",
+      "skill_level": "All Levels",
+      "cost_summary": "$100/week (Dec 21–25 and Dec 28–Jan 1), $125 (Jan 4–8); one-time $25 registration fee.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM; Dec 21, 2026–Jan 8, 2027; closed Dec 25 and Jan 1.",
+      "activities_summary": "Arts & crafts, sports, games and holiday fun. Afternoon snack provided; pack a cold sack lunch.",
+      "registration_notes": "No refunds unless the center cancels; 15% cancellation fee on refunds. Contact: Lemon Grove Recreation Center, 4959 Lemon Grove Ave., Los Angeles, CA 90029. Phone (323) 666-4144. Official page: https://recreation.parks.lacity.gov/reccenter/lemon-grove.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/lemon-grove",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Lemon Grove Recreation Center Winter Camp 26–27 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-lincoln-park-summer",
+      "name": "Lincoln Park Recreation Center Summer Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Lincoln Park Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90031",
+      "zip_codes": [
+        "90031"
+      ],
+      "neighborhood_or_address": "3501 Valley Blvd., Los Angeles, CA 90031 (Lincoln Park)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $75/week + field trip fee; before care and after care $10/week each.",
+      "budget_tier": "Free / Low-Cost (<$100)",
+      "hours": "8:30 AM–5:00 PM; before care 7:30–8:30 AM, after care 5–6 PM; 8 weeks Jun 15–Aug 7, 2026 (no camp Jun 19).",
+      "activities_summary": "Weekly trips and pool time (ages 7+), splash pad for younger campers. Lunch provided; snack not provided.",
+      "registration_notes": "Registration opened April 6 (2026). Lower price may be available with income verification. 2027 dates/rates not yet posted. Contact: Lincoln Park Recreation Center, 3501 Valley Blvd., Los Angeles, CA 90031 (Lincoln Park). Phone (213) 847-1726. Official page: https://recreation.parks.lacity.gov/reccenter/lincoln.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/lincoln",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Lincoln Park Recreation Center Summer Camp 2026 flyer",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-chevy-chase-summer",
+      "name": "Chevy Chase Recreation Center Summer Day Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Chevy Chase Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90039",
+      "zip_codes": [
+        "90039"
+      ],
+      "neighborhood_or_address": "4165 Chevy Chase Dr., Los Angeles, CA 90039 (Chevy Chase)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12 (must be 5 by 6/15)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $105/week + $25 registration fee; trip fees $45–$65 extra; before/after care $10/week each.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:30 AM–5:00 PM; before care 7:30–8:30 AM, after care 5–6 PM; 8 sessions Jun 15–Aug 7, 2026 (no camp 6/19 and 7/3).",
+      "activities_summary": "Themed activities, arts & crafts, sports & games, water play, swim, field trips, lunch & snacks. CIT program available.",
+      "registration_notes": "Registration opened Monday, April 6, 2026 at 9 AM, online only. Fees non-refundable. Lower price may be available with income verification. Contact: Chevy Chase Recreation Center, 4165 Chevy Chase Dr., Los Angeles, CA 90039 (Chevy Chase). Phone (818) 550-1453. Official page: https://recreation.parks.lacity.gov/reccenter/chevychase.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/chevychase",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Chevy Chase Recreation Center 2026 Summer Day Camp flyer",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-carlin-g-smith-winter",
+      "name": "Carlin G. Smith Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Carlin G. Smith Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90065",
+      "zip_codes": [
+        "90065"
+      ],
+      "neighborhood_or_address": "511 W. Ave. 46, Los Angeles, CA 90065 (Highland Park)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$260 (Dec 28–31) and $360 (Jan 4–8, includes Jan 7 trip to John's Incredible Pizza and movie).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–5:30 PM; Dec 28, 2026–Jan 8, 2027; no camp Jan 1.",
+      "activities_summary": "Games, arts & crafts, board games and more. Minimum 20 campers per week. Bring lunch and snacks daily. Flat weekly fee, no prorating.",
+      "registration_notes": "Online registration began Nov 16, 2026 at 9 AM, first come, first served. $1 late fee per minute after 5:35 PM. Contact: Carlin G. Smith Recreation Center, 511 W. Ave. 46, Los Angeles, CA 90065 (Highland Park). Phone (323) 225-4960. Official page: https://recreation.parks.lacity.gov/reccenter/carlin-g-smith.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/carlin-g-smith",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Carlin G. Smith Recreation Center 2026–2027 Winter Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-alpine-winter",
+      "name": "Alpine Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Alpine Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90012",
+      "zip_codes": [
+        "90012"
+      ],
+      "neighborhood_or_address": "817 Yale St., Los Angeles, CA 90012 (Chinatown)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$100/week (Dec 21–24 and Dec 28–31), $120 (Jan 4–8).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM, Monday–Friday; Dec 21, 2026–Jan 8, 2027; no camp Dec 25 and Jan 1.",
+      "activities_summary": "Games, sports, crafts and more. Lunch not provided. Minimum 12 kids per week required.",
+      "registration_notes": "Registration began Nov 16, 2026. No refunds unless the center cancels; 15% fee on refunds. Contact: Alpine Recreation Center, 817 Yale St., Los Angeles, CA 90012 (Chinatown). Phone (213) 485-5448. Official page: https://recreation.parks.lacity.gov/reccenter/alpine.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/alpine",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Alpine Recreation Center 2026–2027 Winter Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-pan-pacific-winter",
+      "name": "Pan Pacific Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Pan Pacific Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90036",
+      "zip_codes": [
+        "90036"
+      ],
+      "neighborhood_or_address": "7600 Beverly Blvd., Los Angeles, CA 90036 (Fairfax/Pan Pacific Park)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 16,
+      "age_label": "Ages 5–12; CIT ages 13–16",
+      "skill_level": "All Levels",
+      "cost_summary": "$175/week (Dec 21–24 and Dec 28–31), $205 (Jan 4–8); one-time $10 registration fee.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Camp hours 8:00 AM–6:00 PM (program hours 9:00 AM–4:00 PM); Dec 21, 2026–Jan 8, 2027; no camp Fridays Dec 25 and Jan 1.",
+      "activities_summary": "Themed weeks: Winter Palooza, Countdown Craze: 2027, The Great Winter Games. CIT program ages 13–16.",
+      "registration_notes": "Refund requests must be submitted 14 days prior and are subject to a 15% fee. Contact: Pan Pacific Recreation Center, 7600 Beverly Blvd., Los Angeles, CA 90036 (Fairfax/Pan Pacific Park). Phone (323) 939-8874. Official page: https://recreation.parks.lacity.gov/reccenter/pan-pacific.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/pan-pacific",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Pan Pacific Recreation Center Winter Camp 2026 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-mar-vista-winter",
+      "name": "Mar Vista Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Mar Vista Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90066",
+      "zip_codes": [
+        "90066"
+      ],
+      "neighborhood_or_address": "11430 Woodbine Ave., Los Angeles, CA 90066 (Mar Vista)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12 (groups: 5–6, 7–8, 9–10, 11–12)",
+      "skill_level": "All Levels",
+      "cost_summary": "$200/week (Dec 21–24 and Dec 28–31), $240 (Jan 4–8, includes $40 field trip); one-time $25 registration fee including 1 shirt; extended care $40/week.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Day camp 9:00 AM–4:00 PM; extended care 8–9 AM and 4–6 PM; Dec 21, 2026–Jan 8, 2027.",
+      "activities_summary": "Themed weeks (Sweet Dreams & Wonderland, Goodbye 2026, Masquerade Madness) with Thursday activities and a Friday trip to John's Incredible Pizza in Week 3. Camp shirt required.",
+      "registration_notes": "Register online or via QR code at laparks.org/reccenter/mar-vista. Contact: Mar Vista Recreation Center, 11430 Woodbine Ave., Los Angeles, CA 90066 (Mar Vista). Phone (310) 398-5982. Official page: https://recreation.parks.lacity.gov/reccenter/mar-vista.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/mar-vista",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Mar Vista Recreation Center Winter Camp 2026 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-palms-winter",
+      "name": "Palms Park (Roz Wyman Recreation Center) Winter Day Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Palms Recreation Center (Roz Wyman RC @ Palms Park)",
+      "city": "Los Angeles",
+      "zip_code": "90064",
+      "zip_codes": [
+        "90064"
+      ],
+      "neighborhood_or_address": "2950 Overland Ave., Los Angeles, CA 90064 (Palms)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Entering TK, K–5th and 6th–8th grade in Fall 2027",
+      "skill_level": "All Levels",
+      "cost_summary": "K–5: $240/week (Dec 21–24, Dec 28–31), $300 (Jan 4–8); grades 6–8: $320/week, $400 (Jan 4–8); TK (PPCC) $160/week; optional Week 3 field trip $80; $40 one-time registration fee.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "K–8: 9:00 AM–3:00 PM; TK: Mon–Thu 9:00 AM–12:00 PM; Dec 21, 2026–Jan 8, 2027.",
+      "activities_summary": "Winter day camp grouped by grade (color groups), plus preschool (PPCC) camp for entering TK; optional MB2 Entertainment field trip in Week 3.",
+      "registration_notes": "Registration began Nov 9 at 9:00 AM, online only; registration closes the Wednesday prior to each week by 12:00 PM. Contact: Palms Recreation Center (Roz Wyman RC @ Palms Park), 2950 Overland Ave., Los Angeles, CA 90064 (Palms). Phone (310) 838-3838. Official page: https://recreation.parks.lacity.gov/reccenter/palms.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/palms",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Palms Park Winter Day Camp 2026 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-stoner-winter",
+      "name": "Stoner Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Stoner Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90025",
+      "zip_codes": [
+        "90025"
+      ],
+      "neighborhood_or_address": "1835 Stoner Ave., Los Angeles, CA 90025 (West LA)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$160/week (Dec 21–24 and Dec 28–31), $200 (Jan 4–8); morning and afternoon extended care $15 each.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "10:00 AM–4:00 PM; morning extended care 8–10 AM, afternoon 4–6 PM; Dec 21, 2026–Jan 8, 2027.",
+      "activities_summary": "Games, sports, arts & crafts, cooking and more.",
+      "registration_notes": "Register online or in person starting Nov 9 at 9:30 AM (bit.ly/stonerpark). Contact: Stoner Recreation Center, 1835 Stoner Ave., Los Angeles, CA 90025 (West LA). Phone (310) 479-7200. Official page: https://recreation.parks.lacity.gov/reccenter/stoner.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/stoner",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Stoner Park Winter Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-westwood-wonka-winter",
+      "name": "Westwood Recreation Center Wonka Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Westwood Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90025",
+      "zip_codes": [
+        "90025"
+      ],
+      "neighborhood_or_address": "1350 Sepulveda Blvd., Los Angeles, CA 90025 (Westwood/West LA)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 4,
+      "age_max": 11,
+      "age_label": "Ages 4–11 (Youth Club only)",
+      "skill_level": "All Levels",
+      "cost_summary": "$300/week + $30 registration fee (waived if participated in summer camp 2026); 1 camp shirt included.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM; Dec 21, 2026–Jan 8, 2027; no camp Fridays Dec 25 and Jan 1.",
+      "activities_summary": "Three themed weeks (Winter Wonderland, Gingerbread House, Happy New Year). Snack included daily; lunch provided Thursday; campers pack lunch Monday, Tuesday, Wednesday and Friday.",
+      "registration_notes": "Registration began Nov 10, 2026, in person or online. E-Pact electronic waiver required. Contact: Westwood Recreation Center, 1350 Sepulveda Blvd., Los Angeles, CA 90025 (Westwood/West LA). Phone (310) 473-3610. Official page: https://recreation.parks.lacity.gov/reccenter/westwood.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/westwood",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Westwood Recreation Center Wonka Winter Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-poinsettia-winter",
+      "name": "Poinsettia Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Poinsettia Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90046",
+      "zip_codes": [
+        "90046"
+      ],
+      "neighborhood_or_address": "7341 Willoughby Ave., Los Angeles, CA 90046",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$150/week (Dec 21–24 and Dec 28–31); Week 3 (Jan 4–8) $190 with field trip or $150 for 4 days without trip.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:30 AM–6:00 PM; Dec 21, 2026–Jan 8, 2027; closed Dec 25 and Jan 1.",
+      "activities_summary": "Arts and crafts, indoor games, sports, cooking, field trips and more. Week 3 field trip to Funbox Arcadia and a movie. No lunch or snack provided.",
+      "registration_notes": "All refunds assessed a 15% fee. Contact: Poinsettia Recreation Center, 7341 Willoughby Ave., Los Angeles, CA 90046. Phone (323) 876-5014. Official page: https://recreation.parks.lacity.gov/reccenter/poinsettia.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/poinsettia",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Poinsettia Recreation Center Winter Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-vnso-camp-coyote-winter",
+      "name": "Van Nuys Sherman Oaks Recreation Center Winter Camp Coyote",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Van Nuys Sherman Oaks Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "91423",
+      "zip_codes": [
+        "91423"
+      ],
+      "neighborhood_or_address": "14201 Huston St., Sherman Oaks, CA 91423 (Sherman Oaks)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 15,
+      "age_label": "Ages 5–12; C.I.T. ages 13–15",
+      "skill_level": "All Levels",
+      "cost_summary": "$300/week (Dec 21–24 and Dec 28–31), $350 (Jan 4–8); non-refundable $50 registration fee; C.I.T. $125/week.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Drop-off 7:30–9:00 AM; programming 9:00 AM–4:00 PM; pick-up 4:00–6:00 PM; Dec 21, 2026–Jan 8, 2027.",
+      "activities_summary": "Sports, games, drama, cooking, arts & crafts, dress-up and more. Tuesday field trips: Universal Studios Hollywood, LA Kings ice skating + movie, Scooter's Jungle + MB2 Entertainment.",
+      "registration_notes": "Registration opened Nov 4. Full refunds only when the center cancels; 15% fee on approved refunds. Contact: Van Nuys Sherman Oaks Recreation Center, 14201 Huston St., Sherman Oaks, CA 91423 (Sherman Oaks). Phone (818) 783-5121. Official page: https://recreation.parks.lacity.gov/reccenter/vnso.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/vnso",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Van Nuys Sherman Oaks Recreation Center Winter 2027 Camp Coyote flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-balboa-winter-volleyball",
+      "name": "Balboa Sports Complex Winter Volleyball Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Balboa Sports Complex",
+      "city": "Los Angeles",
+      "zip_code": "91316",
+      "zip_codes": [
+        "91316"
+      ],
+      "neighborhood_or_address": "17015 Burbank Blvd., Encino, CA 91316 (Encino)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Volleyball"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 8,
+      "age_max": 15,
+      "age_label": "Ages 8–15",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$145 for the week.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "9:00 AM–1:00 PM; Jan 4–8, 2027.",
+      "activities_summary": "One week of volleyball training, team building, strategy sessions, fitness & conditioning drills and recreational scrimmages. Daily snack; bring sack lunch and water.",
+      "registration_notes": "Registration began Nov 2, 2026. Waivers not available; full fee required. Contact: Balboa Sports Complex, 17015 Burbank Blvd., Encino, CA 91316 (Encino). Phone (818) 756-9642. Official page: https://recreation.parks.lacity.gov/reccenter/balboa-sports-complex.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/balboa-sports-complex",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Balboa Sports Center Winter 2027 Volleyball Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-van-nuys-winter-basketball",
+      "name": "Van Nuys Recreation Center Winter Basketball Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Van Nuys Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "91405",
+      "zip_codes": [
+        "91405"
+      ],
+      "neighborhood_or_address": "14301 Vanowen Ave., Van Nuys, CA 91405 (Van Nuys)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 7,
+      "age_max": 10,
+      "age_label": "Ages 7–10",
+      "skill_level": "Beginner / Rec",
+      "cost_summary": "$100 for the week + one-time $25 registration fee.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Dec 28–30: drop-off 8:30–9:00 AM, active 9:00 AM–3:00 PM, pick-up 3:00–3:30 PM; Dec 31: active 9:00 AM–12:30 PM, pick-up 12:30–1:00 PM.",
+      "activities_summary": "Winter break basketball camp. Morning and afternoon snacks provided; lunch not provided. Limited to 25 participants.",
+      "registration_notes": "Registration live per flyer. Contact: Van Nuys Recreation Center, 14301 Vanowen Ave., Van Nuys, CA 91405 (Van Nuys). Phone (818) 756-8131. Official page: https://recreation.parks.lacity.gov/reccenter/van-nuys.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/van-nuys",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Van Nuys Recreation Center Winter Basketball Camp 2026 flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "la-rp-westchester-winter",
+      "name": "Westchester Recreation Center Winter Camp",
+      "provider": "City of Los Angeles Department of Recreation and Parks – Westchester Recreation Center",
+      "city": "Los Angeles",
+      "zip_code": "90045",
+      "zip_codes": [
+        "90045"
+      ],
+      "neighborhood_or_address": "7000 W. Manchester Ave., Los Angeles, CA 90045 (Westchester)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$160/week (Dec 21–24 and Dec 28–31), $200 (Jan 4–8, with field trip).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Dec 21, 2026–Jan 8, 2027; no camp Dec 25 and Jan 1; daily hours not listed on the winter flyer.",
+      "activities_summary": "Fun sport adventures, outdoor games and more.",
+      "registration_notes": "Registration opened Oct 24. Register online at laparks.org/reccenter/westchester. Contact: Westchester Recreation Center, 7000 W. Manchester Ave., Los Angeles, CA 90045 (Westchester). Phone (310) 670-7473. Official page: https://recreation.parks.lacity.gov/reccenter/westchester.",
+      "website_url": "https://recreation.parks.lacity.gov/reccenter/westchester",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Westchester Recreation Center Winter Camp flyer",
+      "data_basis": "Winter 2026–27 flyer",
+      "url_status": "Reachable – bot-protected or restricted (curl HTTP 403); center page and camp flyer saved from recreation.parks.lacity.gov and content confirmed 2026-12-28"
+    },
+    {
+      "id": "mp-winter-break-day-camp",
+      "name": "Monterey Park Winter Break Day Camp (Barnes Park)",
+      "provider": "City of Monterey Park Recreation & Community Services",
+      "city": "Monterey Park",
+      "zip_code": "91754",
+      "zip_codes": [
+        "91754"
+      ],
+      "neighborhood_or_address": "Barnes Park Day Care Center, 350 S. McPherrin Ave., Monterey Park, CA 91754",
+      "serves_cities": [
+        "Monterey Park"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "$122.40/week Monterey Park residents; $133.74/week non-residents; 10% sibling discount.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM; Week 1 Dec 21–23, 2026; Week 2 Dec 28–30, 2026.",
+      "activities_summary": "Crafts, games, movies, outdoor play and more. Snack provided; bring lunch. Space limited.",
+      "registration_notes": "Registration open per city page. Contact: Barnes Park Day Care Center, 350 S. McPherrin Ave., Monterey Park, CA 91754. Phone (626) 307-1451 (Program Coordinator Shannon Rodriguez). Official page: https://www.montereypark.ca.gov/1716/Seasonal-Day-Camps",
+      "website_url": "https://www.montereypark.ca.gov/1716/Seasonal-Day-Camps",
+      "source_verified_date": "2026-12-28",
+      "data_source": "City of Monterey Park Seasonal Day Camps page",
+      "data_basis": "Winter 2026–27 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "mp-kidventure-summer-camp",
+      "name": "Monterey Park Kidventure Summer Camp (Barnes Park)",
+      "provider": "City of Monterey Park Recreation & Community Services",
+      "city": "Monterey Park",
+      "zip_code": "91754",
+      "zip_codes": [
+        "91754"
+      ],
+      "neighborhood_or_address": "Barnes Park Day Care Center, 350 S. McPherrin Ave., Monterey Park, CA 91754",
+      "serves_cities": [
+        "Monterey Park"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $182.09/week residents; $200.30/week non-residents; $9 registration fee; T-shirt $15; 10% sibling discount. Some field trips had additional fees.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "8:00 AM–6:00 PM, Monday–Friday; 8 weeks Jun 8–Jul 31, 2026.",
+      "activities_summary": "Games, arts and crafts, themed days, field trips (including Knott's Berry Farm and Medieval Times), swimming and more. Lunch provided the first five weeks; afternoon snack all season.",
+      "registration_notes": "2026 season concluded; check back for 2027. Contact: Barnes Park Day Care Center, 350 S. McPherrin Ave., Monterey Park, CA 91754. Phone (626) 307-1451. Official page: https://www.montereypark.ca.gov/1438/Kidventure-Summer-Camp",
+      "website_url": "https://www.montereypark.ca.gov/1438/Kidventure-Summer-Camp",
+      "source_verified_date": "2026-12-28",
+      "data_source": "City of Monterey Park Kidventure Summer Camp page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "rosemead-camp-rosemead",
+      "name": "Camp Rosemead (Fall, Winter, Spring & Summer Break Camps)",
+      "provider": "City of Rosemead Parks & Recreation",
+      "city": "Rosemead",
+      "zip_code": "91770",
+      "zip_codes": [
+        "91770"
+      ],
+      "neighborhood_or_address": "Garvey Park Youth Center, 7933 Emerson Pl., Rosemead, CA 91770",
+      "serves_cities": [
+        "Rosemead"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break",
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 14,
+      "age_label": "Entering 1st–8th grade",
+      "skill_level": "All Levels",
+      "cost_summary": "Fall 2026/Winter 2027: $103/week residents, $126/week non-residents; 2nd child $93 residents / $116 non-residents. Weekly excursions paid separately (e.g., $13–$44 residents).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM, Monday–Friday; Fall Week Nov 23–27, 2026; Winter Week 1 Dec 21–24, 2026; Winter Week 2 Dec 28–31, 2026; no class 11/26, 12/25, 1/1.",
+      "activities_summary": "Weekly themed activities: games, arts & crafts, sports and a weekly excursion (Peterson Automotive Museum, Round 1). Bring lunch for break camps; snacks provided. Space limited.",
+      "registration_notes": "Fall/Winter registration began Aug 31; Spring 2027 details expected Feb 2027, Summer 2027 in May 2027. Contact: Garvey Park Youth Center, 7933 Emerson Pl., Rosemead, CA 91770. Phone (626) 569-2264. Official page: https://rosemeadca.gov/parks_recreation/classes_activities/camp_rosemead.php",
+      "website_url": "https://rosemeadca.gov/parks_recreation/classes_activities/camp_rosemead.php",
+      "source_verified_date": "2026-12-28",
+      "data_source": "City of Rosemead Camp Rosemead page",
+      "data_basis": "Fall 2026/Winter 2027 published rates",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "san-gabriel-summer-camp",
+      "name": "San Gabriel Summer Camp",
+      "provider": "City of San Gabriel Community Services",
+      "city": "San Gabriel",
+      "zip_code": "91776",
+      "zip_codes": [
+        "91776"
+      ],
+      "neighborhood_or_address": "Community Recreation Center, 250 S. Mission Dr., San Gabriel, CA 91776 (camp weeks 1–9 at Coolidge Elementary; week 10 at Mission Playhouse Glass Room)",
+      "serves_cities": [
+        "San Gabriel"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "School-age youth (age range not stated on page)",
+      "skill_level": "All Levels",
+      "cost_summary": "Summer 2026: $150 per child per week; extended care +$40 per child per week; $40 weekly deposit; 10% sibling discount.",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "Regular camp 8:00 AM–5:00 PM; extended care 7:00 AM–5:00 PM; Jun 8–Aug 14, 2026.",
+      "activities_summary": "Weekly Thursday field trips, weekly pool day, movie day, art activities, games and sports.",
+      "registration_notes": "Online registration; 2026 resident registration opened Apr 15, open registration Apr 22. Contact: Community Recreation Center, 250 S. Mission Dr., San Gabriel, CA 91776. Phone (626) 308-2875. Official page: https://www.sangabrielcity.com/581/Day-Camp",
+      "website_url": "https://www.sangabrielcity.com/581/Day-Camp",
+      "source_verified_date": "2026-12-28",
+      "data_source": "City of San Gabriel Summer Camp page",
+      "data_basis": "Summer 2026 published rates (2027 TBA)",
+      "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "temple-city-day-camps",
+      "name": "Temple City Day Camps (Winter, Spring & Summer) at Live Oak Park",
+      "provider": "City of Temple City Parks & Recreation",
+      "city": "Temple City",
+      "zip_code": "91780",
+      "zip_codes": [
+        "91780"
+      ],
+      "neighborhood_or_address": "Live Oak Park, 10144 Bogue St., Temple City, CA 91780",
+      "serves_cities": [
+        "Temple City"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break",
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 12,
+      "age_label": "Ages 5–12",
+      "skill_level": "All Levels",
+      "cost_summary": "Winter Camp 2026 (Dec 21–31): $215; Spring Camp: $151 for the one-week session; Summer Day Camp: $291 per 2-week session (includes camp T-shirt).",
+      "budget_tier": "Mid-Range ($100–$350/wk)",
+      "hours": "7:00 AM–6:00 PM, Monday–Friday. Winter Camp Dec 21–31, 2026 (no camp 12/24–12/25 and 1/1; 12/31 ends 1:30 PM). Spring Camp Mar 23–27. Summer Day Camp five 2-week sessions Jun 1–Aug 7.",
+      "activities_summary": "Games, arts and crafts, sports, enrichment/educational activities, plus field trips (bi-weekly in summer).",
+      "registration_notes": "Winter registration opened Nov 9 at 9:00 AM, online only; in-person registration reserved for scholarship applicants. Financial assistance for low/moderate-income families. Contact: Live Oak Park, 10144 Bogue St., Temple City, CA 91780. Phone (626) 579-0461. Official pages: https://www.templecityca.gov/1349/Winter-Camp, https://www.templecityca.gov/1375/Spring-Camp, https://www.templecityca.gov/1287/Summer-Day-Camp",
+      "website_url": "https://www.templecityca.gov/1349/Winter-Camp",
+      "source_verified_date": "2026-12-28",
+      "data_source": "City of Temple City Winter Camp, Spring Camp and Summer Day Camp pages",
+      "data_basis": "Winter 2026–27 and 2026 published rates",
       "url_status": "OK (HTTP 200)"
     }
   ]
