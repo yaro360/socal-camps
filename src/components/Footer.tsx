@@ -22,6 +22,12 @@ const cities = [
   { name: 'Rosemead', slug: 'rosemead' },
   { name: 'San Gabriel', slug: 'san-gabriel' },
   { name: 'Temple City', slug: 'temple-city' },
+  { name: 'Thousand Oaks', slug: 'thousand-oaks' },
+  { name: 'Carson', slug: 'carson' },
+  { name: 'Idyllwild', slug: 'idyllwild' },
+  { name: 'Running Springs', slug: 'running-springs' },
+  { name: 'Catalina Island', slug: 'catalina-island' },
+  { name: 'Agoura Hills', slug: 'agoura-hills' },
 ];
 
 const categories = [

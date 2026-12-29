@@ -43,6 +43,7 @@ export function ParentHighlights() {
               <><strong>LA City Rec Centers</strong> – 26 locations including El Sereno, Rose Hill (90032), Lincoln Heights, Highland Park. PlayLA $10 sports leagues.</>,
               <><strong>Glendale/Burbank</strong> – City camps, YMCA, plus studio-adjacent specialty camps (animation, film, voice).</>,
               <><strong>LA Westside</strong> – Culver City, Santa Monica, Malibu day camps and surf/beach programs.</>,
+              <><strong>Elite & Overnight</strong> – Private-school summer academies, pro sports camps, plus Catalina Island, Idyllwild, Running Springs, Thousand Oaks, Carson, and Agoura Hills programs.</>,
             ]}
           />
         </div>

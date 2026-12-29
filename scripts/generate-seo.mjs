@@ -33,7 +33,9 @@ const programs = programsData.programs;
 
 // Helpers
 function slugify(str) {
-  return str.toLowerCase()
+  return str.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/(^-|-$)/g, '');
 }

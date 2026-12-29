@@ -6,8 +6,8 @@ A fast, parent-friendly directory of youth camps, sports leagues, and classes in
 
 ## Features
 
-- **50+ Verified Programs** across Pasadena, Altadena, and Los Angeles
-- **15 Free or Low-Cost Options** (under $100) including PlayLA $10 leagues
+- **214 Verified Programs** across 27 Southern California cities
+- **29 Free or Low-Cost Options** (under $100) including PlayLA $10 leagues
 - **Instant Search & Filtering** by city, age, season, category, skill level, and budget
 - **Mobile-First Design** that looks great on phones and desktops
 - **Parent Highlights** with low-cost options, scholarships, and upcoming deadlines
@@ -34,7 +34,7 @@ This directory is fully optimized for both traditional search engines and AI ans
 - Support for AI crawlers: GPTBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google AI
 
 ### Landing Pages Generated
-- `/city/pasadena/`, `/city/altadena/`, `/city/los-angeles/`
+- `/city/pasadena/`, `/city/los-angeles/`, `/city/thousand-oaks/`, `/city/catalina-island/`, and landing pages for all 27 cities
 - `/category/day-camp/`, `/category/soccer/`, `/category/basketball/`, etc.
 - `/season/summer/`, `/season/winter/`, `/season/spring-break/`, etc.
 - `/free-low-cost/` - All programs under $100
