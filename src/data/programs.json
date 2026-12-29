@@ -1,12 +1,12 @@
 {
   "title": "Southern California Youth Camps & Sports Guide – Pasadena, Altadena, Los Angeles & Nearby Cities",
   "generated": "2026-12-01 (America/Los_Angeles)",
-  "program_count": 183,
+  "program_count": 214,
   "by_city": {
-    "Pasadena": 38,
+    "Pasadena": 40,
     "Altadena": 8,
-    "Los Angeles": 74,
-    "Burbank": 8,
+    "Los Angeles": 92,
+    "Burbank": 9,
     "Alhambra": 6,
     "Glendale": 4,
     "Culver City": 3,
@@ -18,66 +18,75 @@
     "Arcadia": 11,
     "Topanga": 1,
     "San Marino": 2,
-    "Santa Monica": 1,
-    "West Hollywood": 1,
+    "Santa Monica": 2,
+    "West Hollywood": 2,
     "Monterey Park": 2,
     "Rosemead": 1,
     "San Gabriel": 1,
-    "Temple City": 1
+    "Temple City": 1,
+    "Thousand Oaks": 1,
+    "Carson": 1,
+    "Idyllwild": 2,
+    "Running Springs": 1,
+    "Catalina Island": 2,
+    "Agoura Hills": 1
   },
   "by_category": {
-    "Day Camp": 112,
-    "Multi-Sport": 92,
-    "Arts": 74,
-    "Aquatics": 30,
-    "STEM": 24,
-    "Nature": 18,
-    "Soccer": 15,
-    "Youth Development": 13,
-    "Basketball": 13,
-    "Baseball": 11,
-    "Dance": 7,
-    "Tennis": 4,
-    "Gymnastics": 5,
+    "Day Camp": 122,
+    "Multi-Sport": 103,
+    "Arts": 90,
+    "Aquatics": 33,
+    "Nature": 23,
+    "Basketball": 17,
     "Flag Football": 3,
+    "Volleyball": 4,
+    "Soccer": 18,
     "Martial Arts": 4,
-    "Music": 3,
-    "Volleyball": 3,
-    "Academic": 2
+    "Music": 9,
+    "Dance": 13,
+    "Youth Development": 16,
+    "STEM": 30,
+    "Baseball": 11,
+    "Tennis": 5,
+    "Gymnastics": 5,
+    "Academic": 9
   },
   "by_budget_tier": {
     "Free / Low-Cost (<$100)": 29,
-    "Varies": 39,
+    "Varies": 60,
     "Mid-Range ($100–$350/wk)": 90,
-    "Premium ($350+/wk)": 25
+    "Premium ($350+/wk)": 35
   },
   "by_season": {
-    "Summer": 90,
-    "Winter": 66,
-    "Spring Break": 15,
+    "Summer": 120,
+    "Winter": 70,
+    "Spring Break": 18,
     "Fall/Spring League": 35,
-    "Year-Round": 24
+    "Year-Round": 26
   },
   "by_skill_level": {
-    "All Levels": 137,
+    "All Levels": 160,
     "Beginner / Rec": 42,
-    "Intermediate": 3,
-    "Competitive / Club": 1
+    "Intermediate": 9,
+    "Competitive / Club": 3
   },
   "zip_codes_covered": [
     "90004",
     "90007",
     "90012",
     "90018",
+    "90019",
     "90020",
     "90024",
     "90025",
     "90026",
     "90027",
+    "90028",
     "90029",
     "90031",
     "90032",
     "90033",
+    "90035",
     "90036",
     "90037",
     "90039",
@@ -86,9 +95,11 @@
     "90044",
     "90045",
     "90046",
+    "90049",
     "90064",
     "90065",
     "90066",
+    "90077",
     "90089",
     "90095",
     "90230",
@@ -97,7 +108,10 @@
     "90272",
     "90290",
     "90292",
+    "90404",
     "90405",
+    "90704",
+    "90746",
     "91001",
     "91006",
     "91007",
@@ -118,8 +132,11 @@
     "91204",
     "91205",
     "91208",
+    "91301",
     "91306",
+    "91311",
     "91316",
+    "91320",
     "91326",
     "91335",
     "91401",
@@ -130,6 +147,7 @@
     "91504",
     "91505",
     "91506",
+    "91601",
     "91602",
     "91604",
     "91607",
@@ -137,7 +155,9 @@
     "91770",
     "91776",
     "91780",
-    "91801"
+    "91801",
+    "92382",
+    "92549"
   ],
   "notes": [
     "Prices are the latest published; many 2027 camp rates are not yet posted and 2026 rates are shown and labeled.",
@@ -148,7 +168,8 @@
     "Dataset expanded 2026-12-01 to Burbank, Glendale, Alhambra, South Pasadena, Arcadia, Monrovia, Sierra Madre, San Marino, La Cañada Flintridge, Culver City, Malibu, Topanga and West Hollywood.",
     "Burbank YMCA programs now come from ymcala.org Summer 2026 day-camp pages; stale burbankymca.org entries were removed.",
     "Entries marked Varies had no public price in the sources checked.",
-    "Dataset expanded 2026-12-28 with LA City Recreation & Parks center camps (including El Sereno and Rose Hill, 90032) and municipal camps in Monterey Park, Rosemead, San Gabriel and Temple City."
+    "Dataset expanded 2026-12-28 with LA City Recreation & Parks center camps (including El Sereno and Rose Hill, 90032) and municipal camps in Monterey Park, Rosemead, San Gabriel and Temple City.",
+    "Dataset expanded 2026-12-28 with 31 elite/premier programs (pro sports club camps, music/film/performing-arts intensives, premium STEM camps, private-school summer programs, and overnight camps) for the advertiser prospect list. Programs outside the original 21 cities are listed under their actual city (Thousand Oaks, Idyllwild, Carson, Running Springs, Catalina Island, Agoura Hills)."
   ],
   "programs": [
     {
@@ -6819,6 +6840,1149 @@
       "data_source": "City of Temple City Winter Camp, Spring Camp and Summer Day Camp pages",
       "data_basis": "Winter 2026–27 and 2026 published rates",
       "url_status": "OK (HTTP 200)"
+    },
+    {
+      "id": "lafc-youth-camps",
+      "name": "LAFC Youth Camps",
+      "provider": "Los Angeles Football Club (LAFC)",
+      "city": "Los Angeles",
+      "zip_code": "Various",
+      "zip_codes": [],
+      "neighborhood_or_address": "Multiple Southern California sites (2027: Downtown LA, San Gabriel Valley, Glendale Sports Complex, Santa Monica, Woodland Hills/Pierce College, Long Beach, Thousand Oaks and others; some venues TBD)",
+      "serves_cities": [
+        "Los Angeles",
+        "Glendale",
+        "Santa Monica",
+        "San Gabriel Valley",
+        "Long Beach",
+        "Thousand Oaks",
+        "Woodland Hills"
+      ],
+      "categories": [
+        "Soccer",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 15,
+      "age_label": "Boys and girls ages 6 to 15, all playing levels",
+      "skill_level": "All Levels",
+      "cost_summary": "General public: $399 early bird (through March 31) or $425 regular; LAFC members $385. Required uniform is an additional ~$55 including shipping and taxes.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Full-day camp, Monday–Friday, 9:00 AM–3:00 PM; day camp only (no overnight option). 2027 weeks run June 14–July 16.",
+      "activities_summary": "LAFC Camps coaches teach technical, tactical and decision-making skills, teamwork and confidence; prizes and LAFC camp giveaways; select participants may get special-access events.",
+      "registration_notes": "Registration for 2027 is open. Players bring cleats, water, packed lunch, sunscreen and the full LAFC training kit. Group inquiries: email. Contact: email only (no phone posted). Email: camps@lafc.com. Official page: https://www.lafc.com/academy/camps",
+      "website_url": "https://www.lafc.com/academy/camps",
+      "source_verified_date": "2026-12-28",
+      "data_source": "LAFC Academy Camps page (2027 dates, locations and FAQs)",
+      "data_basis": "2027 published rates",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "jr-clippers-youth-basketball-camps",
+      "name": "Jr. Clippers Youth Basketball Camps",
+      "provider": "Jr. Clippers (LA Clippers official youth basketball program)",
+      "city": "Los Angeles",
+      "zip_code": "90025",
+      "zip_codes": [
+        "90025"
+      ],
+      "neighborhood_or_address": "Westwood Recreation Center, 1350 Sepulveda Blvd., Los Angeles, CA 90025 (Winter 5-Day Camp site; camps rotate among LA-area facilities)",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Winter",
+        "Spring Break",
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 14,
+      "age_label": "Boys and girls ages 6–14, all skill levels",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — pricing is listed per camp/clinic on the registration details; no price posted on the saved pages.",
+      "budget_tier": "Varies",
+      "hours": "Winter 5-Day Camp at Westwood Recreation Center, January 4–8: 9:00 AM–3:00 PM Mon–Thu, 9:00 AM–12:00 PM Friday. Sample daily schedule runs 9:00 AM–2:00 PM.",
+      "activities_summary": "Hands-on coaching on footwork, ball-handling, shooting, passing and defense, competitions and games; reversible Jr. Clippers jersey and Jr. Clippers hat included.",
+      "registration_notes": "Co-ed; campers grouped by age. Food not provided—bring lunch and water. Refunds requested more than 7 days before camp become camp credit. Contact: email clippercamps@shoot360ca.com (also listed: youthbasketball@clippers.com); text \"YOUTH\" to 213.577.1833. Address: Westwood Recreation Center, 1350 Sepulveda Blvd., Los Angeles, CA 90025 (street address from the LA Recreation & Parks listing in this dataset). Official page: https://clipperscamps.com/",
+      "website_url": "https://clipperscamps.com/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Jr. Clippers Camps, Winter 5-Day Camp and FAQ pages",
+      "data_basis": "Program details published; fees not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "nike-basketball-camp-laces",
+      "name": "Nike Basketball Camp at Los Angeles Center for Enriched Studies (LACES)",
+      "provider": "Nike Sports Camps (US Sports Camps)",
+      "city": "Los Angeles",
+      "zip_code": "90035",
+      "zip_codes": [
+        "90035"
+      ],
+      "neighborhood_or_address": "Los Angeles Center for Enriched Studies (LACES), 5931 W. 18th Street, Los Angeles, CA 90035",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 9,
+      "age_max": 17,
+      "age_label": "Co-ed, ages 9–16 (July 6–9 session ages 9–17)",
+      "skill_level": "All Levels",
+      "cost_summary": "$379 per 4-day camp, includes all fees.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Full day, 9:00 AM–4:00 PM. 2027 sessions: June 8–11, June 14–17 and July 6–9 (Complete Skills Camp).",
+      "activities_summary": "Complete Skills Camp led by LACES head basketball coach Manasa Chanaiwa: fundamentals, strength and conditioning, team play, position skills at post, wing or guard; Nike Basketball Camp t-shirt and prizes.",
+      "registration_notes": "Deposit secures a spot; flexible cancellation options. Contact: Nike Sports Camps / US Sports Camps, phone 800-645-3226 (no email posted). Address: 5931 W. 18th Street, Los Angeles, CA 90035. Official page: https://www.ussportscamps.com/basketball/nike/nike-basketball-camps-laces-los-angeles",
+      "website_url": "https://www.ussportscamps.com/basketball/nike/nike-basketball-camps-laces-los-angeles",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Nike Basketball Camp LACES 2027 page (US Sports Camps)",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "sports-academy-elite-skills-camp-to",
+      "name": "Sports Academy Elite Skills Training Camp (Thousand Oaks)",
+      "provider": "Sports Academy",
+      "city": "Thousand Oaks",
+      "zip_code": "91320",
+      "zip_codes": [
+        "91320"
+      ],
+      "neighborhood_or_address": "Sports Academy, 1011 Rancho Conejo Blvd, Thousand Oaks, CA 91320",
+      "serves_cities": [
+        "Thousand Oaks"
+      ],
+      "categories": [
+        "Basketball"
+      ],
+      "seasons": [
+        "Spring Break"
+      ],
+      "age_min": 9,
+      "age_max": 17,
+      "age_label": "Elite boys and girls, ages 9–17 (must play club basketball or be on a high school team)",
+      "skill_level": "Competitive / Club",
+      "cost_summary": "$399/week.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "9:00 AM–12:00 PM. Spring 2026 sessions: March 30–April 2 and April 6–9, 2026.",
+      "activities_summary": "High-intensity elite youth basketball camp: ball handling, shooting and footwork, then pick-and-roll and off-ball screen application drills and live small-sided games.",
+      "registration_notes": "Bring water bottle, lunch, basketball and athletic wear. Contact: email Lindsay Neuner at lindsay@sportsacademy.us (no phone posted). Address: 1011 Rancho Conejo Blvd, Thousand Oaks, CA 91320. Official page: https://sportsacademy.us/pages/elite-skills-training-camp-to",
+      "website_url": "https://sportsacademy.us/pages/elite-skills-training-camp-to",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Sports Academy Elite Skills Training Camp / TO page",
+      "data_basis": "Spring 2026 published rates",
+      "url_status": "Official page confirmed via web fetch 2026-12-28 (saved copy was the Sports Academy homepage only)"
+    },
+    {
+      "id": "la-galaxy-youth-camps",
+      "name": "LA Galaxy Youth Camps (Youth Development & Elite Camps)",
+      "provider": "LA Galaxy Youth",
+      "city": "Carson",
+      "zip_code": "90746",
+      "zip_codes": [
+        "90746"
+      ],
+      "neighborhood_or_address": "Dignity Health Sports Park, 18400 Avalon Blvd., Carson, CA 90746 (Elite Camp venue); other camps held at sites across California",
+      "serves_cities": [
+        "Carson",
+        "Los Angeles"
+      ],
+      "categories": [
+        "Soccer"
+      ],
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 16,
+      "age_label": "Players ages 6–16, all levels; Elite Camp ages 9–16, competitive/advanced/elite",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies by camp — Youth Development Camp at the Coachella Valley Invitational (Indio, Feb 5–7) listed at $198; other camp prices not posted on the saved pages.",
+      "budget_tier": "Varies",
+      "hours": "Varies by camp. Elite Camp example (Carson): Friday 5:00–8:00 PM, Saturday/Sunday 9:00 AM–12:00 PM.",
+      "activities_summary": "USSF-certified LA Galaxy Youth coaches; Youth Development, Striker/Keeper and Elite Camps. Elite Camp follows the Galaxy pro/Academy training philosophy, with evaluation opportunity for the Galaxy Discovery Program.",
+      "registration_notes": "Elite Camp requires an application with playing information and a refundable deposit. Contact: phone (310) 630-2287, email programs@lagalaxy.com. Address: Dignity Health Sports Park, 18400 Avalon Blvd., Carson, CA 90746. Official pages: https://youth.lagalaxy.com/camps/ and https://youth.lagalaxy.com/elite-camp/",
+      "website_url": "https://youth.lagalaxy.com/camps/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "LA Galaxy Youth Camps, Youth Development Camps and Elite Camps pages",
+      "data_basis": "2026 schedule published; most camp fees not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "ucla-girls-basketball-clinics",
+      "name": "UCLA Athletics Youth Sports Camps & Girls Basketball Pregame Clinics",
+      "provider": "UCLA Athletics",
+      "city": "Los Angeles",
+      "zip_code": "90095",
+      "zip_codes": [
+        "90095"
+      ],
+      "neighborhood_or_address": "UCLA campus, Westwood, Los Angeles, CA 90095 (basketball at Pauley Pavilion, John Wooden Center and Student Activities Center)",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood"
+      ],
+      "categories": [
+        "Basketball",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Youth; entrants must meet each camp's age/grade requirements (clinic age range not listed)",
+      "skill_level": "All Levels",
+      "cost_summary": "Girls Basketball Pregame Clinics: $50 per clinic (includes four complimentary tickets to that day's UCLA Women's Basketball game). Other UCLA sport camps: Varies.",
+      "budget_tier": "Varies",
+      "hours": "Pregame clinics 2026–27: Sun Nov 29 (11:00 AM–12:30 PM), Sat Jan 2 (2:00–3:30 PM), Sat Jan 30 (9:00–10:30 AM), Sun Feb 21 (9:00–10:30 AM). Summer day camps generally Mon–Thu, 9:00 AM–3:00 PM.",
+      "activities_summary": "UCLA Women's Basketball staff clinics with fundamental instruction and competitive drills; UCLA Sports Camps span baseball, basketball, soccer, volleyball, swimming, gymnastics, tennis, track and more, with day and overnight formats.",
+      "registration_notes": "Cancellations by email; refund minus $10 fee before program start. UCLA member discounts on eligible sessions. Contact: email camps@athletics.ucla.edu (fax (310) 206-7527 listed on camps information page). Address: UCLA campus, Los Angeles, CA 90095. Official pages: https://uclabruins.com/girlsbasketballcamps and https://uclabruins.com/camps",
+      "website_url": "https://uclabruins.com/girlsbasketballcamps",
+      "source_verified_date": "2026-12-28",
+      "data_source": "UCLA Girls Basketball Camp, UCLA Camps and Camps Information pages",
+      "data_basis": "2026–27 clinic price published; summer camp fees not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "colburn-summer-music-dance-intensives",
+      "name": "Colburn School Summer Music & Dance Camps and Intensives",
+      "provider": "Colburn School",
+      "city": "Los Angeles",
+      "zip_code": "90012",
+      "zip_codes": [
+        "90012"
+      ],
+      "neighborhood_or_address": "Colburn School, 200 South Grand Avenue, Los Angeles, CA 90012 (Downtown LA)",
+      "serves_cities": [
+        "Los Angeles",
+        "Downtown LA"
+      ],
+      "categories": [
+        "Music",
+        "Dance",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 9,
+      "age_max": 17,
+      "age_label": "Summer music camps and intensives for musicians ages 9 and up (program ranges from 9–13 to 15–22); Colburn camps start from age 7",
+      "skill_level": "Intermediate",
+      "cost_summary": "Varies — tuition not posted on the saved summer pages.",
+      "budget_tier": "Varies",
+      "hours": "June–July 2027. Examples: Chamber Music Intensive June 15–20 and June 22–27; Musical Theatre Intensive June 15–25; Piano Camp Intensive June 28–July 10; Studio Guitar July 5–9; Classical Guitar July 12–16; LA Brass Institute July 5–16.",
+      "activities_summary": "Chamber music, classical and studio guitar, brass, piano, musical theatre intensives and Sounding Point Academy violin program; summer dance camps in ballet, tap and modern.",
+      "registration_notes": "Summer 2027 registration/applications open in November; Musical Theatre Intensive requires audition. Contact: phone 213-621-2200 (no email posted). Address: 200 South Grand Avenue, Los Angeles, CA 90012. Official pages: https://colburnschool.edu/summer-camps-los-angeles/ and https://colburnschool.edu/summer-music-camps-los-angeles/",
+      "website_url": "https://colburnschool.edu/summer-music-camps-los-angeles/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Colburn School Summer Camps and Summer Music Camps pages",
+      "data_basis": "Summer 2027 offerings and dates published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "idyllwild-arts-summer-program",
+      "name": "Idyllwild Arts Summer Program (Kids & Teens)",
+      "provider": "Idyllwild Arts",
+      "city": "Idyllwild",
+      "zip_code": "92549",
+      "zip_codes": [
+        "92549"
+      ],
+      "neighborhood_or_address": "Idyllwild Arts, 52500 Temecula Road #38, Idyllwild, CA 92549",
+      "serves_cities": [
+        "Idyllwild"
+      ],
+      "categories": [
+        "Arts",
+        "Music",
+        "Dance"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Students ages 5–17 of all experience levels (Kids 5–10 day students; Junior Artists 10–13; Teens 13–17)",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not posted on the saved pages.",
+      "budget_tier": "Varies",
+      "hours": "Summer program; daily hours not listed on the saved pages.",
+      "activities_summary": "Visual arts, Native American arts, fashion design, music, dramatic arts, film & digital media, dance and creative writing workshops and masterclasses taught by professional artist faculty; day and sleepaway options for teens.",
+      "registration_notes": "Contact: phone (951) 659-2171 (no email posted). Address: 52500 Temecula Road #38, Idyllwild, CA 92549. Official pages: https://idyllwildarts.org/summer/ and https://idyllwildarts.org/summer/kids-and-teens/",
+      "website_url": "https://idyllwildarts.org/summer/kids-and-teens/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Idyllwild Arts Summer Programs and Summer Kids and Teens pages",
+      "data_basis": "Program details published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "nyfa-los-angeles-youth-camps",
+      "name": "New York Film Academy (NYFA) Los Angeles Youth Camps",
+      "provider": "New York Film Academy",
+      "city": "Burbank",
+      "zip_code": "91505",
+      "zip_codes": [
+        "91505"
+      ],
+      "neighborhood_or_address": "NYFA Los Angeles Campus, 3300 West Riverside Drive, Burbank, CA 91505",
+      "serves_cities": [
+        "Burbank",
+        "Los Angeles"
+      ],
+      "categories": [
+        "Arts",
+        "Youth Development"
+      ],
+      "seasons": [
+        "Summer",
+        "Year-Round"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Teens and kids (exact age ranges not listed on the saved page)",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not readable on the saved page (dates & tuition graphic is a title card only).",
+      "budget_tier": "Varies",
+      "hours": "Monday–Friday. Teen programs 9:30 AM–5:00 PM; kids programs 9:00 AM–4:00 PM.",
+      "activities_summary": "Filmmaking (1, 3 and 6-week, AI filmmaking, Level II), acting for film, and 3D animation & visual effects workshops; weekend, after-school and online classes during the school year. Residential housing available by inquiry.",
+      "registration_notes": "Level-one camps need no experience. Contact: phone 1-800-611-FILM (no email posted). Address: 3300 West Riverside Drive, Burbank, CA 91505. Official page: https://www.nyfa.edu/youth-on-campus-and-online-workshops/",
+      "website_url": "https://www.nyfa.edu/youth-on-campus-and-online-workshops/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "NYFA Youth On-Campus and Online Workshops page",
+      "data_basis": "Program details published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "debbie-allen-dance-academy-summer-intensive",
+      "name": "Debbie Allen Dance Academy Summer Intensive",
+      "provider": "Debbie Allen Dance Academy (DADA)",
+      "city": "Los Angeles",
+      "zip_code": "90019",
+      "zip_codes": [
+        "90019"
+      ],
+      "neighborhood_or_address": "Debbie Allen Dance Academy, Rhimes Performing Arts Center, 1850 S. Manhattan Pl., Los Angeles, CA 90019",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Dance",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 8,
+      "age_max": 17,
+      "age_label": "Ages 8 and up; admission by audition",
+      "skill_level": "Intermediate",
+      "cost_summary": "Tuition $2,500 for the 4-week intensive; housing $4,000 per person, meals included.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Four weeks: June 21–July 18, 2027.",
+      "activities_summary": "Ballet and modern technique daily, plus contemporary, jazz, hip hop, African, Dunham, tap and musical theater, master classes in salsa, breakdancing, flamenco and health & wellness; closing concert.",
+      "registration_notes": "Audition in person or by video (video auditions due May 31, 2027); 2027 audition tour includes Los Angeles from January 16. Contact: phone 310.280.9145; email registrar@debbieallendanceacademy.com (also listed: vivian@debbieallendanceacademy.com). Address: 1850 S. Manhattan Pl., Los Angeles, CA 90019. Official page: https://www.debbieallendanceacademy.com",
+      "website_url": "https://www.debbieallendanceacademy.com",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Debbie Allen Dance Academy Summer page",
+      "data_basis": "Summer 2027 published tuition",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "amda-high-school-summer-conservatory",
+      "name": "AMDA High School Summer Conservatory (Los Angeles)",
+      "provider": "American Musical and Dramatic Academy (AMDA)",
+      "city": "Los Angeles",
+      "zip_code": "90028",
+      "zip_codes": [
+        "90028"
+      ],
+      "neighborhood_or_address": "AMDA Los Angeles, 6305 Yucca Street, Los Angeles, CA 90028 (Hollywood)",
+      "serves_cities": [
+        "Los Angeles",
+        "Hollywood"
+      ],
+      "categories": [
+        "Arts",
+        "Music",
+        "Dance"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 13,
+      "age_max": 17,
+      "age_label": "High school students completing grades 8–12, ages 13–19 at enrollment",
+      "skill_level": "Intermediate",
+      "cost_summary": "Varies — tuition not posted on the saved pages; $250 deposit secures a spot after acceptance.",
+      "budget_tier": "Varies",
+      "hours": "Two-week sessions. 2027 LA sessions: June 27–July 10 and July 11–July 24. About 9 hours of class per day.",
+      "activities_summary": "Conservatory training in Acting for Stage & Screen, Musical Theatre, Dance, and Pop Star: Recording Artist (LA only); final presentation; college credit available.",
+      "registration_notes": "Apply, interview, receive acceptance, submit $250 deposit, demonstration materials and forms. Contact: phone 323-603-5900 (no email posted). Address: 6305 Yucca Street, Los Angeles, CA 90028. Official page: https://amda.edu/admissions-aid/high-school/",
+      "website_url": "https://amda.edu/admissions-aid/high-school/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "AMDA High School Conservatory and Dates & Schedules (HS) pages",
+      "data_basis": "2027 dates published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "lee-strasberg-young-actors-summer-intensive",
+      "name": "Lee Strasberg Young Actors Summer Intensives (Los Angeles)",
+      "provider": "The Lee Strasberg Theatre & Film Institute",
+      "city": "West Hollywood",
+      "zip_code": "90046",
+      "zip_codes": [
+        "90046"
+      ],
+      "neighborhood_or_address": "Lee Strasberg Theatre & Film Institute Los Angeles, 7936 Santa Monica Boulevard, West Hollywood, CA 90046",
+      "serves_cities": [
+        "West Hollywood",
+        "Los Angeles"
+      ],
+      "categories": [
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 14,
+      "age_max": 17,
+      "age_label": "Young actors ages 14–17",
+      "skill_level": "Intermediate",
+      "cost_summary": "1-week Teen Method Acting: $975 total ($825 tuition + $100 registration fee); 2-week: $1,800.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "10:00 AM–4:00 PM. 1-week or 2-week: July 19–30, 2027.",
+      "activities_summary": "Method acting, character work, scene study, acting for TV & film, audition technique and scene study for TV, taught by working industry professionals.",
+      "registration_notes": "Bring notebook, water, lunch, comfortable clothes and closed-toe shoes. Contact: phone 323-650-7777; email YASLA@strasberg.edu (also listed: losangeles@strasberg.edu). Address: 7936 Santa Monica Boulevard, West Hollywood, CA 90046. Official page: https://strasberg.edu/young-actors-summer-intensives-losangeles/",
+      "website_url": "https://strasberg.edu/young-actors-summer-intensives-losangeles/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Lee Strasberg Young Actors Summer Intensives Los Angeles page",
+      "data_basis": "Summer 2027 published tuition",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "ucla-herb-alpert-summer-intensives",
+      "name": "UCLA Herb Alpert School of Music Summer Intensives for High School Students",
+      "provider": "UCLA Herb Alpert School of Music",
+      "city": "Los Angeles",
+      "zip_code": "90095",
+      "zip_codes": [
+        "90095"
+      ],
+      "neighborhood_or_address": "UCLA Herb Alpert School of Music, 2520 Schoenberg Music Building, 445 Charles E. Young Dr East, Los Angeles, CA 90095",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood"
+      ],
+      "categories": [
+        "Music",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 14,
+      "age_max": 17,
+      "age_label": "High school musicians ages 14–18",
+      "skill_level": "Intermediate",
+      "cost_summary": "Varies — tuition not posted on the saved pages.",
+      "budget_tier": "Varies",
+      "hours": "One-week intensives. 2026 on-campus sessions ran July 6–August 7; 2027 offerings to be announced late January or early February.",
+      "activities_summary": "One-week intensives in global jazz, voice performance, music industry, music production and songwriting, led by UCLA faculty (offerings vary by year).",
+      "registration_notes": "Sign up for the mailing list to hear when 2027 intensives are announced. Contact: no phone or email posted on the saved pages. Address: 445 Charles E. Young Dr East, Los Angeles, CA 90095. Official page: https://schoolofmusic.ucla.edu/high-school-programs/",
+      "website_url": "https://schoolofmusic.ucla.edu/high-school-programs/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "UCLA Herb Alpert School of Music High School Programs and Summer Intensives pages",
+      "data_basis": "2026 offerings published; 2027 TBA; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "usc-thornton-precollege-summer",
+      "name": "USC Thornton School of Music Pre-College Summer Program",
+      "provider": "USC Thornton School of Music / USC Pre-College",
+      "city": "Los Angeles",
+      "zip_code": "90089",
+      "zip_codes": [
+        "90089"
+      ],
+      "neighborhood_or_address": "USC University Park Campus, Los Angeles, CA 90089",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "Music",
+        "Academic"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 14,
+      "age_max": 17,
+      "age_label": "High school students",
+      "skill_level": "Intermediate",
+      "cost_summary": "Varies — tuition page not available (saved tuition URL returned 404).",
+      "budget_tier": "Varies",
+      "hours": "Four-week program. USC Summer Programs 2027: June 21–July 16, 2027.",
+      "activities_summary": "College-level, college-credit music courses taught by USC Thornton faculty and industry professionals; students live on campus or commute; field trips to LA music organizations.",
+      "registration_notes": "Apply through USC Pre-College. Contact: no phone or email posted on the saved pages. Address: USC University Park Campus, Los Angeles, CA 90089 (campus address from the USC entry already in this dataset). Official page: https://precollege.usc.edu/summer-programs/",
+      "website_url": "https://precollege.usc.edu/summer-programs/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "USC Thornton Pre-College Programs and USC Summer Programs pages",
+      "data_basis": "2027 dates published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "school-of-rock-pasadena-camps",
+      "name": "School of Rock Pasadena Music Camps & Workshops",
+      "provider": "School of Rock Pasadena",
+      "city": "Pasadena",
+      "zip_code": "91106",
+      "zip_codes": [
+        "91106"
+      ],
+      "neighborhood_or_address": "School of Rock Pasadena, 1240 E Colorado Blvd, Pasadena, CA 91106",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Music",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer",
+        "Winter",
+        "Spring Break",
+        "Year-Round"
+      ],
+      "age_min": 3,
+      "age_max": 17,
+      "age_label": "Preschoolers ages 3–5, kids ages 6–12, teens ages 13–17",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — camp prices not posted on the saved pages.",
+      "budget_tier": "Varies",
+      "hours": "Seasonal camps (summer, fall, winter, spring); kids camps scheduled around local school vacations. Daily hours not listed.",
+      "activities_summary": "Performance-based band camps where students learn songs and play as a band, ending with a live show; beginner through advanced sessions across genres.",
+      "registration_notes": "Contact the school for the current camp schedule. Contact: phone (626) 508-1818; email pasadena@schoolofrock.com. Address: 1240 E Colorado Blvd, Pasadena, CA 91106. Official page: https://www.schoolofrock.com/locations/pasadena",
+      "website_url": "https://www.schoolofrock.com/locations/pasadena",
+      "source_verified_date": "2026-12-28",
+      "data_source": "School of Rock Pasadena music camps pages",
+      "data_basis": "Program details published; fees not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "lavner-camp-tech-revolution-ucla",
+      "name": "Lavner Education Camp Tech Revolution at UCLA",
+      "provider": "Lavner Education (Camp Tech Revolution)",
+      "city": "Los Angeles",
+      "zip_code": "90095",
+      "zip_codes": [
+        "90095"
+      ],
+      "neighborhood_or_address": "UCLA, 308 Westwood Plaza, Los Angeles, CA 90095 (Westwood)",
+      "serves_cities": [
+        "Los Angeles",
+        "Westwood"
+      ],
+      "categories": [
+        "STEM",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 16,
+      "age_label": "Ages 6–16",
+      "skill_level": "All Levels",
+      "cost_summary": "Weekly tuition on the 2027 camp calendar ranges from $849 to $1,299 per week depending on course and week (lower prices mostly on 4-day weeks); plus a one-time $79 annual registration fee per child.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Regular camp 9:00 AM–3:00 PM; early arrival 8:00 AM–9:00 AM; extended day 3:00 PM–5:45 PM. Summer 2027 at UCLA: June 14–August 20.",
+      "activities_summary": "Weekly academy-style tech camps with 60+ topics: robotics, coding (Java, Python), game design, AI, Minecraft, Roblox, 3D printing, YouTube/video production, digital art, cybersecurity, STEM & medicine and more; staff-to-camper ratio about 1:4 to 1:8.",
+      "registration_notes": "Enroll for one or more weeks. Early-enrollment discounts by December 31, 2026. Contact: phone 310.988.2968 (camp specialists); office 888.854.CAMP (2267); email Info@lavnercamps.com. Address: UCLA, 308 Westwood Plaza, Los Angeles, CA 90095 (Westwood). Official page: https://www.lavnercampsandprograms.com/location/los-angeles-summer-camps-tech-camps-stem-camps-ucla/",
+      "website_url": "https://www.lavnercampsandprograms.com/location/los-angeles-summer-camps-tech-camps-stem-camps-ucla/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Lavner Education Camp Tech Revolution location page (2027 calendar)",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "lavner-camp-tech-revolution-crossroads",
+      "name": "Lavner Education Camp Tech Revolution at Crossroads School (Santa Monica)",
+      "provider": "Lavner Education (Camp Tech Revolution)",
+      "city": "Santa Monica",
+      "zip_code": "90404",
+      "zip_codes": [
+        "90404"
+      ],
+      "neighborhood_or_address": "Crossroads School, 1714 21st Street, Santa Monica, CA 90404",
+      "serves_cities": [
+        "Santa Monica"
+      ],
+      "categories": [
+        "STEM",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 16,
+      "age_label": "Ages 6–16",
+      "skill_level": "All Levels",
+      "cost_summary": "Weekly tuition on the 2027 camp calendar ranges from $849 to $1,299 per week depending on course and week (lower prices mostly on 4-day weeks); plus a one-time $79 annual registration fee per child.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Regular camp 9:00 AM–3:00 PM; early arrival 8:00 AM–9:00 AM; extended day 3:00 PM–5:45 PM. Summer 2027 at UCLA: June 14–August 20.",
+      "activities_summary": "Weekly academy-style tech camps with 60+ topics: robotics, coding (Java, Python), game design, AI, Minecraft, Roblox, 3D printing, YouTube/video production, digital art, cybersecurity, STEM & medicine and more; staff-to-camper ratio about 1:4 to 1:8.",
+      "registration_notes": "Enroll for one or more weeks. Early-enrollment discounts by December 31, 2026. Contact: phone 310.988.2968 (camp specialists); office 888.854.CAMP (2267); email Info@lavnercamps.com. Address: Crossroads School, 1714 21st Street, Santa Monica, CA 90404. Official page: https://www.lavnercampsandprograms.com/location/santa-monica-summer-camps-tech-camps-stem-camps-crossroads-school/",
+      "website_url": "https://www.lavnercampsandprograms.com/location/santa-monica-summer-camps-tech-camps-stem-camps-crossroads-school/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Lavner Education Camp Tech Revolution location page (2027 calendar)",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "rolling-robots-stem-camps",
+      "name": "Rolling Robots Youth Robotics & Coding Camps",
+      "provider": "Rolling Robots",
+      "city": "Los Angeles",
+      "zip_code": "Various",
+      "zip_codes": [],
+      "neighborhood_or_address": "Rolling Robots locations: 2951 S Sepulveda Blvd (West Los Angeles); 820 Roosevelt Ave, Suite 200; 50 N Hill Ave, Suite 101; 704 Bart Earle Way, Suite 201, Rolling Hills Estates (zips not listed on saved pages)",
+      "serves_cities": [
+        "Los Angeles",
+        "West Los Angeles",
+        "Rolling Hills Estates",
+        "Irvine"
+      ],
+      "categories": [
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 15,
+      "age_label": "Kids aged 5 to 15",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — camp prices not posted on the saved pages.",
+      "budget_tier": "Varies",
+      "hours": "One-week sessions, Monday–Friday: morning 9:00 AM–12:00 PM and afternoon 1:00 PM–4:00 PM; complimentary lunch supervision for campers taking both.",
+      "activities_summary": "Small-group, project-based building, coding and design camps in robotics and STEM.",
+      "registration_notes": "The saved camp finder showed no camps available for the selected season—check back for dates. Contact: phone (888) 762-6808 (West LA 424-677-5151 text/call). Official page: https://rollingrobots.com/",
+      "website_url": "https://rollingrobots.com/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Rolling Robots Camp Finder and STEM Summer Camps pages",
+      "data_basis": "Program details published; fees not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "jhu-cty-los-angeles-lmu",
+      "name": "Johns Hopkins Center for Talented Youth (CTY) – Los Angeles / LMU Site",
+      "provider": "Johns Hopkins Center for Talented Youth",
+      "city": "Los Angeles",
+      "zip_code": "90045",
+      "zip_codes": [
+        "90045"
+      ],
+      "neighborhood_or_address": "Loyola Marymount University campus, Los Angeles, CA 90045 (street address not listed on the saved CTY page)",
+      "serves_cities": [
+        "Los Angeles"
+      ],
+      "categories": [
+        "STEM",
+        "Academic"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 10,
+      "age_max": 16,
+      "age_label": "Grades 5–10",
+      "skill_level": "Competitive / Club",
+      "cost_summary": "Varies — tuition varies by course and length; specific costs are in the course catalog.",
+      "budget_tier": "Varies",
+      "hours": "Summer 2027: Summer A June 27–July 16; Summer B July 18–August 6.",
+      "activities_summary": "Advanced day courses for academically talented students with supervised activities; admission based on qualifying test scores.",
+      "registration_notes": "Payment plans and need-based financial aid available; full refund if withdrawn at least 90 days before start. Contact: phone 410-735-6277; email ctyinfo@jhu.edu (CTY main office, Baltimore). Address: Loyola Marymount University, Los Angeles, CA 90045. Official page: https://cty.jhu.edu/cty-experience/site-locations/loyola-marymount-university",
+      "website_url": "https://cty.jhu.edu/cty-experience/site-locations/loyola-marymount-university",
+      "source_verified_date": "2026-12-28",
+      "data_source": "JHU CTY Site Locations and Tuition and Financial Aid pages",
+      "data_basis": "Summer 2027 dates published; tuition varies by course",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "harvard-westlake-summer-programs",
+      "name": "Harvard-Westlake Summer Programs",
+      "provider": "Harvard-Westlake School",
+      "city": "Los Angeles",
+      "zip_code": "91604",
+      "zip_codes": [
+        "91604",
+        "90077"
+      ],
+      "neighborhood_or_address": "Harvard-Westlake Upper School, 3700 Coldwater Canyon, Studio City, CA 91604; Middle School, 700 North Faring Road, Los Angeles, CA 90077",
+      "serves_cities": [
+        "Los Angeles",
+        "Studio City"
+      ],
+      "categories": [
+        "Academic",
+        "Arts",
+        "Multi-Sport",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 7,
+      "age_max": 17,
+      "age_label": "Grade 2 (rising) through Grade 12",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition varies by class or camp; plus a $75 non-refundable registration fee per student. Summer Enrichment Program for rising 4th–5th graders with financial need is free.",
+      "budget_tier": "Varies",
+      "hours": "Class periods run about 9:00 AM–3:00 PM; Afternoon Camp until 5:30 PM at the Coldwater Canyon campus.",
+      "activities_summary": "North Faring Exploration, Coldwater Prep, Coldwater Arts, HW Online, Debate LA and Wolverine Sports: academics, visual and performing arts, film, debate and athletics.",
+      "registration_notes": "Registration begins February 1 each year; full tuition due at enrollment. Contact: phone 818-487-6527 (summer office); email summerprograms@hw.com (also summer@hw.com). Campuses: 3700 Coldwater Canyon, Studio City, CA 91604 (818-980-6692) and 700 North Faring Road, Los Angeles, CA 90077 (310-274-7281). Official page: https://www.hw.com/summerprograms/",
+      "website_url": "https://www.hw.com/summerprograms/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Harvard-Westlake Summer About Us, FAQ and Summer Enrichment pages",
+      "data_basis": "Summer 2027 details published; tuition varies by program",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "brentwood-school-summer-programs",
+      "name": "Brentwood School Summer Programs (Summer at Brentwood)",
+      "provider": "Brentwood School",
+      "city": "Los Angeles",
+      "zip_code": "90049",
+      "zip_codes": [
+        "90049"
+      ],
+      "neighborhood_or_address": "Brentwood School, 12001 Sunset Boulevard (West Campus) and 100 S. Barrington Place (East Campus), Los Angeles, CA 90049",
+      "serves_cities": [
+        "Los Angeles",
+        "Brentwood"
+      ],
+      "categories": [
+        "Academic",
+        "Multi-Sport",
+        "Arts",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "K–12 students",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not posted on the saved page.",
+      "budget_tier": "Varies",
+      "hours": "June 21–July 30, 2027. Daily hours not listed on the saved page.",
+      "activities_summary": "Sports camps, special-interest programs and Upper School academic classes (e.g., instrument building, volleyball, summer musical, high school geometry credit).",
+      "registration_notes": "Scholarship program for children of Veterans. Contact: phone (310) 873-1045; email summer@bwscampus.com. Address: Brentwood School, 12001 Sunset Boulevard, Los Angeles, CA 90049. Official page: https://www.summeratbrentwood.com/",
+      "website_url": "https://www.summeratbrentwood.com/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Summer at Brentwood home page",
+      "data_basis": "Summer 2027 dates published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "campbell-hall-summer-programs",
+      "name": "Campbell Hall Summer Camps & Classes",
+      "provider": "Campbell Hall",
+      "city": "Los Angeles",
+      "zip_code": "91607",
+      "zip_codes": [
+        "91607"
+      ],
+      "neighborhood_or_address": "Campbell Hall, 4533 Laurel Canyon Blvd., Studio City, CA 91607",
+      "serves_cities": [
+        "Los Angeles",
+        "Studio City"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Arts",
+        "Academic",
+        "Dance",
+        "Tennis"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "Summer Camps grades K–8; Summer Classes grades 7–12; open to the public",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not posted on the saved page.",
+      "budget_tier": "Varies",
+      "hours": "Summer sessions; daily hours not listed on the saved page.",
+      "activities_summary": "Weekly themed camps (e.g., Sports and Games), hip hop (grades 3–6), tennis (grades K–6), secondary dance intensive and academic classes (Algebra II, Geometry, Pre-Calculus, College Application Summer Intensive).",
+      "registration_notes": "All programs are available to the public; fewer sessions and smaller groups during construction. Lunch orders available. Contact: phone 818.980.7280; email summerprograms@campbellhall.org. Address: 4533 Laurel Canyon Blvd., Studio City, CA 91607. Official page: https://www.campbellhall.org/community/summer-camps",
+      "website_url": "https://www.campbellhall.org/community/summer-camps",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Campbell Hall Summer Camps page",
+      "data_basis": "Summer 2026 offerings published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "sierra-canyon-day-camp",
+      "name": "Sierra Canyon Day Camp",
+      "provider": "Sierra Canyon School / Sierra Canyon Day Camp",
+      "city": "Los Angeles",
+      "zip_code": "91311",
+      "zip_codes": [
+        "91311"
+      ],
+      "neighborhood_or_address": "Sierra Canyon Day Camp, 11052 Independence Avenue, Chatsworth, CA 91311",
+      "serves_cities": [
+        "Los Angeles",
+        "Chatsworth",
+        "Calabasas",
+        "Woodland Hills"
+      ],
+      "categories": [
+        "Day Camp",
+        "Multi-Sport",
+        "Dance",
+        "Aquatics"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 13,
+      "age_label": "Day Camp ages 4–13; Sports World entering 3rd–6th grade; Dance Camp entering 2nd grade and up",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not posted on the saved pages.",
+      "budget_tier": "Varies",
+      "hours": "Summer 2026: June 17–August 21. Extended Day Care 7:00–9:00 AM and 4:30–6:00 PM; complimentary care 9:00–9:30 AM and 3:30–4:30 PM.",
+      "activities_summary": "Day Camp, Sports World, Dance Camp, Adventure & Teen Camps, overnights and fun nights; Water Pass Wednesdays.",
+      "registration_notes": "Minimum 10-day registration (except Teen/Adventure Camp); payment in full at registration. Transportation from Studio City, Sherman Oaks, Encino, Woodland Hills, West Hills and Calabasas. Contact: phone (818) 882-8132 (818-882-CAMP); email camp@sierracanyondaycamp.com (also camp@sierracanyonschool.org). Address: 11052 Independence Avenue, Chatsworth, CA 91311. Official page: https://sierracanyondaycamp.com",
+      "website_url": "https://sierracanyondaycamp.com",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Sierra Canyon Day Camp home and Camp Programs pages",
+      "data_basis": "Summer 2026 details published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "windward-school-summer-programs",
+      "name": "Windward School Summer Programs (Summer at Windward)",
+      "provider": "Windward School",
+      "city": "Los Angeles",
+      "zip_code": "90066",
+      "zip_codes": [
+        "90066"
+      ],
+      "neighborhood_or_address": "Windward School, 11350 Palms Boulevard, Los Angeles, CA 90066",
+      "serves_cities": [
+        "Los Angeles",
+        "Mar Vista"
+      ],
+      "categories": [
+        "Multi-Sport",
+        "Arts",
+        "Academic",
+        "Day Camp"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "School-age youth (age range not stated on saved page)",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not posted on the saved page; lunch about $10/day (purchased separately).",
+      "budget_tier": "Varies",
+      "hours": "9:00 AM–3:00 PM. Summer 2026 weeks: June 15–18, June 22–26, July 6–10, July 13–17, July 20–24.",
+      "activities_summary": "Athletic, art and academic camps led by Windward teachers and coaches.",
+      "registration_notes": "Financial aid available for qualifying families. Contact: phone (310) 391-7127; email summercamps@windwardschool.org. Address: 11350 Palms Boulevard, Los Angeles, CA 90066. Official page: https://www.windwardschool.org/summer",
+      "website_url": "https://www.windwardschool.org/summer",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Windward School Summer page",
+      "data_basis": "Summer 2026 details published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "oakwood-school-summer-programs",
+      "name": "Oakwood School Summer Programs",
+      "provider": "Oakwood School",
+      "city": "Los Angeles",
+      "zip_code": "91601",
+      "zip_codes": [
+        "91601",
+        "91602"
+      ],
+      "neighborhood_or_address": "Oakwood School, 11600 Magnolia Blvd, North Hollywood, CA 91601 (also 11230 Moorpark Street, North Hollywood, CA 91602)",
+      "serves_cities": [
+        "Los Angeles",
+        "North Hollywood"
+      ],
+      "categories": [
+        "Day Camp",
+        "Arts",
+        "Multi-Sport",
+        "Academic"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 5,
+      "age_max": 17,
+      "age_label": "School-age youth (age range not stated on saved page)",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not posted on the saved page; lunch included for all full-day, on-campus programs.",
+      "budget_tier": "Varies",
+      "hours": "Summer program; no programs June 19 or July 3. Daily hours not listed.",
+      "activities_summary": "Oakwood summer programs for students from everywhere (academics, arts, sports and camps).",
+      "registration_notes": "Students from everywhere are welcome; tuition assistance available. Contact: phone 818-732-3000; email jpimentel@oakwoodschool.org or sfinch@oakwoodschool.org. Address: 11600 Magnolia Blvd, North Hollywood, CA 91601. Official page: https://www.oakwoodschool.org/summer-programs",
+      "website_url": "https://www.oakwoodschool.org/summer-programs",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Oakwood School Summer Programs page",
+      "data_basis": "Program details published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "westridge-summer-sports-camps",
+      "name": "Westridge School Summer Sports Camps (Soccer & Volleyball)",
+      "provider": "Westridge School for Girls",
+      "city": "Pasadena",
+      "zip_code": "91105",
+      "zip_codes": [
+        "91105"
+      ],
+      "neighborhood_or_address": "Westridge School for Girls, 324 Madeline Drive, Pasadena, CA 91105",
+      "serves_cities": [
+        "Pasadena"
+      ],
+      "categories": [
+        "Soccer",
+        "Volleyball",
+        "Multi-Sport"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 9,
+      "age_max": 14,
+      "age_label": "Girls entering grades 4–8 from all schools",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not posted on the saved page.",
+      "budget_tier": "Varies",
+      "hours": "June camps; daily hours not listed on the saved page.",
+      "activities_summary": "Girls soccer and volleyball camps focused on fundamental skills, teamwork, confidence, coordination and athletic ability.",
+      "registration_notes": "Registration form was not accepting submissions when saved. Contact: phone 626.799.1153; email alee@westridge.org or jwong@westridge.org. Address: 324 Madeline Drive, Pasadena, CA 91105. Official page: https://www.westridge.org/athletics-camp",
+      "website_url": "https://www.westridge.org/athletics-camp",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Westridge Athletics Summer Camp Registration page",
+      "data_basis": "Program details published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "pali-adventures-overnight-camp",
+      "name": "Pali Adventures Overnight Summer Camp",
+      "provider": "Pali Adventures",
+      "city": "Running Springs",
+      "zip_code": "92382",
+      "zip_codes": [
+        "92382"
+      ],
+      "neighborhood_or_address": "Pali Adventures, 30778 Highway 18, Running Springs, CA 92382 (San Bernardino Mountains)",
+      "serves_cities": [
+        "Running Springs"
+      ],
+      "categories": [
+        "Nature",
+        "Multi-Sport",
+        "Arts",
+        "Youth Development"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 16,
+      "age_label": "Campers ages 6–16 (Mini Camp ages 6–8; Regular Camp ages 8–16)",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not shown on the saved Dates & Rates page; $1,200 deposit holds a spot.",
+      "budget_tier": "Varies",
+      "hours": "Overnight. 2027 Regular Camp sessions are 7 days/6 nights starting June 13; Mini Camp is four days/three nights.",
+      "activities_summary": "Campers choose from 27 morning specialties (water sports, trapeze, aviation, film, culinary, rock star, magic and more) plus afternoon electives and evening activities; ACA accredited, 3:1 staff ratio.",
+      "registration_notes": "Sibling discounts available. Contact: phone 909-867-5743 (Mon–Fri 8:30 AM–5 PM; no email posted). Address: 30778 Highway 18, Running Springs, CA 92382. Official pages: https://paliadventures.com/ and https://paliadventures.com/dates-enrollment/",
+      "website_url": "https://paliadventures.com/dates-enrollment/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Pali Adventures home, Dates & Rates and FAQ pages",
+      "data_basis": "2027 dates published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "catalina-island-camps",
+      "name": "Catalina Island Camps (Howlands Landing)",
+      "provider": "Catalina Island Camps",
+      "city": "Catalina Island",
+      "zip_code": "90704",
+      "zip_codes": [
+        "90704",
+        "91001"
+      ],
+      "neighborhood_or_address": "Howlands Landing, Santa Catalina Island (west end); camp office: 707 W Woodbury Rd, Unit F, Altadena, CA 91001",
+      "serves_cities": [
+        "Catalina Island",
+        "Altadena"
+      ],
+      "categories": [
+        "Nature",
+        "Aquatics",
+        "Multi-Sport",
+        "Youth Development"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 6,
+      "age_max": 16,
+      "age_label": "Co-ed sleepaway camp, 1st through 10th grade",
+      "skill_level": "All Levels",
+      "cost_summary": "2027: one-week sessions $2,750 (June 15–21) or $2,900 (June 22–28); two-week sessions $5,300. Early-registration savings before Dec 1, Feb 1 and Apr 1.",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Overnight. 2027: June 15–August 9.",
+      "activities_summary": "Ocean and island camp: swimming, kayaking, canoeing, snorkeling, stand-up paddling, archery and badgework; cabin-group activities.",
+      "registration_notes": "Non-refundable $250 deposit at registration. Contact: phone (626) 296-4040 (no email posted). Office: 707 W Woodbury Rd, Unit F, Altadena, CA 91001. Official pages: https://catalinaislandcamps.com/ and https://catalinaislandcamps.com/dates-rates/",
+      "website_url": "https://catalinaislandcamps.com/dates-rates/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Catalina Island Camps home and Dates & Rates pages",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "catalina-sea-camp-cimi",
+      "name": "Catalina Sea Camp (CIMI) at Toyon Bay",
+      "provider": "Catalina Sea Camp / Catalina Island Marine Institute (Guided Discoveries)",
+      "city": "Catalina Island",
+      "zip_code": "90704",
+      "zip_codes": [
+        "90704"
+      ],
+      "neighborhood_or_address": "Toyon Bay, Catalina Island (C/O CIMI @ Toyon Bay, P.O. Box 796, Avalon, CA 90704); main office 302 North El Camino Real, #206, San Clemente, CA 92672",
+      "serves_cities": [
+        "Catalina Island",
+        "Avalon"
+      ],
+      "categories": [
+        "Nature",
+        "Aquatics",
+        "STEM"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 8,
+      "age_max": 17,
+      "age_label": "Ages 8–17 (1-week ages 8–13; 2.5-week ages 12–17)",
+      "skill_level": "All Levels",
+      "cost_summary": "2027: 1-week program $3,750; 2.5-week program $6,350 (early bird pricing through January 31).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Overnight sessions on Catalina Island.",
+      "activities_summary": "Marine science overnight camp: sailing, snorkeling, kayaking, scuba diving and hands-on marine biology on private beaches at Toyon Bay.",
+      "registration_notes": "Non-refundable deposit $300 (1-week) or $600 (2.5-week). Contact: main office 424-487-6325; Toyon Bay 310-455-8431 (no email posted). Official pages: https://catalinaseacamp.org/ and https://catalinaseacamp.org/dates-rates/",
+      "website_url": "https://catalinaseacamp.org/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Catalina Sea Camp home and 2027 Dates & Rates pages",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "astrocamp-idyllwild",
+      "name": "AstroCamp Overnight Summer Camp (Idyllwild)",
+      "provider": "AstroCamp (Guided Discoveries)",
+      "city": "Idyllwild",
+      "zip_code": "92549",
+      "zip_codes": [
+        "92549"
+      ],
+      "neighborhood_or_address": "AstroCamp, 26800 Saunders Meadow Rd., Idyllwild, CA 92549",
+      "serves_cities": [
+        "Idyllwild"
+      ],
+      "categories": [
+        "STEM",
+        "Nature",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 7,
+      "age_max": 17,
+      "age_label": "Ages 7–17 (1-week ages 7–13; 2-week ages 12–17)",
+      "skill_level": "All Levels",
+      "cost_summary": "2027: 1-week session $2,900; 2-week session $4,600 (early bird pricing through January 31).",
+      "budget_tier": "Premium ($350+/wk)",
+      "hours": "Overnight. 2027 1-week: June 12–18, June 19–25, July 25–31; 2-week: June 27–July 9 and July 11–23.",
+      "activities_summary": "Screen-free mountain camp with astronomy and STEM, mountain adventure, outdoor education, culinary arts, creative arts and camper-choice electives; Destination Imagination camp ages 10–15.",
+      "registration_notes": "Tuition includes lodging, meals, programming and equipment. New-family enrollment for Summer 2027 opened October 1. Contact: AstroCamp direct 951-659-6062; main office 909-625-6194 (no email posted). Address: 26800 Saunders Meadow Rd., Idyllwild, CA 92549. Official page: https://astrocamp.org/",
+      "website_url": "https://astrocamp.org/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "AstroCamp home, One-Week and Two-Week session pages",
+      "data_basis": "Summer 2027 published rates",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
+    },
+    {
+      "id": "camp-kinneret-agoura-hills",
+      "name": "Camp Kinneret Summer Day Camp",
+      "provider": "Camp Kinneret",
+      "city": "Agoura Hills",
+      "zip_code": "91301",
+      "zip_codes": [
+        "91301"
+      ],
+      "neighborhood_or_address": "Camp Kinneret, 29646 Agoura Road, Agoura Hills, CA 91301",
+      "serves_cities": [
+        "Agoura Hills",
+        "Calabasas",
+        "Westlake Village",
+        "Thousand Oaks"
+      ],
+      "categories": [
+        "Day Camp",
+        "Nature",
+        "Multi-Sport",
+        "Arts"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "age_min": 4,
+      "age_max": 14,
+      "age_label": "Children ages 4–14",
+      "skill_level": "All Levels",
+      "cost_summary": "Varies — tuition not captured from the saved pages.",
+      "budget_tier": "Varies",
+      "hours": "Four two-week sessions in summer (Summer 2027). Daily hours not listed.",
+      "activities_summary": "Tech-free (unplugged) day camp since 1954 with age-specific programs (Sparrow PreK–K, Quail grades 1–2, Condor grades 5–7), organic garden, outdoor activities and CIT program.",
+      "registration_notes": "New family enrollment opens in January. Serves Calabasas, Westlake Village, Woodland Hills, Encino, Thousand Oaks and nearby communities. Contact: phone 818-706-8255 (also 805-523-7711; no email posted). Address: 29646 Agoura Road, Agoura Hills, CA 91301. Official page: https://www.campkinneret.com/",
+      "website_url": "https://www.campkinneret.com/",
+      "source_verified_date": "2026-12-28",
+      "data_source": "Camp Kinneret home page",
+      "data_basis": "Program details published; tuition not captured",
+      "url_status": "Saved official page(s) in raw/elite, content confirmed 2026-12-28"
     }
   ]
 }

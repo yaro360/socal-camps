@@ -162,7 +162,6 @@ export function getStats(programs: Program[]) {
   };
 }
 
-const VALID_CITIES: City[] = ['All', 'Pasadena', 'Altadena', 'Los Angeles'];
 const VALID_SEASONS: Season[] = ['All', 'Summer', 'Winter', 'Spring Break', 'Fall/Spring League', 'Year-Round'];
 const VALID_BUDGET_TIERS: BudgetTier[] = ['All', 'Free / Low-Cost (<$100)', 'Mid-Range ($100–$350/wk)', 'Premium ($350+/wk)', 'Varies'];
 
@@ -174,7 +173,7 @@ export function useUrlParams(initialFilters: FilterState): [FilterState, React.D
     const newFilters = { ...initialFilters };
     
     const city = params.get('city');
-    if (city && VALID_CITIES.includes(city as City)) {
+    if (city) {
       newFilters.city = city as City;
     }
     

@@ -100,7 +100,7 @@ export function Hero({ programs }: HeroProps) {
         </h1>
         
         <p className="text-lg sm:text-xl text-gray-100 mb-8 max-w-2xl mx-auto drop-shadow">
-          {stats.totalPrograms} verified programs across {stats.cityCount} Greater LA & San Gabriel Valley cities — 
+          {stats.totalPrograms} verified programs across {stats.cityCount} Southern California cities — 
           filter by city, age, season, budget, and more. All programs verified December 2026.
         </p>
 
@@ -141,7 +141,7 @@ export function Hero({ programs }: HeroProps) {
         )}
 
         <div className="text-sm text-gray-200 opacity-90 mt-4">
-          Greater Los Angeles & San Gabriel Valley
+          Greater Los Angeles, San Gabriel Valley & nearby SoCal cities
         </div>
       </div>
     </section>

@@ -24,7 +24,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: "What cities are covered in this directory?",
-    answer: "We cover 21 cities across Greater Los Angeles and the San Gabriel Valley: Los Angeles (including 26 LA City Rec Centers like El Sereno, Rose Hill, Lincoln Heights, and Highland Park), Pasadena, Altadena, Arcadia, Burbank, Glendale, Alhambra, La Cañada Flintridge, South Pasadena, Sierra Madre, Monrovia, San Marino, Culver City, Santa Monica, Malibu, West Hollywood, Topanga, Monterey Park, Rosemead, San Gabriel, and Temple City. This includes city Parks & Rec departments, PlayLA, AYSO, Boys & Girls Clubs, YMCAs, and many private providers."
+    answer: "We cover 27 cities across Southern California: Los Angeles (including 26 LA City Rec Centers like El Sereno, Rose Hill, Lincoln Heights, and Highland Park), Pasadena, Altadena, Arcadia, Burbank, Glendale, Alhambra, La Cañada Flintridge, South Pasadena, Sierra Madre, Monrovia, San Marino, Culver City, Santa Monica, Malibu, West Hollywood, Topanga, Monterey Park, Rosemead, San Gabriel, Temple City, Thousand Oaks, Carson, Idyllwild, Running Springs, Catalina Island, and Agoura Hills. This includes city Parks & Rec departments, PlayLA, AYSO, Boys & Girls Clubs, YMCAs, private school summer academies, elite sports and arts programs, and overnight camps."
   },
   {
     question: "Are scholarships and financial aid available?",
@@ -36,7 +36,7 @@ const faqs: FaqItem[] = [
   },
   {
     question: "What types of programs are included?",
-    answer: "We include day camps, sports leagues (soccer, basketball, baseball, volleyball, flag football), aquatics (swim lessons, swim team, water polo), arts & music classes, STEM/coding camps, gymnastics, martial arts, dance, theater, nature camps, and youth development programs (Boys & Girls Clubs, teen centers). Programs range from free city leagues to premium specialty camps."
+    answer: "We include day camps, sports leagues (soccer, basketball, baseball, volleyball, flag football), aquatics (swim lessons, swim team, water polo), arts & music classes, STEM/coding camps, gymnastics, martial arts, dance, theater, nature camps, overnight camps, private school summer academies, and youth development programs (Boys & Girls Clubs, teen centers). Programs range from free city leagues to premium specialty and elite camps."
   }
 ];
 
